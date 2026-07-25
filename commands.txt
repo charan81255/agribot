@@ -1,0 +1,20 @@
+login to your github account
+
+-create a repository with your project name
+-copy the commands which are there below of the repository
+-echo "# agribot" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/charan81255/agribot.git
+git push -u origin main
+
+paste it in the project terminal
+
+-use this command to initialize the files in github repository --> git add .
+
+-git commit -m "add your commit here"
+
+-git push -u origin main
+

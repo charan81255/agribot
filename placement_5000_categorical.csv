@@ -1,0 +1,5001 @@
+CGPA,Internships,AptitudeScore,CommunicationSkills,Projects,Placed
+7.6,0,72,7,2,Not Placed
+7.09,0,45,6,5,Placed
+7.72,1,81,7,1,Not Placed
+8.42,0,70,5,2,Placed
+7.01,3,95,6,1,Placed
+7.01,0,89,6,3,Not Placed
+8.46,0,64,7,2,Placed
+7.81,3,86,6,0,Not Placed
+6.82,1,75,6,0,Placed
+7.63,3,67,4,0,Not Placed
+6.83,2,45,6,2,Placed
+6.83,0,47,6,2,Not Placed
+7.39,1,65,9,1,Placed
+5.67,1,59,7,3,Placed
+5.82,1,67,5,1,Not Placed
+6.75,0,81,4,2,Not Placed
+6.39,2,75,6,1,Placed
+7.45,2,56,5,2,Placed
+6.47,0,76,5,2,Placed
+6.07,0,54,5,1,Placed
+8.37,5,51,6,2,Not Placed
+7.02,0,69,7,0,Placed
+7.25,0,55,3,3,Not Placed
+6.06,1,57,8,1,Not Placed
+6.76,2,76,6,3,Placed
+7.29,1,72,5,4,Placed
+6.28,2,60,7,1,Not Placed
+7.5,1,45,6,5,Placed
+6.72,1,56,4,0,Placed
+6.97,2,88,4,3,Placed
+6.72,1,76,7,3,Not Placed
+8.68,1,82,7,2,Placed
+7.19,1,68,5,1,Not Placed
+6.35,1,60,8,0,Not Placed
+7.86,1,75,6,5,Placed
+6.22,2,80,8,0,Placed
+7.37,0,59,5,0,Not Placed
+5.63,1,56,4,1,Not Placed
+6.14,4,46,5,2,Placed
+7.36,0,56,5,1,Placed
+7.79,0,73,8,5,Placed
+7.34,1,57,6,1,Not Placed
+7.11,2,76,5,2,Not Placed
+6.96,4,88,6,3,Not Placed
+6.02,2,65,5,1,Placed
+6.62,0,64,5,1,Placed
+6.83,0,71,6,1,Placed
+8.05,1,58,6,2,Not Placed
+7.47,0,57,5,1,Not Placed
+5.79,1,57,5,2,Not Placed
+7.46,3,51,7,2,Placed
+6.89,0,75,7,4,Placed
+6.66,3,59,7,1,Placed
+7.69,1,78,6,3,Placed
+8.02,0,71,4,3,Placed
+7.95,1,64,5,3,Placed
+6.53,0,74,8,3,Placed
+6.95,1,53,4,0,Placed
+7.47,2,55,8,0,Placed
+7.98,1,73,4,2,Placed
+6.82,1,38,7,2,Not Placed
+7.05,4,65,4,0,Placed
+6.31,4,72,5,1,Not Placed
+6.24,1,80,3,0,Placed
+7.85,1,83,9,1,Placed
+8.28,1,63,7,1,Placed
+7.14,0,74,7,0,Placed
+8.0,2,55,5,1,Not Placed
+7.49,2,59,5,2,Not Placed
+6.68,0,81,7,5,Placed
+7.49,1,64,4,0,Placed
+8.43,1,66,6,0,Not Placed
+7.17,1,52,4,3,Placed
+8.45,0,70,6,6,Placed
+5.1,1,74,3,2,Not Placed
+7.86,0,73,4,1,Not Placed
+7.27,1,50,5,1,Placed
+6.96,0,76,7,1,Not Placed
+7.27,5,53,5,2,Placed
+5.61,3,64,7,2,Placed
+7.02,0,45,8,1,Not Placed
+7.49,3,62,6,0,Placed
+8.38,0,52,4,2,Not Placed
+6.79,0,59,7,5,Not Placed
+6.55,1,65,4,4,Placed
+6.8,0,74,5,1,Not Placed
+7.93,1,74,3,3,Placed
+7.46,2,36,7,2,Placed
+6.78,3,73,7,2,Placed
+7.61,0,67,8,3,Placed
+7.28,0,58,5,1,Not Placed
+7.97,2,54,5,6,Not Placed
+6.64,1,64,5,5,Placed
+6.94,2,67,4,2,Placed
+6.89,1,69,8,3,Placed
+6.03,1,62,10,2,Placed
+7.44,0,34,5,0,Placed
+7.41,1,59,7,0,Placed
+7.2,2,50,6,1,Not Placed
+7.01,2,89,7,3,Placed
+6.07,0,65,8,2,Not Placed
+6.86,2,73,4,2,Placed
+6.93,1,72,5,4,Placed
+6.56,1,68,8,0,Not Placed
+7.07,1,60,7,2,Not Placed
+7.52,1,58,6,0,Placed
+8.71,1,40,7,6,Placed
+7.34,0,66,7,1,Placed
+7.41,0,68,8,1,Not Placed
+7.14,1,64,7,4,Not Placed
+5.66,2,66,6,3,Placed
+7.18,1,50,7,2,Placed
+7.25,3,61,6,1,Placed
+9.17,1,57,5,1,Placed
+7.05,1,72,6,2,Placed
+7.44,0,65,6,1,Placed
+7.17,2,57,3,3,Placed
+6.27,2,63,7,2,Placed
+8.11,0,52,7,0,Not Placed
+7.8,0,61,7,2,Placed
+7.83,0,71,7,2,Not Placed
+6.47,2,49,6,3,Not Placed
+8.32,1,64,5,1,Placed
+6.08,2,56,7,5,Placed
+7.67,0,49,4,2,Placed
+8.95,2,87,4,1,Placed
+6.41,2,80,7,2,Placed
+6.75,0,57,7,2,Not Placed
+7.28,0,61,7,2,Placed
+6.8,1,40,3,1,Placed
+5.96,1,45,6,1,Not Placed
+7.25,1,51,4,2,Placed
+6.35,1,64,7,3,Placed
+7.58,2,63,8,4,Placed
+6.46,3,68,7,1,Placed
+8.44,1,73,5,1,Placed
+6.57,2,68,5,2,Not Placed
+6.94,2,52,5,0,Not Placed
+7.85,0,68,5,3,Placed
+6.22,2,72,6,4,Placed
+7.38,2,59,5,2,Placed
+8.25,3,42,4,2,Not Placed
+5.91,1,79,7,4,Not Placed
+7.35,1,66,7,0,Placed
+7.41,0,31,9,2,Not Placed
+7.83,0,89,5,1,Placed
+6.21,1,59,3,1,Placed
+6.14,1,94,7,0,Placed
+7.62,0,69,7,2,Placed
+7.44,1,62,8,4,Not Placed
+7.4,1,67,8,2,Placed
+7.48,2,56,8,2,Not Placed
+6.66,1,65,5,0,Not Placed
+7.39,0,89,8,3,Not Placed
+7.43,1,54,6,1,Placed
+6.63,0,71,7,3,Not Placed
+8.69,0,56,6,6,Placed
+7.58,0,62,5,4,Not Placed
+6.25,2,88,8,0,Placed
+7.73,1,71,5,1,Not Placed
+6.42,1,73,9,1,Not Placed
+7.83,1,65,5,2,Not Placed
+8.13,1,95,4,3,Not Placed
+6.54,1,53,5,0,Placed
+7.97,1,46,8,5,Placed
+7.53,1,85,4,0,Placed
+7.86,3,60,7,6,Placed
+8.72,1,69,9,0,Placed
+7.0,1,85,6,2,Placed
+6.6,2,70,5,4,Not Placed
+6.49,1,91,6,3,Not Placed
+6.55,3,66,4,1,Placed
+7.14,1,56,10,3,Placed
+7.47,0,36,7,3,Placed
+7.42,3,68,4,2,Placed
+7.86,0,38,5,3,Not Placed
+7.21,1,68,6,1,Placed
+8.36,0,82,4,1,Placed
+6.99,1,64,4,2,Placed
+9.38,2,67,6,0,Not Placed
+7.7,0,75,8,3,Not Placed
+6.51,1,73,7,1,Not Placed
+6.34,3,78,6,4,Placed
+7.59,2,64,6,2,Placed
+7.02,2,37,6,4,Placed
+7.77,0,79,7,1,Placed
+7.58,1,62,4,0,Placed
+7.14,0,54,5,1,Not Placed
+6.52,2,69,5,3,Not Placed
+5.99,2,67,6,2,Not Placed
+6.84,2,56,6,3,Not Placed
+7.89,1,49,6,2,Placed
+7.37,0,70,7,0,Placed
+6.2,0,54,3,2,Not Placed
+7.34,2,66,4,1,Not Placed
+7.51,1,69,5,1,Not Placed
+6.49,0,76,7,2,Not Placed
+7.32,0,90,5,2,Not Placed
+7.25,0,67,6,0,Placed
+6.29,0,59,6,3,Not Placed
+7.49,3,84,6,1,Placed
+7.65,1,77,8,2,Placed
+8.07,0,67,7,2,Placed
+8.04,2,67,7,2,Placed
+6.1,1,65,6,1,Placed
+6.45,3,66,8,2,Placed
+7.61,1,63,6,4,Placed
+7.61,1,53,3,2,Placed
+7.61,5,65,10,5,Placed
+9.8,1,86,6,3,Placed
+7.66,1,55,7,2,Placed
+8.11,1,61,4,2,Placed
+7.96,1,54,9,2,Placed
+7.72,0,78,5,5,Placed
+6.95,1,74,5,2,Not Placed
+7.81,0,49,4,0,Not Placed
+6.58,0,40,7,6,Not Placed
+7.01,1,75,6,4,Placed
+6.81,2,48,4,1,Placed
+7.27,1,74,6,5,Placed
+9.05,1,57,6,0,Placed
+5.71,0,73,6,3,Not Placed
+7.75,2,70,3,0,Not Placed
+5.91,0,58,6,4,Placed
+6.82,3,54,4,2,Placed
+8.07,3,71,7,4,Placed
+7.25,1,56,5,0,Not Placed
+6.34,0,78,7,1,Placed
+6.63,1,55,6,1,Not Placed
+7.74,1,69,6,1,Not Placed
+6.62,3,60,8,2,Not Placed
+7.37,1,65,5,4,Placed
+7.24,0,56,4,4,Placed
+6.68,2,62,7,0,Not Placed
+8.92,0,34,4,2,Not Placed
+7.71,0,55,5,3,Not Placed
+5.58,1,57,4,1,Placed
+7.35,1,64,8,0,Not Placed
+6.67,1,80,4,0,Not Placed
+7.88,0,56,5,0,Not Placed
+6.57,3,81,4,2,Placed
+7.11,1,54,5,1,Placed
+7.6,0,51,6,1,Placed
+7.89,2,42,7,1,Not Placed
+6.24,2,72,4,1,Placed
+6.93,1,66,5,4,Placed
+6.82,1,71,8,1,Placed
+6.68,2,66,8,1,Not Placed
+8.61,0,64,5,1,Not Placed
+7.52,1,68,6,1,Not Placed
+6.19,2,90,9,3,Placed
+7.93,0,59,4,2,Not Placed
+8.9,1,89,3,2,Placed
+8.03,1,75,5,3,Not Placed
+5.98,1,69,6,2,Placed
+6.81,2,71,5,1,Placed
+8.21,1,30,7,3,Placed
+6.63,1,61,6,0,Placed
+7.56,3,56,5,4,Placed
+7.82,2,90,5,3,Placed
+6.46,1,60,5,3,Placed
+7.15,0,64,7,1,Placed
+4.61,0,64,5,2,Placed
+6.38,0,49,4,4,Not Placed
+7.0,1,58,7,3,Not Placed
+6.2,0,74,6,1,Not Placed
+8.51,0,39,4,0,Not Placed
+6.06,3,68,9,1,Not Placed
+6.85,1,54,7,0,Not Placed
+7.3,0,80,6,5,Placed
+8.35,0,69,6,2,Placed
+6.05,0,46,6,2,Placed
+8.13,2,60,6,2,Placed
+7.21,2,70,6,0,Not Placed
+6.41,0,61,5,1,Not Placed
+7.57,2,66,6,0,Placed
+7.36,1,64,5,2,Placed
+6.72,2,75,6,5,Placed
+7.26,0,70,6,1,Not Placed
+6.89,1,64,5,1,Not Placed
+7.29,2,65,6,3,Placed
+7.73,2,52,7,1,Placed
+8.47,3,82,3,1,Placed
+6.21,2,95,7,1,Not Placed
+8.91,0,61,4,2,Not Placed
+5.64,1,65,5,3,Placed
+7.08,2,77,3,2,Placed
+7.67,0,77,7,2,Placed
+7.42,1,67,5,3,Placed
+6.7,2,53,5,2,Not Placed
+7.03,2,86,6,2,Placed
+6.81,2,73,3,4,Not Placed
+6.73,0,67,6,1,Placed
+7.88,2,56,7,3,Not Placed
+7.49,1,65,6,4,Placed
+6.65,1,43,5,2,Placed
+7.92,1,73,6,3,Placed
+7.45,2,76,6,2,Placed
+7.85,1,67,7,2,Placed
+7.7,0,53,8,3,Not Placed
+6.54,4,70,5,3,Placed
+6.75,1,74,6,4,Placed
+7.8,0,56,5,2,Not Placed
+7.69,0,76,7,1,Placed
+7.18,1,71,7,3,Placed
+7.29,0,61,6,1,Not Placed
+8.22,0,58,7,1,Not Placed
+6.73,4,62,6,1,Placed
+7.64,1,53,6,3,Placed
+7.04,0,68,5,2,Placed
+7.03,2,71,6,1,Placed
+8.08,1,79,5,0,Not Placed
+7.86,0,68,7,0,Placed
+7.85,0,69,5,2,Placed
+8.24,0,61,6,1,Not Placed
+7.22,0,54,6,2,Not Placed
+7.75,1,59,6,2,Not Placed
+6.95,0,82,6,1,Placed
+7.46,2,72,5,5,Not Placed
+7.1,0,69,8,0,Placed
+7.28,1,43,5,4,Placed
+7.68,4,68,7,3,Not Placed
+6.55,1,49,3,3,Placed
+8.87,2,49,6,0,Not Placed
+6.4,1,51,8,5,Placed
+6.23,2,55,6,2,Not Placed
+8.13,1,75,6,0,Placed
+7.83,1,67,8,1,Not Placed
+7.7,2,53,6,4,Not Placed
+7.7,1,58,6,2,Not Placed
+7.19,2,70,7,5,Placed
+6.48,0,73,4,5,Not Placed
+7.26,0,66,5,2,Placed
+6.66,2,51,6,2,Placed
+7.98,2,60,4,2,Not Placed
+7.08,0,93,8,3,Placed
+6.54,1,50,7,2,Placed
+6.94,4,69,7,0,Not Placed
+7.53,1,90,8,1,Placed
+6.75,1,61,7,2,Not Placed
+6.54,1,87,6,2,Placed
+7.39,0,56,4,1,Not Placed
+7.4,1,41,5,5,Placed
+6.79,1,58,5,0,Not Placed
+6.82,1,55,7,2,Not Placed
+7.39,2,44,6,1,Placed
+6.04,1,59,4,2,Not Placed
+6.07,2,76,7,1,Placed
+6.63,1,57,8,3,Not Placed
+7.03,2,60,8,3,Placed
+7.45,0,81,4,0,Placed
+8.38,0,56,6,1,Not Placed
+7.89,2,72,4,1,Not Placed
+7.07,1,44,9,2,Placed
+7.18,1,53,6,6,Not Placed
+6.4,0,62,5,2,Not Placed
+7.19,1,79,5,3,Not Placed
+6.97,0,54,7,3,Placed
+7.46,2,53,7,1,Placed
+6.54,0,68,4,0,Not Placed
+7.62,0,70,8,1,Placed
+8.43,0,52,7,1,Placed
+7.11,2,58,8,1,Placed
+7.52,2,78,9,1,Placed
+7.75,3,50,6,5,Placed
+6.88,3,69,7,5,Not Placed
+7.38,2,58,5,2,Placed
+7.21,1,81,5,3,Placed
+7.28,0,71,8,3,Placed
+6.58,2,75,5,2,Placed
+7.22,2,58,6,0,Placed
+7.6,3,74,5,2,Not Placed
+8.36,1,74,5,2,Placed
+7.97,1,71,5,2,Placed
+8.92,1,61,8,2,Not Placed
+6.59,3,66,7,3,Placed
+7.9,1,42,7,2,Not Placed
+7.35,1,86,3,3,Placed
+8.95,2,57,6,1,Not Placed
+6.55,2,60,5,2,Placed
+6.53,1,49,7,5,Not Placed
+6.72,1,73,10,0,Placed
+5.5,3,71,3,1,Placed
+6.78,2,61,7,3,Placed
+6.59,0,36,9,1,Placed
+7.32,2,56,5,2,Not Placed
+7.47,1,70,6,3,Placed
+8.7,3,68,7,1,Placed
+7.96,1,64,3,2,Placed
+6.74,2,59,6,5,Not Placed
+6.48,0,46,5,3,Not Placed
+7.59,2,76,9,1,Placed
+6.14,2,47,6,3,Not Placed
+8.67,1,62,5,4,Not Placed
+8.14,0,52,7,3,Placed
+6.82,2,76,7,2,Placed
+5.83,3,71,7,4,Placed
+8.28,0,60,9,3,Placed
+7.11,1,73,5,0,Placed
+8.19,1,47,9,2,Placed
+5.92,0,64,9,1,Not Placed
+6.72,1,52,5,3,Not Placed
+7.2,2,77,5,1,Not Placed
+7.24,0,69,6,1,Placed
+6.84,1,72,6,1,Not Placed
+7.7,2,58,9,0,Placed
+6.35,3,73,5,0,Placed
+7.09,0,51,6,2,Not Placed
+7.3,1,53,5,3,Placed
+7.61,2,62,6,1,Placed
+7.77,2,53,9,3,Placed
+6.3,1,73,9,3,Placed
+5.97,1,59,7,1,Not Placed
+8.22,1,52,7,3,Placed
+7.47,2,50,7,1,Not Placed
+6.6,2,73,6,2,Not Placed
+8.44,1,34,9,3,Not Placed
+7.29,0,52,8,1,Not Placed
+8.14,2,81,6,6,Not Placed
+7.25,3,60,6,5,Placed
+8.85,1,73,6,2,Not Placed
+8.6,1,70,7,1,Placed
+7.0,0,62,6,1,Not Placed
+7.98,2,45,8,1,Placed
+7.72,0,49,7,0,Not Placed
+8.29,1,48,5,2,Not Placed
+6.43,1,70,4,1,Not Placed
+7.75,0,73,7,1,Placed
+8.05,1,54,4,3,Placed
+5.79,1,64,5,1,Not Placed
+6.25,2,65,5,4,Not Placed
+5.57,2,65,4,2,Not Placed
+6.98,0,55,6,1,Placed
+7.77,2,84,6,0,Not Placed
+8.4,0,73,5,2,Not Placed
+7.26,0,65,9,0,Placed
+8.5,1,58,3,2,Not Placed
+6.1,1,54,5,1,Placed
+5.84,0,69,5,0,Placed
+7.16,3,59,4,1,Not Placed
+7.51,0,66,9,1,Not Placed
+7.17,1,42,9,2,Placed
+5.55,1,58,5,2,Placed
+7.13,1,63,8,0,Placed
+6.16,1,76,7,1,Not Placed
+7.74,1,53,8,4,Not Placed
+7.49,1,47,6,1,Placed
+6.45,2,70,7,0,Placed
+6.79,1,64,8,2,Placed
+6.35,2,44,8,3,Not Placed
+7.15,1,44,6,5,Placed
+7.96,1,57,5,3,Placed
+6.41,1,63,5,2,Not Placed
+7.6,1,81,3,4,Placed
+6.78,1,52,7,0,Placed
+6.57,1,71,6,0,Placed
+7.11,0,41,6,0,Not Placed
+6.37,0,69,6,1,Not Placed
+6.76,1,83,4,0,Placed
+6.24,1,66,6,4,Placed
+8.77,3,56,7,2,Placed
+7.23,0,79,5,4,Placed
+6.64,0,69,6,4,Placed
+7.37,0,66,5,0,Not Placed
+7.11,3,52,6,1,Not Placed
+7.02,2,69,4,1,Not Placed
+7.69,0,56,6,3,Not Placed
+7.81,1,68,8,1,Not Placed
+6.78,2,65,5,3,Not Placed
+6.74,0,78,5,2,Not Placed
+6.98,1,58,5,2,Not Placed
+5.36,0,63,6,1,Placed
+5.99,3,74,9,0,Placed
+8.29,2,62,8,1,Placed
+8.52,2,64,6,1,Not Placed
+7.0,1,60,5,1,Not Placed
+7.66,1,63,3,6,Placed
+7.45,3,73,5,2,Placed
+9.66,1,87,3,3,Placed
+8.1,0,44,7,4,Not Placed
+7.1,1,49,8,2,Placed
+6.44,1,63,5,1,Not Placed
+5.91,1,65,7,0,Not Placed
+7.36,3,62,4,2,Not Placed
+6.59,0,58,3,2,Not Placed
+6.06,1,50,6,2,Not Placed
+6.68,1,57,7,6,Placed
+6.33,0,74,9,1,Placed
+8.55,2,66,9,4,Placed
+7.91,0,73,6,2,Placed
+7.19,0,50,7,0,Placed
+8.38,2,82,6,4,Placed
+7.26,0,58,6,2,Not Placed
+6.51,2,70,6,2,Placed
+8.42,1,63,6,3,Placed
+7.63,2,58,6,1,Placed
+6.37,1,70,8,0,Not Placed
+7.05,1,72,6,0,Not Placed
+6.5,2,95,9,4,Placed
+6.09,1,72,5,3,Not Placed
+7.94,0,72,3,1,Placed
+8.73,1,78,5,0,Placed
+6.08,1,71,5,0,Placed
+7.65,1,64,4,1,Not Placed
+6.68,1,68,8,0,Not Placed
+6.81,1,75,4,2,Placed
+6.73,1,81,7,1,Placed
+6.51,1,46,9,3,Placed
+7.24,0,42,4,3,Not Placed
+6.54,0,81,6,0,Placed
+7.42,1,55,8,3,Not Placed
+7.16,0,45,5,2,Not Placed
+7.01,0,43,6,2,Not Placed
+6.47,0,86,7,2,Placed
+6.74,1,75,6,5,Not Placed
+7.8,0,55,5,4,Placed
+7.6,1,55,5,2,Not Placed
+6.42,2,65,4,5,Not Placed
+7.28,1,75,7,1,Placed
+7.8,1,61,5,1,Placed
+5.86,0,55,8,2,Placed
+7.63,4,78,8,2,Placed
+6.67,0,64,4,0,Not Placed
+7.66,0,62,7,2,Placed
+6.59,1,72,9,1,Placed
+5.76,2,39,5,2,Placed
+5.9,2,70,8,0,Not Placed
+7.24,1,69,7,3,Not Placed
+7.41,1,48,7,3,Not Placed
+6.48,2,41,5,2,Placed
+7.71,2,58,9,0,Placed
+5.87,2,67,5,1,Not Placed
+7.15,0,68,7,3,Placed
+6.23,1,85,6,1,Placed
+6.68,1,67,7,4,Placed
+7.24,2,48,5,1,Placed
+6.51,1,61,4,1,Not Placed
+6.89,1,49,6,2,Placed
+8.01,2,62,5,2,Placed
+6.74,0,81,5,2,Placed
+7.87,1,70,7,3,Placed
+6.3,3,56,4,3,Not Placed
+7.62,0,72,8,2,Not Placed
+8.35,2,55,6,2,Placed
+5.22,1,31,7,1,Placed
+6.56,3,50,7,1,Placed
+7.66,0,70,7,1,Not Placed
+7.04,2,74,4,0,Placed
+7.5,0,85,8,2,Placed
+6.72,1,69,6,3,Not Placed
+7.27,1,81,5,3,Placed
+7.08,2,72,6,4,Placed
+8.13,2,76,7,4,Placed
+7.4,1,78,6,1,Placed
+7.47,0,70,7,6,Placed
+6.87,0,77,8,3,Not Placed
+6.81,0,56,4,1,Placed
+6.85,2,35,7,2,Placed
+7.52,1,72,6,4,Placed
+6.86,1,69,8,2,Placed
+7.43,0,54,8,2,Not Placed
+8.86,0,49,6,1,Placed
+7.9,2,66,7,0,Not Placed
+6.94,0,73,8,1,Not Placed
+8.16,1,71,7,1,Not Placed
+6.87,3,52,8,5,Placed
+5.57,2,55,6,1,Placed
+6.39,1,73,5,2,Not Placed
+5.7,1,65,4,1,Not Placed
+6.92,3,77,6,4,Placed
+7.21,3,61,6,2,Placed
+8.54,0,73,6,1,Not Placed
+7.46,1,64,7,1,Placed
+7.02,1,56,7,1,Placed
+7.86,0,76,6,4,Placed
+5.43,1,53,7,3,Placed
+7.39,0,65,7,0,Placed
+7.82,3,67,5,0,Placed
+6.02,1,63,7,0,Placed
+8.12,0,76,5,1,Placed
+7.47,0,71,8,1,Placed
+6.87,2,70,6,3,Placed
+7.71,2,65,6,3,Placed
+9.02,0,87,3,2,Placed
+7.35,3,82,7,4,Placed
+7.4,1,76,6,1,Placed
+6.83,0,74,6,2,Placed
+6.52,1,57,6,0,Not Placed
+7.86,1,64,7,1,Placed
+6.52,2,72,7,1,Placed
+7.26,1,77,7,2,Not Placed
+6.82,1,75,8,2,Not Placed
+7.58,0,71,5,3,Placed
+7.47,1,89,5,2,Not Placed
+8.03,2,63,7,1,Placed
+6.79,1,77,7,2,Not Placed
+6.98,3,75,7,2,Placed
+6.42,1,70,4,2,Placed
+6.84,2,70,4,2,Not Placed
+7.5,3,70,6,1,Placed
+7.81,1,56,3,0,Placed
+6.46,2,69,6,0,Not Placed
+7.9,0,73,6,2,Placed
+8.28,1,68,5,3,Not Placed
+7.53,0,42,5,2,Not Placed
+8.7,0,45,6,2,Not Placed
+6.58,1,55,4,5,Placed
+6.2,1,63,5,2,Not Placed
+5.78,0,55,6,2,Placed
+8.4,2,72,6,2,Placed
+7.72,1,79,6,3,Placed
+7.16,0,81,8,2,Placed
+7.42,0,69,7,2,Placed
+6.3,0,78,5,4,Placed
+9.16,4,58,4,2,Placed
+7.3,2,63,5,1,Not Placed
+7.29,2,50,8,3,Placed
+7.78,1,79,3,1,Placed
+7.58,3,88,6,2,Not Placed
+7.38,3,60,6,1,Not Placed
+6.57,1,38,8,2,Not Placed
+7.58,2,53,7,1,Not Placed
+8.71,0,57,4,3,Placed
+8.28,3,49,8,2,Not Placed
+8.47,0,52,3,2,Placed
+6.79,2,67,7,2,Not Placed
+6.41,1,72,7,1,Placed
+7.1,0,40,9,3,Placed
+7.24,1,58,6,2,Not Placed
+8.08,3,65,5,2,Not Placed
+5.85,1,52,4,2,Not Placed
+8.42,0,67,8,0,Placed
+7.07,3,63,9,2,Placed
+6.86,0,59,5,3,Not Placed
+6.39,0,54,6,2,Placed
+5.88,2,68,8,4,Not Placed
+7.86,1,55,7,2,Placed
+7.26,1,44,6,2,Placed
+6.17,1,65,5,4,Not Placed
+6.16,1,50,5,1,Not Placed
+6.93,3,45,7,2,Not Placed
+8.54,1,66,5,1,Placed
+6.99,2,63,5,2,Not Placed
+6.0,0,54,7,3,Not Placed
+7.0,2,67,6,2,Not Placed
+6.98,1,70,7,2,Not Placed
+5.04,0,67,6,2,Not Placed
+7.16,1,67,5,2,Placed
+7.02,2,45,5,2,Not Placed
+7.76,1,80,7,0,Not Placed
+8.68,1,71,6,4,Not Placed
+8.1,1,53,6,0,Not Placed
+6.98,1,64,4,2,Not Placed
+6.31,0,67,7,1,Not Placed
+9.26,1,64,6,0,Placed
+7.25,1,86,7,1,Placed
+7.21,1,41,7,3,Not Placed
+7.18,1,47,6,1,Placed
+7.36,1,37,3,1,Placed
+7.08,2,65,8,4,Placed
+6.74,1,71,4,1,Not Placed
+6.76,1,69,8,3,Placed
+7.17,2,61,6,3,Not Placed
+6.77,1,69,4,3,Placed
+6.63,2,61,6,3,Placed
+7.29,0,73,4,1,Not Placed
+7.0,1,78,8,1,Not Placed
+8.4,0,53,5,0,Not Placed
+5.08,1,61,4,1,Placed
+8.07,2,63,7,1,Placed
+8.2,0,82,6,1,Not Placed
+5.54,1,55,7,4,Placed
+6.93,2,78,6,0,Placed
+6.9,1,47,8,2,Placed
+6.07,2,79,5,6,Placed
+6.58,1,75,4,3,Placed
+6.31,1,63,4,0,Placed
+8.6,1,76,7,2,Placed
+7.95,0,58,5,2,Placed
+8.22,0,53,8,2,Placed
+7.78,0,85,4,3,Placed
+6.3,0,58,8,0,Not Placed
+6.78,2,73,5,5,Placed
+7.59,0,78,8,5,Placed
+6.22,2,74,7,0,Not Placed
+7.77,0,72,6,2,Placed
+7.01,0,73,7,1,Placed
+6.9,0,77,8,5,Placed
+7.77,0,68,6,5,Placed
+7.56,1,64,3,3,Placed
+6.91,1,48,8,4,Not Placed
+8.13,3,68,6,1,Placed
+6.34,1,77,10,0,Placed
+7.69,2,51,5,3,Not Placed
+7.67,2,62,5,4,Placed
+6.95,0,70,7,1,Placed
+7.46,0,83,7,2,Placed
+6.2,1,51,7,3,Not Placed
+7.94,1,74,5,0,Placed
+7.05,1,60,4,1,Placed
+6.78,1,56,5,1,Placed
+8.04,2,53,4,1,Placed
+6.64,0,57,9,3,Placed
+6.07,2,70,4,4,Placed
+5.95,2,62,6,2,Not Placed
+7.68,0,73,7,1,Not Placed
+6.18,1,51,6,4,Not Placed
+8.6,1,73,5,5,Not Placed
+5.53,1,70,6,2,Placed
+8.56,1,46,5,1,Placed
+7.37,0,83,6,2,Placed
+7.12,0,69,7,1,Placed
+6.76,0,74,4,1,Not Placed
+7.52,0,78,8,0,Placed
+7.17,0,76,6,2,Placed
+8.08,1,63,5,2,Placed
+7.29,1,73,6,1,Placed
+7.32,1,43,8,2,Placed
+6.91,0,69,7,2,Not Placed
+7.15,1,85,6,4,Placed
+7.45,3,56,5,2,Not Placed
+5.83,1,75,7,6,Not Placed
+6.12,1,86,6,2,Not Placed
+7.79,0,73,9,0,Not Placed
+7.34,1,77,6,1,Placed
+7.05,1,46,9,3,Not Placed
+7.21,1,53,6,0,Not Placed
+7.48,1,82,4,0,Placed
+6.77,1,76,10,2,Placed
+6.58,2,70,4,1,Placed
+7.36,2,61,3,2,Placed
+6.42,1,68,3,3,Not Placed
+7.53,2,85,10,2,Placed
+5.84,0,63,9,0,Placed
+8.02,1,73,6,2,Not Placed
+7.58,1,73,7,2,Placed
+7.4,2,57,6,1,Not Placed
+7.99,2,57,3,0,Not Placed
+8.53,0,83,8,1,Not Placed
+8.01,0,71,8,1,Placed
+5.73,0,56,4,0,Not Placed
+6.18,1,61,6,1,Not Placed
+6.7,0,53,6,4,Placed
+7.22,1,77,6,4,Placed
+7.61,1,61,5,2,Placed
+6.62,0,62,6,5,Not Placed
+7.35,1,75,5,1,Not Placed
+6.6,3,44,8,3,Placed
+6.71,3,64,6,3,Not Placed
+6.07,0,64,5,3,Not Placed
+6.46,0,61,6,1,Not Placed
+6.12,1,58,6,0,Placed
+6.42,1,56,6,3,Placed
+8.04,1,68,7,2,Placed
+6.44,1,52,6,2,Not Placed
+9.31,1,66,5,2,Placed
+7.59,3,58,4,3,Not Placed
+7.35,1,59,6,0,Placed
+6.51,1,67,8,2,Placed
+7.76,3,59,6,2,Not Placed
+6.74,0,80,5,3,Placed
+7.3,0,63,5,2,Not Placed
+9.25,1,77,3,3,Not Placed
+7.12,0,55,8,0,Not Placed
+8.12,1,55,7,2,Not Placed
+6.64,0,45,7,3,Not Placed
+7.17,0,59,6,3,Placed
+8.62,0,62,5,1,Placed
+6.7,3,65,6,2,Placed
+8.65,0,73,5,1,Placed
+7.77,2,72,5,2,Placed
+6.75,4,78,5,2,Placed
+7.71,0,54,8,1,Not Placed
+7.98,1,65,9,0,Not Placed
+7.7,2,52,5,1,Placed
+5.94,2,69,6,3,Placed
+6.62,1,86,6,2,Not Placed
+7.0,0,50,5,3,Not Placed
+7.14,1,73,6,0,Placed
+7.7,0,77,7,3,Placed
+7.34,0,54,6,2,Not Placed
+6.13,2,70,7,2,Placed
+7.5,2,60,6,0,Not Placed
+7.69,2,63,3,0,Not Placed
+7.65,1,60,5,1,Placed
+8.06,1,62,8,2,Placed
+7.87,2,78,7,3,Not Placed
+7.57,0,64,3,2,Placed
+7.14,2,57,4,0,Placed
+5.87,1,65,7,2,Not Placed
+7.54,3,39,5,1,Not Placed
+7.37,1,55,3,3,Not Placed
+7.42,2,79,8,1,Placed
+6.18,2,63,7,4,Not Placed
+6.34,1,59,5,3,Placed
+8.04,0,67,8,2,Placed
+7.17,1,73,5,1,Placed
+7.75,0,80,5,0,Placed
+7.22,1,59,5,6,Placed
+7.22,2,59,3,5,Not Placed
+7.95,0,62,7,1,Placed
+6.79,2,77,7,2,Not Placed
+7.28,1,65,5,3,Not Placed
+6.83,1,90,7,3,Not Placed
+6.85,0,63,4,6,Not Placed
+6.95,0,86,7,2,Placed
+7.38,3,54,6,3,Not Placed
+6.82,1,48,5,2,Not Placed
+8.2,1,63,7,1,Placed
+6.48,1,78,5,2,Placed
+7.05,1,59,8,1,Placed
+6.85,1,57,7,0,Not Placed
+8.36,1,77,7,2,Placed
+7.36,1,73,5,4,Placed
+8.03,1,55,7,1,Placed
+6.01,3,54,8,1,Not Placed
+7.41,2,74,8,1,Not Placed
+7.91,1,45,5,6,Not Placed
+7.27,0,77,7,1,Placed
+8.05,0,73,8,1,Placed
+6.79,0,37,6,1,Not Placed
+8.33,4,65,8,3,Placed
+9.04,3,41,6,3,Placed
+6.91,3,50,4,5,Placed
+6.84,0,58,5,2,Not Placed
+8.36,1,49,4,1,Placed
+8.46,3,91,6,2,Placed
+6.78,2,75,6,5,Not Placed
+6.86,2,81,6,5,Placed
+6.97,1,63,8,3,Placed
+6.12,2,65,6,2,Placed
+6.47,0,83,6,6,Placed
+6.4,1,70,6,3,Not Placed
+6.59,0,72,3,1,Placed
+7.17,1,54,7,3,Not Placed
+7.39,1,54,6,1,Not Placed
+8.44,1,68,6,3,Placed
+6.4,0,69,6,1,Placed
+7.99,0,53,6,4,Not Placed
+7.03,2,69,4,1,Placed
+7.16,3,50,6,0,Not Placed
+7.74,1,65,5,3,Not Placed
+6.3,2,47,6,1,Placed
+7.51,0,80,4,0,Not Placed
+7.33,0,61,7,3,Placed
+7.59,2,56,6,1,Placed
+7.43,1,51,4,1,Not Placed
+9.16,1,50,7,2,Placed
+6.69,1,70,5,2,Placed
+6.78,2,77,5,3,Not Placed
+6.7,2,75,7,1,Placed
+6.76,1,81,8,1,Placed
+6.69,3,85,5,3,Placed
+8.15,1,76,6,3,Placed
+8.34,1,58,7,1,Placed
+6.74,0,67,8,2,Placed
+6.53,1,37,6,2,Not Placed
+7.58,0,72,7,0,Placed
+6.76,3,66,5,1,Not Placed
+7.71,1,84,4,2,Placed
+7.36,0,56,7,2,Not Placed
+5.99,1,71,5,1,Not Placed
+8.44,0,52,5,3,Placed
+8.64,0,63,7,4,Placed
+6.71,0,45,6,0,Placed
+6.89,0,81,6,3,Not Placed
+7.43,1,77,4,2,Not Placed
+7.47,0,59,5,2,Not Placed
+7.73,0,68,8,4,Placed
+8.81,2,65,5,0,Placed
+7.06,2,57,6,3,Placed
+6.56,0,66,6,1,Not Placed
+6.1,1,59,4,1,Not Placed
+6.62,1,76,8,2,Placed
+7.17,1,62,6,2,Not Placed
+8.64,0,93,6,1,Placed
+6.79,2,64,8,0,Placed
+7.38,1,66,7,3,Placed
+7.19,0,71,9,5,Placed
+8.15,0,75,5,0,Placed
+9.22,1,65,9,1,Placed
+6.78,0,71,7,0,Not Placed
+6.81,1,67,9,1,Placed
+8.04,1,55,7,3,Placed
+7.75,1,52,5,0,Not Placed
+8.68,1,73,5,1,Placed
+7.67,2,83,3,3,Placed
+6.91,0,45,3,1,Not Placed
+7.67,2,47,5,1,Placed
+8.09,1,47,8,3,Placed
+7.86,2,74,5,1,Not Placed
+7.61,2,75,5,2,Placed
+8.05,0,53,7,3,Not Placed
+8.14,3,91,5,3,Not Placed
+8.31,0,60,9,2,Placed
+7.72,2,82,6,4,Placed
+7.07,1,74,7,1,Placed
+7.32,1,53,6,0,Placed
+8.17,5,59,6,3,Placed
+6.55,1,54,8,2,Not Placed
+7.49,1,48,6,4,Placed
+6.89,3,61,8,1,Placed
+7.22,0,50,5,1,Placed
+8.22,1,62,4,2,Placed
+7.35,1,88,3,1,Placed
+7.24,1,73,8,3,Not Placed
+6.11,2,58,7,2,Placed
+7.8,0,57,6,4,Not Placed
+7.72,0,60,6,1,Placed
+8.93,2,89,8,1,Placed
+6.95,1,51,6,3,Not Placed
+7.38,1,64,3,3,Not Placed
+7.4,2,70,3,0,Placed
+8.46,1,79,4,2,Placed
+7.12,2,61,6,3,Placed
+7.42,0,53,5,2,Placed
+7.69,3,68,8,0,Not Placed
+7.35,0,80,4,2,Placed
+6.84,3,61,5,2,Not Placed
+7.36,0,54,3,4,Not Placed
+8.06,2,66,5,1,Placed
+6.38,1,45,6,2,Not Placed
+7.31,0,62,8,1,Placed
+6.64,0,79,6,6,Placed
+8.16,0,75,7,0,Not Placed
+5.98,1,63,8,2,Not Placed
+6.75,1,84,7,3,Placed
+7.5,0,87,5,1,Placed
+8.45,0,72,7,3,Placed
+7.15,1,47,8,1,Placed
+6.76,0,42,6,1,Placed
+8.7,3,81,7,2,Placed
+6.04,0,67,7,1,Not Placed
+5.44,1,84,5,3,Placed
+7.55,1,48,7,2,Placed
+6.8,1,63,5,2,Not Placed
+6.38,3,77,7,0,Placed
+7.77,2,56,6,2,Placed
+7.4,3,77,6,4,Placed
+6.75,2,63,7,2,Placed
+6.18,1,65,3,2,Placed
+7.9,3,50,7,2,Not Placed
+7.72,0,68,7,3,Placed
+7.12,2,91,5,4,Placed
+8.68,0,69,6,4,Placed
+6.34,2,55,5,1,Not Placed
+5.98,1,81,5,2,Not Placed
+6.65,1,55,6,6,Not Placed
+7.16,0,85,10,6,Placed
+7.39,1,49,7,2,Placed
+7.01,0,68,5,4,Not Placed
+7.48,1,83,7,2,Placed
+6.2,2,54,7,0,Placed
+8.36,1,65,3,0,Placed
+7.13,0,78,6,5,Not Placed
+8.09,1,37,6,1,Not Placed
+7.47,2,76,6,2,Placed
+7.57,0,63,6,0,Placed
+7.66,0,82,6,1,Placed
+7.56,1,55,5,2,Placed
+7.71,1,48,6,0,Not Placed
+8.26,2,58,6,4,Placed
+7.36,2,58,8,1,Placed
+7.77,1,62,5,2,Not Placed
+7.13,1,59,6,1,Not Placed
+8.35,4,40,5,2,Not Placed
+6.66,3,63,8,2,Placed
+8.64,2,67,7,3,Not Placed
+7.17,1,62,5,1,Not Placed
+6.06,0,68,7,2,Not Placed
+7.3,0,66,4,0,Not Placed
+6.66,1,48,6,1,Not Placed
+7.87,2,61,8,0,Placed
+6.68,1,66,3,4,Placed
+6.84,0,62,4,2,Not Placed
+5.69,3,47,6,1,Not Placed
+6.84,1,79,5,5,Placed
+5.26,0,53,6,1,Not Placed
+5.93,0,50,6,3,Placed
+7.81,0,65,3,2,Placed
+7.83,1,61,7,1,Placed
+7.54,2,72,4,1,Placed
+6.43,0,75,6,3,Not Placed
+7.16,1,73,5,2,Not Placed
+7.2,2,64,10,0,Placed
+6.27,1,71,6,1,Not Placed
+8.4,1,46,7,0,Placed
+7.9,0,78,7,2,Placed
+7.02,0,60,7,2,Not Placed
+7.22,1,88,6,2,Placed
+7.37,0,78,5,3,Placed
+5.57,3,62,6,4,Not Placed
+7.0,2,65,3,2,Not Placed
+6.65,2,79,7,2,Placed
+6.4,0,37,10,3,Placed
+6.98,1,63,6,3,Placed
+8.64,3,85,7,1,Placed
+7.71,0,75,4,0,Not Placed
+6.74,2,54,5,2,Not Placed
+7.66,1,68,7,3,Placed
+8.32,0,53,4,1,Not Placed
+7.94,0,60,5,2,Not Placed
+7.25,0,69,7,5,Placed
+6.68,0,71,7,5,Placed
+7.76,1,73,6,3,Not Placed
+7.51,2,79,6,4,Not Placed
+7.92,3,50,6,3,Placed
+7.71,0,65,4,4,Placed
+8.04,4,54,6,4,Placed
+6.77,1,60,6,6,Not Placed
+8.25,0,55,6,1,Placed
+7.36,1,70,3,2,Placed
+8.86,2,77,8,3,Placed
+6.65,3,78,4,0,Placed
+8.59,1,51,6,3,Placed
+7.36,1,63,6,2,Not Placed
+6.68,1,51,5,2,Placed
+6.81,1,51,6,1,Placed
+6.94,2,57,5,0,Placed
+7.54,0,69,9,2,Placed
+7.62,3,71,6,2,Placed
+6.74,0,72,7,2,Not Placed
+7.18,4,72,4,2,Placed
+8.91,1,54,7,2,Placed
+8.58,1,79,5,4,Placed
+7.55,0,74,4,2,Placed
+7.23,2,60,4,3,Not Placed
+7.3,2,60,5,2,Placed
+7.69,2,57,6,3,Placed
+6.38,1,49,10,1,Placed
+6.99,3,72,10,5,Placed
+5.87,3,74,6,2,Placed
+7.52,2,53,7,1,Not Placed
+7.72,1,50,4,5,Placed
+6.81,1,53,3,3,Placed
+8.46,1,66,6,2,Placed
+6.22,1,48,7,2,Not Placed
+6.03,0,78,7,2,Placed
+7.38,3,77,8,2,Placed
+8.04,3,70,6,3,Placed
+8.55,3,74,6,1,Placed
+6.83,0,65,7,1,Placed
+8.06,1,70,8,2,Placed
+7.17,0,49,5,2,Placed
+7.06,0,81,6,0,Not Placed
+7.91,1,59,7,3,Placed
+7.72,1,63,6,0,Placed
+5.94,1,94,5,0,Placed
+8.38,0,62,6,2,Not Placed
+8.3,2,73,7,3,Placed
+6.7,1,71,5,0,Placed
+7.52,3,49,4,1,Not Placed
+7.6,1,53,9,3,Placed
+7.41,2,89,6,1,Placed
+6.76,1,71,7,3,Not Placed
+6.66,1,64,6,1,Not Placed
+7.18,1,58,8,1,Not Placed
+8.14,2,68,6,2,Placed
+7.63,1,69,7,3,Not Placed
+6.9,1,67,4,0,Not Placed
+7.82,2,77,3,1,Placed
+4.92,2,54,5,3,Placed
+8.12,0,52,4,1,Not Placed
+5.81,2,77,3,5,Placed
+6.91,0,90,6,1,Placed
+6.3,0,75,3,1,Placed
+6.16,1,80,7,5,Placed
+8.13,2,64,8,2,Not Placed
+6.83,1,68,4,1,Placed
+7.48,1,68,6,2,Placed
+7.16,2,64,9,1,Placed
+7.58,0,81,5,1,Not Placed
+7.26,1,78,7,3,Not Placed
+6.17,2,60,10,3,Placed
+8.0,3,45,3,3,Placed
+6.8,0,64,4,1,Not Placed
+5.95,0,51,7,2,Placed
+6.86,1,65,9,3,Placed
+8.4,1,52,5,2,Not Placed
+7.88,1,80,10,0,Placed
+6.92,0,73,6,1,Placed
+6.92,1,72,3,1,Not Placed
+6.94,1,77,8,1,Placed
+8.86,1,69,5,3,Placed
+7.51,0,71,7,1,Placed
+7.54,0,82,4,0,Placed
+8.02,2,63,5,3,Not Placed
+7.39,0,72,4,2,Not Placed
+6.99,1,52,4,3,Not Placed
+7.04,2,65,6,2,Placed
+7.14,0,92,7,2,Placed
+7.17,2,74,5,2,Not Placed
+7.78,1,63,4,5,Not Placed
+7.24,0,68,4,0,Placed
+7.79,1,64,7,2,Not Placed
+7.14,2,67,6,2,Placed
+7.26,0,60,7,2,Placed
+5.6,1,70,8,2,Placed
+7.93,1,71,7,0,Not Placed
+7.48,1,65,7,3,Placed
+8.0,0,66,10,1,Not Placed
+4.88,0,69,6,0,Placed
+8.87,0,58,10,3,Placed
+7.09,1,70,8,1,Placed
+8.09,0,74,6,1,Placed
+6.37,0,82,7,4,Placed
+7.69,3,68,6,1,Not Placed
+6.36,1,58,4,4,Not Placed
+6.7,2,63,6,2,Placed
+8.73,0,51,4,2,Placed
+7.05,0,73,6,1,Not Placed
+7.37,2,40,7,2,Placed
+7.9,0,77,6,0,Not Placed
+7.6,2,78,6,1,Not Placed
+7.32,1,30,6,6,Not Placed
+7.49,3,80,7,4,Placed
+9.12,2,77,6,2,Placed
+7.15,1,61,6,0,Placed
+7.36,2,50,7,4,Placed
+8.04,1,54,6,2,Placed
+8.08,1,55,3,2,Not Placed
+8.15,0,80,5,1,Not Placed
+7.71,1,59,5,3,Placed
+6.29,1,75,6,3,Placed
+8.51,2,63,6,1,Placed
+6.28,0,65,3,2,Not Placed
+7.44,2,46,4,1,Placed
+6.6,1,51,5,0,Not Placed
+7.15,1,80,6,4,Placed
+7.46,0,63,8,1,Placed
+7.46,0,68,4,4,Placed
+7.54,0,86,5,3,Placed
+8.49,0,63,6,1,Placed
+7.56,1,62,5,3,Not Placed
+7.0,0,79,6,1,Not Placed
+7.97,0,65,7,0,Not Placed
+8.15,2,68,5,2,Placed
+6.22,1,76,6,0,Not Placed
+7.68,1,65,6,3,Not Placed
+7.76,3,74,4,2,Placed
+6.96,2,63,6,2,Placed
+8.3,1,76,7,2,Not Placed
+7.08,0,70,8,4,Placed
+7.3,0,62,8,0,Not Placed
+7.06,1,65,5,0,Placed
+7.21,1,35,5,2,Not Placed
+6.32,1,79,6,3,Placed
+6.05,1,49,5,3,Placed
+8.48,0,52,8,1,Not Placed
+6.52,1,59,6,1,Not Placed
+6.41,2,43,6,0,Not Placed
+5.48,2,70,7,2,Placed
+6.69,2,69,6,2,Placed
+6.14,0,59,6,4,Placed
+8.51,2,56,6,3,Placed
+8.01,0,56,6,0,Placed
+6.65,1,72,5,2,Placed
+9.0,2,45,9,2,Not Placed
+7.99,3,60,5,1,Placed
+6.94,2,46,8,5,Placed
+5.2,0,74,7,0,Not Placed
+9.03,0,60,5,0,Not Placed
+6.09,2,71,7,3,Placed
+5.88,2,79,7,2,Placed
+8.02,1,80,9,3,Placed
+9.15,1,52,4,3,Placed
+8.31,1,68,6,1,Not Placed
+7.65,0,78,8,4,Placed
+7.68,1,73,7,4,Not Placed
+7.88,1,74,7,0,Not Placed
+7.81,1,43,8,3,Placed
+7.42,1,73,6,5,Placed
+7.28,3,55,3,2,Not Placed
+7.15,1,72,5,0,Placed
+6.6,1,72,9,1,Placed
+6.98,2,72,6,1,Placed
+5.85,1,63,5,3,Not Placed
+7.12,3,80,8,1,Placed
+6.41,0,71,7,0,Placed
+6.32,2,68,6,2,Not Placed
+7.34,2,53,7,2,Not Placed
+8.31,0,69,4,0,Not Placed
+7.93,0,88,5,2,Not Placed
+5.94,2,48,6,3,Not Placed
+6.41,3,73,8,0,Not Placed
+7.95,1,75,5,1,Placed
+6.41,2,85,6,2,Placed
+7.02,1,73,8,1,Placed
+7.64,1,65,10,0,Placed
+6.43,1,70,5,1,Placed
+7.28,0,61,6,1,Not Placed
+6.13,1,79,4,2,Placed
+6.72,0,46,6,1,Placed
+7.46,1,59,6,5,Placed
+5.93,0,70,8,3,Not Placed
+7.55,1,79,4,1,Placed
+7.18,3,64,4,2,Not Placed
+7.64,0,55,8,3,Placed
+7.38,0,62,5,2,Not Placed
+8.29,3,60,6,3,Placed
+7.3,0,61,6,3,Placed
+6.86,1,59,5,3,Not Placed
+7.3,0,59,5,2,Placed
+7.63,3,44,8,1,Placed
+7.24,2,68,7,2,Placed
+7.23,2,73,6,0,Not Placed
+6.64,4,82,6,2,Not Placed
+6.67,0,75,6,2,Not Placed
+6.08,1,74,7,1,Placed
+8.6,2,68,8,2,Placed
+6.2,1,43,6,2,Not Placed
+6.65,2,68,7,2,Placed
+6.63,2,66,7,4,Placed
+7.92,0,77,7,2,Placed
+6.96,2,71,8,3,Placed
+8.2,0,63,6,1,Placed
+6.66,2,88,5,3,Placed
+7.42,0,75,5,1,Placed
+6.53,2,69,7,2,Placed
+8.92,1,70,6,0,Placed
+6.25,2,65,9,2,Placed
+7.45,3,65,6,2,Placed
+7.71,1,38,5,0,Placed
+7.53,1,54,6,2,Placed
+7.05,1,58,8,0,Not Placed
+7.1,1,70,5,2,Placed
+7.24,3,45,5,5,Placed
+7.08,1,58,6,1,Not Placed
+7.97,0,57,5,2,Not Placed
+8.97,2,66,4,3,Placed
+6.75,2,70,4,2,Not Placed
+6.1,0,57,6,1,Not Placed
+7.13,1,58,7,1,Placed
+9.26,0,56,5,1,Not Placed
+6.56,1,60,6,0,Placed
+8.51,1,64,6,3,Placed
+8.54,1,80,4,0,Placed
+6.76,3,52,7,1,Not Placed
+7.66,0,86,6,0,Placed
+8.5,1,50,7,2,Placed
+6.9,3,76,7,2,Placed
+7.04,0,59,10,1,Placed
+6.73,1,54,4,2,Placed
+6.39,0,80,5,1,Not Placed
+6.68,1,65,9,4,Placed
+6.22,1,65,7,1,Placed
+7.23,4,61,6,1,Placed
+6.58,1,58,5,3,Not Placed
+7.39,0,62,6,3,Not Placed
+5.96,1,30,6,4,Placed
+7.46,1,42,4,2,Not Placed
+7.87,1,69,7,1,Placed
+5.61,0,79,3,2,Not Placed
+7.5,0,81,5,4,Placed
+8.18,0,53,5,0,Placed
+6.23,0,67,9,1,Placed
+8.54,1,38,6,1,Placed
+7.54,1,60,6,2,Not Placed
+6.64,2,74,5,2,Placed
+7.16,1,64,7,4,Placed
+7.65,1,61,10,2,Placed
+7.26,2,64,7,1,Placed
+7.63,1,80,5,1,Placed
+6.46,2,62,3,2,Not Placed
+7.34,0,65,7,1,Placed
+6.07,2,83,5,5,Placed
+7.11,0,62,5,2,Not Placed
+6.48,2,45,7,2,Not Placed
+6.61,1,81,5,1,Placed
+8.19,1,77,6,3,Placed
+8.07,3,38,7,1,Not Placed
+7.69,0,63,5,2,Placed
+6.33,1,64,4,0,Not Placed
+6.95,2,81,7,0,Not Placed
+8.17,0,64,7,4,Placed
+7.31,0,66,5,0,Placed
+9.06,3,67,5,0,Placed
+7.51,1,59,4,1,Not Placed
+7.35,0,80,7,2,Not Placed
+6.95,1,55,9,3,Placed
+7.31,0,59,7,1,Placed
+7.08,2,64,6,2,Not Placed
+7.77,1,48,7,4,Not Placed
+7.97,4,86,5,2,Placed
+6.57,1,64,7,1,Placed
+6.14,1,74,4,1,Placed
+5.73,1,53,6,1,Placed
+7.61,2,73,8,2,Not Placed
+6.32,1,74,7,2,Placed
+5.48,0,76,7,1,Not Placed
+7.51,2,87,7,0,Placed
+9.19,1,58,5,2,Placed
+7.2,0,62,6,2,Not Placed
+7.87,2,54,7,2,Not Placed
+7.27,1,63,6,2,Placed
+7.12,1,72,6,2,Placed
+7.94,0,72,5,1,Not Placed
+6.97,0,84,6,1,Not Placed
+7.41,1,70,5,3,Placed
+7.46,3,65,6,1,Placed
+6.67,1,51,6,2,Not Placed
+7.99,1,75,4,2,Not Placed
+7.06,5,63,10,2,Not Placed
+6.6,3,75,4,5,Placed
+7.63,3,59,6,0,Not Placed
+6.48,2,79,6,2,Placed
+7.22,2,69,5,4,Placed
+7.19,1,76,6,1,Not Placed
+8.07,1,69,5,2,Placed
+7.58,0,53,7,1,Not Placed
+7.18,3,60,6,1,Placed
+7.85,1,49,7,1,Placed
+8.31,1,67,8,0,Placed
+7.65,1,47,6,0,Placed
+7.21,0,68,7,2,Placed
+6.15,1,30,8,0,Not Placed
+6.35,0,74,6,2,Placed
+6.96,3,51,7,1,Not Placed
+6.71,3,53,5,0,Placed
+7.05,3,81,8,6,Placed
+7.25,0,68,5,0,Placed
+7.62,0,75,7,2,Placed
+7.14,0,52,7,2,Placed
+7.59,1,76,4,2,Placed
+7.25,0,63,5,1,Not Placed
+5.62,0,66,5,2,Not Placed
+6.45,0,82,8,1,Placed
+7.08,0,51,4,2,Not Placed
+6.23,2,75,6,2,Placed
+7.68,1,69,7,3,Not Placed
+8.42,0,62,6,1,Not Placed
+8.18,3,51,8,2,Placed
+7.03,0,62,3,1,Not Placed
+8.39,3,55,7,2,Placed
+7.32,3,79,6,3,Placed
+6.93,3,66,4,3,Not Placed
+6.71,2,56,4,0,Not Placed
+6.96,2,47,8,5,Placed
+6.89,2,59,7,4,Not Placed
+7.34,3,79,7,0,Placed
+7.33,1,66,7,2,Placed
+7.2,1,62,4,3,Placed
+7.55,2,85,6,1,Placed
+8.15,0,60,8,5,Placed
+7.96,2,55,5,3,Placed
+6.01,3,69,8,1,Not Placed
+5.16,1,70,5,1,Not Placed
+7.95,1,57,6,2,Not Placed
+6.11,3,55,7,4,Not Placed
+7.02,0,82,7,2,Not Placed
+6.26,0,59,6,1,Placed
+5.76,2,47,8,2,Placed
+7.63,3,67,7,3,Not Placed
+7.81,2,75,4,1,Not Placed
+6.74,0,62,9,2,Placed
+5.13,1,71,5,5,Placed
+6.76,1,52,9,0,Not Placed
+7.51,1,72,6,2,Not Placed
+6.02,1,53,5,0,Placed
+7.35,0,68,7,0,Placed
+7.19,1,74,5,0,Not Placed
+7.66,1,66,3,2,Placed
+7.3,3,50,6,1,Placed
+6.42,0,50,7,3,Not Placed
+8.16,0,84,8,2,Placed
+7.07,0,55,4,2,Placed
+7.18,0,74,7,2,Placed
+6.45,1,66,6,5,Placed
+6.85,1,52,6,4,Not Placed
+6.49,1,58,7,4,Placed
+7.06,0,85,5,1,Placed
+8.57,1,95,6,0,Placed
+6.1,0,61,8,2,Placed
+5.91,2,60,8,6,Placed
+8.38,0,45,4,1,Not Placed
+7.03,4,45,5,1,Placed
+6.66,0,54,6,2,Not Placed
+8.03,1,59,7,1,Not Placed
+6.72,2,64,6,1,Placed
+8.66,4,73,6,0,Placed
+7.74,0,67,8,1,Not Placed
+6.81,2,73,5,0,Not Placed
+8.93,1,57,8,2,Not Placed
+6.72,0,64,4,6,Not Placed
+7.79,1,60,5,1,Not Placed
+7.44,1,49,4,6,Not Placed
+8.24,1,41,6,1,Placed
+8.45,1,56,7,2,Placed
+7.23,0,35,6,1,Placed
+6.6,1,51,5,4,Not Placed
+7.57,2,71,4,3,Placed
+6.66,2,67,9,2,Placed
+8.81,0,65,6,1,Placed
+7.31,2,79,5,3,Placed
+6.91,1,56,8,3,Placed
+7.35,2,73,5,2,Placed
+6.12,1,55,5,2,Placed
+6.42,0,68,5,3,Not Placed
+8.16,2,66,5,4,Placed
+6.67,2,67,4,3,Not Placed
+6.36,2,60,5,3,Placed
+7.63,5,68,10,4,Placed
+8.15,2,69,4,3,Placed
+7.78,0,47,4,2,Not Placed
+8.0,2,75,6,2,Placed
+6.59,3,50,6,3,Placed
+6.06,1,54,7,2,Placed
+8.4,0,67,5,1,Placed
+6.94,1,72,5,2,Placed
+7.0,3,67,9,1,Not Placed
+8.26,0,68,4,0,Not Placed
+7.64,0,51,7,1,Placed
+7.56,1,58,7,1,Not Placed
+8.93,0,40,7,2,Placed
+6.69,1,53,6,5,Placed
+7.94,1,48,4,1,Not Placed
+7.25,0,65,8,2,Placed
+7.41,0,93,5,1,Placed
+8.42,1,74,8,4,Placed
+7.61,3,38,7,0,Placed
+7.63,1,46,5,1,Not Placed
+8.06,2,49,7,3,Not Placed
+6.91,1,43,8,1,Placed
+6.53,0,61,6,1,Not Placed
+6.36,0,67,5,2,Placed
+5.63,1,49,3,0,Not Placed
+8.84,0,62,5,1,Not Placed
+6.32,1,67,7,3,Placed
+7.02,1,73,4,3,Not Placed
+6.98,0,66,7,3,Not Placed
+7.45,1,68,6,1,Not Placed
+7.85,1,64,7,3,Placed
+7.89,1,52,3,0,Not Placed
+6.73,2,55,4,3,Not Placed
+7.07,1,49,5,3,Placed
+7.43,1,82,9,1,Placed
+7.0,1,47,5,1,Not Placed
+8.49,2,76,6,4,Placed
+7.59,2,47,9,0,Placed
+7.79,0,74,7,4,Placed
+7.73,3,76,7,1,Placed
+8.14,0,78,5,3,Placed
+7.34,1,52,8,1,Placed
+6.16,0,66,8,2,Not Placed
+7.52,0,57,7,1,Not Placed
+6.68,1,54,6,1,Not Placed
+6.78,0,65,7,2,Placed
+7.67,1,74,4,2,Not Placed
+8.19,0,57,8,1,Not Placed
+7.22,0,68,5,1,Placed
+7.45,1,54,6,4,Placed
+8.56,0,52,8,1,Placed
+7.39,2,61,8,2,Placed
+9.28,1,61,4,2,Not Placed
+7.65,1,73,5,0,Placed
+5.79,0,49,7,2,Not Placed
+7.8,1,90,3,0,Placed
+7.5,2,43,8,1,Placed
+8.23,1,67,6,2,Placed
+7.74,0,61,8,3,Not Placed
+7.09,2,57,5,0,Not Placed
+6.22,4,62,5,1,Placed
+7.03,2,73,8,2,Placed
+6.52,0,74,6,0,Placed
+6.74,4,62,4,3,Not Placed
+7.67,0,68,7,1,Placed
+8.54,0,49,4,3,Not Placed
+7.52,0,62,8,4,Placed
+6.24,3,69,6,3,Placed
+7.56,0,37,5,1,Not Placed
+8.16,0,65,8,3,Placed
+6.71,0,62,8,1,Not Placed
+7.09,1,80,6,1,Placed
+7.21,0,67,9,1,Not Placed
+6.57,1,70,9,3,Placed
+7.72,1,61,6,0,Placed
+7.1,1,72,8,2,Placed
+7.54,1,71,8,0,Placed
+6.49,2,49,4,3,Not Placed
+6.85,2,68,6,5,Placed
+7.78,0,79,5,2,Placed
+6.9,1,76,5,1,Placed
+8.58,0,65,6,3,Placed
+6.88,1,68,6,2,Not Placed
+7.38,0,75,4,2,Not Placed
+7.95,2,51,7,2,Placed
+6.07,2,70,6,3,Not Placed
+5.79,1,41,8,4,Not Placed
+5.98,3,75,8,1,Placed
+8.21,2,60,5,1,Placed
+6.76,2,63,8,3,Placed
+9.25,2,58,7,0,Placed
+6.75,1,64,6,3,Placed
+7.35,2,68,5,1,Placed
+8.43,1,74,4,0,Placed
+8.8,1,80,4,1,Placed
+8.85,1,65,3,0,Placed
+8.17,0,45,6,0,Not Placed
+8.02,0,80,3,2,Not Placed
+7.67,0,47,5,2,Not Placed
+7.82,2,59,7,1,Placed
+6.76,3,59,8,0,Placed
+6.55,1,65,4,4,Placed
+7.2,2,49,7,1,Not Placed
+7.06,1,49,6,3,Not Placed
+6.84,2,64,5,1,Not Placed
+7.76,1,55,6,0,Placed
+7.96,3,81,5,0,Placed
+7.27,0,58,6,1,Not Placed
+8.38,0,52,6,2,Not Placed
+6.29,0,85,8,1,Placed
+7.05,1,70,8,2,Placed
+6.63,2,95,5,2,Placed
+5.71,0,41,6,2,Not Placed
+7.13,0,67,7,1,Not Placed
+7.1,1,70,6,3,Placed
+8.41,0,65,7,1,Placed
+7.7,2,60,7,2,Not Placed
+6.38,1,79,8,0,Placed
+8.68,2,70,6,5,Placed
+8.18,1,44,4,3,Not Placed
+7.67,0,54,6,6,Not Placed
+7.02,1,51,5,1,Placed
+6.43,1,63,7,1,Not Placed
+6.9,1,76,8,1,Placed
+8.07,1,60,8,0,Not Placed
+8.71,0,61,7,4,Not Placed
+8.43,3,53,5,0,Placed
+6.81,0,74,8,2,Not Placed
+6.3,2,79,7,4,Placed
+7.31,1,64,5,3,Not Placed
+5.79,5,83,7,2,Placed
+7.46,1,58,6,1,Placed
+7.08,1,48,3,2,Not Placed
+6.83,1,74,5,2,Not Placed
+5.92,2,63,6,1,Not Placed
+7.61,1,58,6,2,Placed
+6.77,1,65,4,2,Placed
+6.26,1,45,7,0,Not Placed
+4.9,0,44,7,0,Placed
+7.18,1,66,4,5,Placed
+8.62,1,70,10,1,Placed
+8.53,1,81,4,6,Not Placed
+6.83,1,75,5,1,Placed
+6.72,1,72,7,4,Not Placed
+7.58,2,80,5,2,Placed
+6.4,0,70,8,0,Placed
+7.44,0,60,6,4,Not Placed
+7.81,0,75,5,2,Not Placed
+8.18,0,75,7,2,Placed
+7.12,0,64,3,1,Not Placed
+7.04,1,50,7,0,Not Placed
+6.5,1,43,8,1,Placed
+6.54,2,75,3,3,Placed
+7.02,0,70,5,2,Placed
+7.49,0,72,4,4,Placed
+7.93,0,75,6,0,Placed
+6.56,1,54,9,0,Placed
+8.39,0,42,6,3,Placed
+6.98,0,71,6,1,Placed
+7.18,2,79,3,4,Placed
+6.6,1,69,4,3,Not Placed
+5.26,0,47,6,3,Not Placed
+7.91,1,67,6,1,Placed
+7.79,1,51,7,5,Not Placed
+6.97,1,46,7,1,Not Placed
+7.25,1,64,5,1,Not Placed
+7.61,1,66,6,2,Placed
+5.95,1,63,5,0,Placed
+6.78,0,70,5,1,Not Placed
+7.84,0,55,5,1,Placed
+6.2,3,66,7,0,Not Placed
+7.43,2,59,3,5,Placed
+6.11,1,61,3,4,Not Placed
+7.57,3,68,10,0,Placed
+7.17,0,77,5,1,Placed
+5.91,2,68,8,2,Not Placed
+8.13,0,72,6,3,Placed
+6.61,0,65,5,3,Placed
+6.55,1,70,7,4,Placed
+7.36,1,77,6,4,Placed
+8.12,1,87,6,2,Placed
+6.39,0,79,6,1,Not Placed
+7.25,1,64,7,5,Not Placed
+7.54,0,78,5,1,Not Placed
+7.75,0,71,5,6,Placed
+7.34,0,57,5,3,Placed
+6.91,2,71,4,1,Not Placed
+6.54,2,51,9,1,Not Placed
+7.27,2,71,5,2,Placed
+6.34,0,86,7,4,Placed
+4.86,0,74,5,1,Not Placed
+7.55,0,79,7,1,Placed
+7.92,2,60,6,4,Placed
+5.31,3,70,3,0,Not Placed
+6.39,1,73,6,1,Not Placed
+7.7,0,61,7,3,Placed
+8.85,0,73,5,2,Placed
+7.22,2,70,9,0,Not Placed
+6.62,2,73,7,1,Not Placed
+7.05,0,52,7,2,Placed
+8.3,2,80,7,1,Placed
+6.68,2,70,3,0,Not Placed
+6.56,0,63,7,1,Not Placed
+6.81,0,63,9,3,Placed
+6.44,1,64,7,0,Placed
+7.3,2,55,6,3,Placed
+8.5,3,79,4,3,Placed
+7.46,3,76,4,2,Not Placed
+7.0,1,77,4,1,Placed
+6.97,0,83,5,4,Not Placed
+5.95,2,67,4,1,Placed
+7.91,2,45,6,3,Placed
+7.14,1,72,6,1,Not Placed
+7.06,1,72,3,3,Not Placed
+9.75,3,83,5,2,Placed
+7.44,0,77,5,2,Not Placed
+6.6,1,66,5,3,Placed
+6.86,0,63,6,0,Not Placed
+8.12,1,77,6,2,Placed
+7.29,0,33,5,3,Not Placed
+6.05,1,67,5,2,Not Placed
+7.94,2,76,6,4,Placed
+6.67,2,63,8,5,Not Placed
+8.7,0,60,4,3,Placed
+8.06,2,68,8,0,Placed
+6.84,3,81,4,0,Placed
+8.22,0,70,7,1,Not Placed
+7.25,1,56,8,3,Not Placed
+7.88,4,79,4,1,Placed
+7.59,1,81,7,1,Placed
+6.52,3,55,4,3,Placed
+6.69,2,95,8,3,Placed
+8.02,2,64,4,0,Placed
+6.93,2,76,5,2,Placed
+6.88,1,73,6,2,Not Placed
+6.44,0,56,7,3,Placed
+7.54,1,59,6,1,Not Placed
+8.85,4,65,7,1,Placed
+6.35,1,42,5,1,Placed
+7.22,2,74,4,1,Placed
+8.33,1,42,8,4,Not Placed
+7.14,2,65,7,2,Not Placed
+7.56,2,56,5,2,Placed
+6.35,0,71,4,4,Placed
+7.54,1,38,8,2,Not Placed
+7.05,0,45,8,1,Not Placed
+7.99,4,57,6,1,Not Placed
+8.15,0,71,5,6,Placed
+9.27,1,67,6,0,Not Placed
+7.66,1,77,6,3,Placed
+7.46,0,66,7,4,Placed
+7.36,1,64,4,4,Placed
+6.92,0,52,5,2,Placed
+7.47,1,62,6,2,Placed
+6.96,0,64,6,2,Placed
+7.33,1,40,7,4,Placed
+8.25,1,54,6,2,Not Placed
+6.39,1,70,9,1,Not Placed
+8.11,1,67,5,2,Placed
+8.25,3,61,8,2,Placed
+7.11,0,57,5,2,Not Placed
+5.5,1,44,5,0,Placed
+6.71,3,38,7,1,Placed
+8.24,3,61,8,6,Placed
+7.18,0,82,5,1,Placed
+6.4,1,65,7,3,Not Placed
+6.8,2,77,6,1,Not Placed
+7.87,1,50,3,3,Not Placed
+7.64,0,68,6,5,Placed
+7.01,0,56,4,1,Not Placed
+6.91,1,56,8,1,Placed
+6.89,0,73,8,3,Placed
+6.46,1,63,5,3,Not Placed
+8.49,1,48,5,3,Not Placed
+6.94,0,66,5,1,Not Placed
+8.17,0,56,7,2,Placed
+8.42,1,47,7,4,Not Placed
+8.0,3,53,10,3,Placed
+6.85,0,89,6,4,Placed
+7.52,4,79,6,4,Placed
+7.18,0,40,9,2,Placed
+6.48,0,62,6,1,Placed
+7.46,0,63,4,2,Not Placed
+6.26,1,61,7,2,Placed
+8.15,2,57,7,1,Not Placed
+6.83,2,73,5,2,Not Placed
+7.36,0,76,7,6,Placed
+7.43,1,77,7,2,Placed
+6.99,0,68,5,3,Placed
+7.67,1,72,8,2,Placed
+6.82,1,60,5,1,Placed
+7.9,2,46,7,1,Placed
+6.12,0,45,5,1,Not Placed
+7.3,0,54,3,2,Not Placed
+8.75,1,62,7,2,Not Placed
+6.4,2,49,9,1,Not Placed
+6.66,2,51,6,4,Not Placed
+7.61,1,60,4,0,Not Placed
+7.34,2,75,6,1,Placed
+7.48,1,69,5,4,Not Placed
+7.59,0,54,8,2,Not Placed
+7.71,2,65,6,2,Placed
+8.09,1,49,3,2,Placed
+7.53,3,54,7,4,Placed
+7.01,1,45,6,3,Placed
+7.74,1,70,6,4,Placed
+8.72,2,61,4,3,Placed
+7.09,0,63,9,1,Not Placed
+6.42,0,74,5,1,Not Placed
+8.09,2,53,7,4,Not Placed
+7.1,2,70,5,1,Placed
+5.46,3,88,7,0,Placed
+7.88,0,53,6,0,Placed
+6.77,1,46,6,4,Not Placed
+7.13,0,49,5,1,Placed
+7.47,1,69,7,1,Placed
+7.35,1,85,8,2,Placed
+7.77,4,85,4,3,Placed
+6.85,2,75,5,3,Placed
+7.61,0,75,10,2,Placed
+6.99,0,70,4,3,Placed
+7.79,0,73,5,0,Placed
+7.69,0,68,8,1,Placed
+6.45,0,55,8,2,Not Placed
+8.07,0,85,3,2,Placed
+6.77,0,81,7,2,Not Placed
+7.85,1,55,6,3,Placed
+7.49,1,72,6,4,Placed
+8.67,4,82,8,1,Placed
+7.02,4,70,5,2,Placed
+6.92,1,62,5,1,Not Placed
+7.18,1,82,6,5,Not Placed
+6.96,1,68,5,1,Not Placed
+7.84,0,57,7,2,Placed
+5.91,2,51,8,0,Placed
+6.36,0,30,7,2,Not Placed
+6.35,0,88,6,0,Placed
+7.96,3,54,7,3,Not Placed
+8.57,2,76,7,3,Not Placed
+7.12,1,53,7,1,Not Placed
+7.06,2,67,5,4,Placed
+7.26,0,70,7,3,Not Placed
+8.13,0,50,3,1,Placed
+6.46,1,76,8,1,Placed
+7.39,0,62,8,2,Placed
+7.98,3,71,7,3,Placed
+7.6,4,82,8,4,Placed
+7.35,1,73,6,4,Placed
+8.0,0,63,5,6,Not Placed
+5.04,1,88,4,3,Not Placed
+7.74,3,64,8,1,Placed
+6.68,1,66,5,1,Not Placed
+5.74,2,63,5,3,Placed
+7.61,1,50,6,2,Not Placed
+8.3,0,48,6,3,Not Placed
+7.09,0,58,6,1,Placed
+7.96,2,52,3,3,Not Placed
+8.49,1,61,6,1,Placed
+8.25,1,74,7,1,Not Placed
+8.51,0,60,5,4,Not Placed
+7.79,3,67,5,2,Not Placed
+7.26,1,58,7,0,Placed
+5.92,0,95,5,0,Not Placed
+7.0,1,83,6,3,Placed
+6.53,0,62,6,0,Not Placed
+8.94,0,68,6,1,Placed
+7.06,0,48,8,1,Placed
+7.3,2,62,7,4,Placed
+7.64,0,57,4,4,Placed
+7.23,0,73,5,4,Placed
+8.56,1,53,5,1,Not Placed
+6.7,1,84,6,2,Not Placed
+7.36,0,64,7,2,Not Placed
+6.61,2,54,6,0,Not Placed
+6.14,3,65,6,2,Placed
+6.71,2,73,3,3,Placed
+7.17,1,71,8,1,Not Placed
+6.86,0,66,6,3,Not Placed
+6.65,0,75,6,0,Placed
+6.07,0,74,6,1,Placed
+7.13,2,74,5,2,Placed
+6.0,0,61,6,1,Placed
+7.81,2,61,5,3,Placed
+7.27,3,62,8,1,Not Placed
+6.03,2,59,3,5,Not Placed
+6.95,0,66,5,1,Placed
+6.6,0,64,6,0,Not Placed
+7.46,0,84,8,0,Not Placed
+8.27,2,58,7,3,Placed
+5.7,0,53,4,0,Not Placed
+7.29,3,72,6,5,Placed
+7.07,1,65,7,0,Placed
+7.74,1,56,9,0,Placed
+7.37,1,74,5,1,Not Placed
+6.6,1,61,4,2,Placed
+6.94,1,83,6,4,Placed
+6.56,1,53,6,1,Placed
+8.06,0,58,7,3,Placed
+7.22,0,66,7,3,Not Placed
+8.72,2,81,6,1,Placed
+7.15,2,56,7,0,Placed
+6.63,1,69,8,1,Not Placed
+5.99,2,51,6,3,Not Placed
+5.76,1,76,4,0,Not Placed
+5.93,0,57,6,0,Not Placed
+7.41,1,72,4,1,Not Placed
+7.61,0,73,4,3,Placed
+5.94,1,43,5,2,Not Placed
+7.92,3,67,4,1,Not Placed
+6.81,0,58,8,0,Placed
+7.32,1,70,6,0,Placed
+8.49,1,54,7,2,Not Placed
+7.92,0,58,7,2,Placed
+6.99,0,79,6,1,Not Placed
+6.49,1,78,7,1,Placed
+5.48,0,53,5,0,Placed
+6.62,2,86,6,2,Placed
+7.03,0,34,5,1,Not Placed
+6.41,3,67,8,0,Not Placed
+7.09,1,49,6,1,Placed
+7.26,0,69,7,3,Placed
+7.02,3,61,5,3,Placed
+6.68,0,52,7,4,Placed
+7.33,3,56,7,0,Placed
+7.55,0,55,4,1,Placed
+6.33,1,65,6,2,Not Placed
+8.33,3,76,6,3,Placed
+7.12,1,88,6,4,Placed
+7.22,1,62,8,3,Not Placed
+7.77,1,68,4,2,Placed
+7.39,1,79,5,6,Placed
+7.96,0,59,5,2,Not Placed
+7.43,1,55,8,3,Placed
+6.71,2,88,4,1,Placed
+7.49,1,62,3,1,Placed
+6.29,0,67,7,3,Not Placed
+7.29,2,45,6,1,Not Placed
+7.17,1,58,8,2,Placed
+7.03,1,87,7,2,Not Placed
+7.1,3,70,6,2,Placed
+5.69,1,64,4,5,Not Placed
+6.76,1,81,4,1,Not Placed
+7.27,1,45,3,0,Not Placed
+7.33,1,60,6,2,Not Placed
+6.38,1,92,5,2,Placed
+8.21,2,64,6,1,Not Placed
+6.51,1,64,6,6,Not Placed
+7.98,1,79,9,3,Placed
+7.54,2,79,7,2,Placed
+6.68,0,49,6,3,Placed
+8.62,0,70,4,1,Placed
+6.25,1,86,6,2,Placed
+7.94,1,57,7,3,Placed
+8.0,1,60,7,3,Placed
+6.66,1,65,4,3,Not Placed
+8.31,3,73,5,0,Not Placed
+7.0,0,47,6,2,Placed
+7.43,3,30,5,3,Placed
+7.41,1,67,5,1,Placed
+7.09,2,78,3,2,Not Placed
+7.85,1,61,5,1,Placed
+7.83,1,57,6,2,Not Placed
+5.8,1,62,7,2,Not Placed
+8.24,2,84,6,3,Not Placed
+5.87,0,57,8,1,Placed
+8.03,1,71,6,1,Placed
+8.1,1,51,5,0,Not Placed
+6.33,1,51,5,2,Placed
+6.87,0,75,7,2,Placed
+6.32,0,84,6,0,Placed
+7.03,1,75,5,0,Placed
+6.95,3,40,4,0,Not Placed
+7.82,0,59,5,3,Not Placed
+8.25,1,67,5,5,Not Placed
+8.32,1,65,5,2,Not Placed
+6.75,1,41,5,4,Not Placed
+7.03,1,49,8,2,Not Placed
+5.85,1,55,7,1,Not Placed
+6.56,2,64,9,1,Not Placed
+7.97,2,41,4,2,Not Placed
+8.49,1,72,6,1,Placed
+6.21,1,63,5,1,Placed
+6.73,2,52,6,2,Placed
+7.18,1,67,9,3,Placed
+7.42,0,47,3,2,Placed
+6.55,5,64,5,2,Placed
+7.54,2,43,5,1,Placed
+6.82,2,45,5,2,Placed
+7.19,2,59,3,0,Not Placed
+7.64,2,56,8,2,Placed
+7.21,3,69,8,6,Placed
+6.85,1,64,7,0,Placed
+7.11,2,90,4,1,Placed
+7.13,0,61,6,2,Not Placed
+6.9,5,30,7,2,Placed
+6.99,1,40,7,1,Not Placed
+8.48,2,50,6,6,Placed
+7.65,1,95,8,0,Placed
+6.96,0,64,5,1,Placed
+7.76,0,78,6,1,Not Placed
+6.93,0,77,7,3,Placed
+8.14,0,49,6,1,Placed
+7.5,1,43,7,4,Not Placed
+7.11,0,72,7,1,Not Placed
+7.56,2,38,7,2,Not Placed
+5.94,2,76,5,1,Not Placed
+6.3,0,63,5,0,Not Placed
+6.24,3,72,6,3,Placed
+7.31,1,68,8,1,Placed
+8.59,0,69,6,3,Not Placed
+8.99,1,66,7,2,Placed
+7.71,1,68,6,3,Placed
+7.6,1,65,9,2,Placed
+5.76,1,48,6,2,Placed
+6.77,1,60,7,0,Placed
+6.57,0,91,5,2,Not Placed
+6.7,2,68,4,4,Not Placed
+7.07,1,78,6,2,Placed
+6.82,1,53,8,1,Not Placed
+5.62,1,52,7,3,Not Placed
+7.8,3,50,3,3,Placed
+6.34,1,49,7,2,Placed
+7.39,3,45,4,2,Placed
+8.86,4,67,7,2,Placed
+6.46,0,60,7,3,Placed
+5.18,1,75,6,2,Placed
+6.97,1,61,7,1,Placed
+8.08,3,36,6,1,Not Placed
+8.77,1,70,6,2,Not Placed
+6.22,1,40,4,3,Not Placed
+7.6,1,67,6,1,Not Placed
+6.83,2,55,7,2,Placed
+7.12,2,67,4,3,Not Placed
+9.32,0,47,7,0,Placed
+6.0,1,74,3,4,Placed
+7.4,0,65,4,1,Not Placed
+7.57,2,60,6,1,Not Placed
+8.07,0,44,6,1,Placed
+7.28,1,86,5,2,Placed
+7.45,2,54,5,0,Placed
+6.89,0,68,8,0,Not Placed
+7.42,0,53,8,2,Placed
+6.93,0,95,5,2,Placed
+7.7,0,66,5,2,Not Placed
+6.9,1,57,6,2,Placed
+7.5,2,72,9,2,Not Placed
+7.18,0,74,6,1,Placed
+8.1,0,69,8,2,Placed
+7.16,0,61,7,3,Not Placed
+5.78,1,70,6,2,Placed
+8.21,2,63,5,5,Placed
+6.48,2,64,7,2,Not Placed
+6.68,0,55,5,1,Placed
+6.72,1,47,5,4,Not Placed
+8.3,1,71,7,4,Placed
+5.49,2,72,6,2,Placed
+9.71,2,80,5,1,Placed
+8.04,2,65,6,3,Placed
+7.38,2,62,5,3,Placed
+7.16,0,48,7,0,Not Placed
+7.43,1,64,6,3,Placed
+7.62,3,69,4,1,Placed
+7.72,1,43,5,3,Placed
+7.64,1,77,5,1,Placed
+7.27,1,56,5,3,Placed
+7.04,0,62,7,2,Placed
+7.08,4,72,5,1,Placed
+7.04,2,64,10,4,Placed
+8.11,0,81,8,1,Placed
+7.67,1,72,8,0,Not Placed
+4.85,2,63,4,2,Not Placed
+7.72,1,30,3,0,Not Placed
+7.36,1,76,5,1,Placed
+7.19,1,50,6,1,Not Placed
+6.89,1,75,6,0,Not Placed
+8.1,0,70,5,4,Placed
+7.96,0,62,3,3,Not Placed
+6.58,2,76,5,1,Placed
+7.53,3,71,6,1,Placed
+6.42,0,68,5,2,Placed
+6.1,2,44,5,1,Not Placed
+6.7,2,65,5,3,Not Placed
+7.89,3,50,8,3,Placed
+7.96,1,51,7,3,Placed
+7.61,1,60,7,1,Not Placed
+7.78,2,82,6,4,Placed
+7.61,2,69,4,1,Placed
+6.69,0,70,7,6,Placed
+7.55,3,74,8,0,Placed
+7.84,0,54,8,2,Placed
+7.8,1,46,7,2,Placed
+8.15,0,43,6,3,Not Placed
+7.77,2,67,6,2,Not Placed
+7.48,0,76,7,5,Placed
+8.06,4,75,4,2,Placed
+7.18,1,55,7,4,Not Placed
+6.49,1,81,5,0,Not Placed
+7.07,3,89,9,3,Placed
+6.6,0,72,6,1,Not Placed
+6.66,1,82,6,1,Not Placed
+7.08,4,75,6,2,Placed
+6.57,1,62,5,1,Not Placed
+6.95,1,57,7,0,Not Placed
+5.69,1,45,7,1,Not Placed
+7.37,1,59,8,0,Placed
+7.2,3,62,7,3,Placed
+6.55,0,62,6,1,Placed
+7.73,2,63,5,2,Not Placed
+7.95,1,37,5,0,Not Placed
+5.91,0,74,8,1,Placed
+6.59,5,75,6,0,Placed
+6.58,2,69,9,1,Not Placed
+6.45,1,50,5,1,Not Placed
+7.86,1,69,9,2,Not Placed
+7.04,0,65,5,3,Placed
+6.99,2,70,5,0,Not Placed
+5.6,0,83,7,2,Not Placed
+7.71,0,62,7,3,Placed
+6.21,0,67,7,2,Placed
+7.25,1,54,3,2,Placed
+7.42,1,76,5,1,Placed
+8.29,0,73,4,0,Not Placed
+6.15,0,67,4,1,Placed
+4.78,0,52,6,0,Not Placed
+7.35,3,56,3,4,Not Placed
+8.64,0,43,7,0,Placed
+8.19,2,56,7,3,Placed
+7.37,2,73,8,1,Placed
+6.81,1,69,4,2,Placed
+7.85,1,66,5,4,Not Placed
+6.42,1,82,8,3,Placed
+7.58,1,68,8,1,Placed
+7.6,4,58,8,0,Not Placed
+8.05,1,56,8,5,Placed
+9.41,1,62,6,4,Placed
+7.51,1,59,5,5,Not Placed
+6.79,2,76,7,1,Placed
+7.18,1,70,5,2,Not Placed
+5.78,1,61,6,2,Not Placed
+6.64,3,61,5,3,Placed
+6.87,0,73,6,3,Placed
+6.78,0,77,8,4,Placed
+7.32,0,42,5,3,Placed
+6.54,0,62,5,1,Placed
+8.1,1,66,6,1,Placed
+7.2,3,71,4,4,Not Placed
+7.19,1,66,7,3,Placed
+6.94,0,69,6,3,Not Placed
+7.32,1,62,6,1,Placed
+7.86,3,55,6,3,Placed
+6.51,0,74,4,0,Not Placed
+6.67,2,74,8,1,Not Placed
+6.96,0,72,5,1,Placed
+6.12,0,74,5,4,Not Placed
+6.54,1,53,7,2,Placed
+6.82,1,58,7,4,Placed
+7.9,3,78,9,2,Not Placed
+7.41,0,69,5,3,Not Placed
+7.35,1,65,5,1,Placed
+7.88,2,61,4,1,Placed
+7.09,1,80,6,3,Placed
+7.51,1,43,6,1,Not Placed
+7.12,1,68,5,1,Placed
+7.41,1,64,6,3,Not Placed
+6.73,0,49,4,0,Not Placed
+5.25,2,84,8,1,Placed
+7.09,1,32,5,0,Not Placed
+8.34,1,66,5,4,Placed
+7.94,2,71,3,0,Placed
+7.97,0,53,4,0,Placed
+8.19,0,68,5,2,Not Placed
+7.27,0,62,6,2,Placed
+7.36,2,76,7,3,Placed
+6.71,4,95,4,2,Placed
+6.95,0,69,7,1,Placed
+7.69,0,72,7,4,Not Placed
+8.16,0,53,7,3,Not Placed
+7.09,1,67,8,2,Placed
+6.84,1,60,4,4,Placed
+7.2,1,74,7,0,Placed
+7.68,0,47,9,1,Placed
+6.04,1,52,8,4,Not Placed
+5.36,1,79,9,4,Placed
+6.76,0,67,6,1,Not Placed
+6.22,1,80,5,1,Not Placed
+6.79,0,69,3,3,Placed
+7.08,2,71,4,3,Placed
+6.84,0,61,5,2,Placed
+8.36,1,62,5,1,Placed
+7.46,2,76,5,2,Not Placed
+7.44,0,63,7,4,Placed
+7.7,4,79,6,2,Placed
+6.29,0,63,6,2,Not Placed
+8.03,1,50,7,3,Placed
+7.14,0,49,5,2,Not Placed
+7.74,1,62,8,4,Not Placed
+6.34,2,75,4,6,Placed
+5.96,3,57,6,2,Not Placed
+7.85,0,73,6,1,Placed
+7.5,1,66,3,2,Placed
+6.48,2,72,5,1,Placed
+6.5,2,61,7,3,Placed
+8.1,3,67,5,2,Not Placed
+6.25,0,76,3,1,Not Placed
+8.51,4,64,5,2,Placed
+6.48,1,58,4,4,Not Placed
+7.71,2,43,7,5,Placed
+6.94,2,71,6,5,Placed
+7.68,3,55,4,2,Not Placed
+6.76,0,58,4,0,Placed
+7.07,1,52,5,3,Not Placed
+7.23,1,62,6,2,Placed
+6.4,2,90,5,5,Placed
+7.79,0,69,7,1,Not Placed
+6.79,2,57,6,4,Not Placed
+7.02,1,59,7,3,Placed
+6.4,1,47,4,2,Not Placed
+5.15,0,51,6,4,Placed
+7.05,2,49,8,1,Placed
+9.13,1,68,5,4,Placed
+7.83,2,70,5,3,Placed
+7.18,0,65,5,0,Placed
+6.99,1,69,5,2,Placed
+7.22,1,55,6,1,Placed
+7.64,1,51,5,0,Placed
+6.26,1,51,3,3,Not Placed
+8.09,0,50,8,2,Not Placed
+7.77,0,69,7,1,Placed
+7.77,0,89,6,1,Placed
+7.55,1,52,6,3,Not Placed
+7.22,3,60,6,1,Not Placed
+7.74,1,67,5,2,Placed
+7.67,2,61,3,1,Not Placed
+6.92,0,68,8,1,Not Placed
+6.74,1,58,6,1,Placed
+7.28,2,56,4,4,Not Placed
+8.44,0,62,4,1,Not Placed
+6.21,2,68,6,1,Placed
+6.03,2,80,6,3,Placed
+7.33,0,69,5,3,Placed
+7.24,1,61,4,4,Placed
+7.34,2,74,5,2,Not Placed
+7.4,2,77,3,0,Placed
+7.02,0,61,5,2,Not Placed
+8.39,2,63,5,2,Not Placed
+5.92,1,59,8,0,Not Placed
+6.54,0,74,5,1,Placed
+7.12,0,65,6,2,Not Placed
+5.89,2,48,8,1,Placed
+7.06,1,69,4,1,Not Placed
+8.53,1,82,5,4,Placed
+7.22,1,83,5,2,Not Placed
+7.38,1,59,3,3,Placed
+6.19,1,56,6,2,Not Placed
+6.71,0,87,8,1,Not Placed
+6.9,3,83,7,1,Placed
+6.95,2,70,8,5,Placed
+8.23,1,44,5,1,Placed
+7.65,2,57,4,1,Placed
+6.31,0,51,9,2,Placed
+7.4,2,86,6,0,Placed
+7.6,2,46,4,1,Placed
+8.11,2,86,10,1,Placed
+8.46,3,63,6,2,Placed
+6.39,3,50,3,4,Not Placed
+6.55,0,76,8,1,Placed
+6.19,0,72,3,2,Not Placed
+7.01,0,49,6,0,Placed
+7.57,0,64,7,1,Not Placed
+7.99,3,81,7,2,Placed
+7.14,3,60,8,3,Placed
+6.94,2,85,8,1,Placed
+7.32,1,56,9,1,Placed
+6.53,0,45,6,0,Not Placed
+8.87,1,65,5,1,Not Placed
+5.91,0,47,5,3,Placed
+7.35,4,66,8,2,Placed
+8.82,3,65,5,2,Not Placed
+7.21,4,55,7,5,Not Placed
+7.05,2,87,5,2,Placed
+6.91,2,64,5,1,Placed
+7.06,1,75,8,0,Placed
+8.3,2,76,7,0,Placed
+5.43,0,86,3,1,Not Placed
+8.43,0,50,5,4,Placed
+6.06,2,43,3,3,Placed
+6.99,2,85,5,3,Placed
+6.86,3,71,6,2,Placed
+7.67,2,66,5,1,Placed
+5.92,1,63,8,1,Placed
+7.57,1,61,7,1,Placed
+8.82,0,75,10,1,Placed
+6.11,0,47,7,3,Not Placed
+7.35,0,70,7,3,Not Placed
+6.67,3,77,6,3,Not Placed
+7.54,2,73,6,3,Placed
+7.22,2,64,5,1,Placed
+6.69,2,64,6,3,Not Placed
+7.59,0,80,6,3,Not Placed
+8.64,0,71,6,1,Not Placed
+7.05,1,86,7,2,Placed
+7.78,1,44,6,3,Placed
+6.17,2,75,5,0,Not Placed
+6.43,0,55,5,1,Placed
+7.58,1,64,6,2,Placed
+8.39,0,81,5,2,Placed
+7.48,0,52,5,1,Not Placed
+6.95,2,90,5,4,Placed
+7.2,1,78,10,0,Placed
+6.2,1,71,4,1,Not Placed
+7.68,2,53,5,2,Placed
+7.91,3,62,5,1,Placed
+6.84,1,60,5,0,Not Placed
+6.82,1,50,7,3,Not Placed
+7.41,3,78,6,0,Placed
+6.85,2,60,4,3,Not Placed
+7.15,1,62,8,1,Placed
+8.88,2,63,6,0,Placed
+7.0,2,62,7,1,Placed
+6.91,0,71,7,1,Placed
+6.68,1,57,4,0,Not Placed
+7.8,4,77,6,3,Placed
+7.06,1,57,7,2,Placed
+6.68,1,64,5,2,Not Placed
+8.26,0,49,6,3,Not Placed
+8.34,2,77,7,2,Placed
+6.72,2,80,4,2,Not Placed
+5.71,0,73,4,1,Not Placed
+8.01,1,67,3,4,Not Placed
+6.65,1,64,6,2,Not Placed
+7.83,1,46,9,2,Placed
+5.62,4,48,5,2,Placed
+7.91,1,74,6,4,Not Placed
+6.23,2,62,8,3,Placed
+7.78,2,48,6,2,Placed
+7.21,1,48,5,2,Placed
+6.44,2,72,8,1,Not Placed
+6.87,1,75,6,4,Placed
+7.75,2,46,6,3,Placed
+7.28,1,66,6,0,Not Placed
+7.67,1,69,7,2,Placed
+8.78,1,57,5,0,Placed
+5.95,0,79,8,3,Placed
+8.49,1,60,8,4,Placed
+7.28,5,44,6,4,Placed
+6.48,3,62,6,1,Placed
+6.14,4,81,5,2,Not Placed
+7.05,1,60,5,4,Not Placed
+7.94,1,52,4,6,Placed
+7.1,2,72,6,1,Not Placed
+8.41,0,68,6,1,Placed
+6.04,1,64,4,1,Placed
+7.19,0,70,7,4,Not Placed
+6.2,1,56,5,2,Placed
+7.49,2,57,7,1,Not Placed
+7.91,1,73,7,2,Placed
+6.86,4,53,8,2,Placed
+5.12,0,84,8,0,Not Placed
+7.36,1,79,8,2,Placed
+7.55,2,51,7,1,Placed
+7.52,1,82,6,3,Placed
+8.19,1,66,5,0,Placed
+6.34,1,81,6,3,Not Placed
+7.74,0,66,8,1,Not Placed
+8.15,2,62,6,1,Placed
+5.78,1,61,6,1,Placed
+7.46,2,35,8,3,Placed
+6.8,2,76,6,3,Not Placed
+7.13,0,56,5,0,Placed
+7.48,1,76,8,0,Placed
+6.81,1,85,5,1,Not Placed
+6.66,2,58,7,0,Placed
+7.23,0,57,6,1,Not Placed
+6.33,1,77,6,2,Placed
+6.33,1,59,3,0,Not Placed
+7.74,2,80,7,1,Placed
+6.28,2,56,6,1,Not Placed
+7.73,3,82,7,3,Placed
+7.57,1,61,7,2,Not Placed
+5.82,2,68,6,4,Placed
+6.66,0,76,5,2,Not Placed
+8.16,1,71,5,0,Not Placed
+6.42,2,77,6,5,Placed
+6.83,1,47,6,3,Placed
+7.57,1,60,5,0,Not Placed
+7.83,0,65,7,3,Placed
+7.0,0,55,6,1,Not Placed
+6.72,1,76,5,2,Placed
+8.34,0,58,7,2,Not Placed
+8.59,0,55,9,1,Placed
+7.98,0,76,4,1,Not Placed
+7.27,3,52,6,2,Placed
+6.55,0,53,8,1,Placed
+6.54,1,71,7,1,Placed
+7.62,1,81,7,2,Placed
+7.53,2,66,6,0,Placed
+8.32,2,45,3,1,Placed
+7.72,2,73,6,0,Placed
+6.0,0,57,7,2,Placed
+8.04,1,78,8,3,Not Placed
+6.4,1,60,5,4,Not Placed
+6.89,1,78,9,1,Placed
+7.4,1,59,6,2,Placed
+8.8,0,56,5,0,Not Placed
+9.69,0,41,5,1,Placed
+7.69,1,57,8,3,Not Placed
+7.05,1,67,4,0,Placed
+7.63,0,66,7,1,Placed
+7.91,1,72,5,3,Placed
+6.94,4,79,6,0,Not Placed
+8.64,2,65,4,0,Not Placed
+7.38,1,65,7,0,Placed
+7.6,0,78,6,2,Not Placed
+7.73,1,67,7,2,Placed
+7.54,1,53,6,3,Not Placed
+7.87,1,58,7,3,Placed
+6.71,1,39,6,1,Not Placed
+6.75,2,53,7,1,Placed
+6.32,1,44,7,1,Placed
+7.55,0,69,6,2,Not Placed
+7.82,2,79,5,0,Placed
+7.57,0,53,5,2,Placed
+8.54,2,54,5,3,Not Placed
+7.2,2,76,8,1,Placed
+7.73,0,59,7,6,Placed
+6.33,2,68,6,2,Placed
+6.89,0,73,5,2,Placed
+7.76,2,56,5,5,Not Placed
+7.88,0,56,6,1,Not Placed
+6.96,4,58,9,2,Not Placed
+7.14,1,46,6,1,Not Placed
+5.99,0,70,8,0,Not Placed
+6.91,2,72,6,1,Placed
+7.91,2,65,7,1,Placed
+7.66,0,81,5,2,Not Placed
+7.6,3,61,6,3,Placed
+7.24,2,72,5,1,Not Placed
+7.21,0,70,6,0,Not Placed
+6.67,2,55,6,1,Not Placed
+7.76,1,78,7,2,Placed
+7.54,1,66,5,1,Placed
+7.59,3,76,7,4,Placed
+6.78,0,49,6,3,Not Placed
+5.48,3,66,6,1,Placed
+8.08,2,59,7,4,Not Placed
+6.82,1,54,6,3,Not Placed
+6.51,2,81,10,4,Placed
+7.75,2,67,7,2,Placed
+6.89,1,47,6,2,Not Placed
+8.05,1,59,7,2,Placed
+7.69,1,76,5,1,Placed
+7.75,0,54,5,3,Placed
+6.11,1,53,7,4,Not Placed
+8.17,2,63,7,1,Placed
+7.41,2,70,8,3,Placed
+6.9,3,56,4,3,Placed
+7.31,0,69,6,2,Not Placed
+5.78,1,65,6,1,Not Placed
+7.53,1,66,7,0,Not Placed
+6.38,2,36,7,0,Not Placed
+6.12,2,65,5,1,Not Placed
+5.98,3,61,7,0,Placed
+8.09,1,69,6,5,Placed
+6.7,1,57,6,0,Placed
+8.43,3,60,4,2,Not Placed
+6.77,1,71,5,2,Placed
+5.83,1,82,9,1,Not Placed
+6.31,2,49,7,5,Placed
+8.19,1,71,6,1,Placed
+7.08,2,79,6,6,Placed
+6.76,0,73,9,2,Not Placed
+7.33,1,78,6,1,Placed
+7.6,1,58,6,2,Placed
+8.09,0,79,5,2,Placed
+8.36,1,56,6,2,Placed
+6.91,1,65,3,2,Placed
+6.14,0,58,7,1,Placed
+6.87,3,59,8,2,Not Placed
+7.41,2,44,8,1,Not Placed
+6.43,2,41,5,3,Placed
+6.43,2,79,3,3,Placed
+7.48,1,43,7,2,Placed
+7.16,2,68,8,2,Placed
+7.23,1,49,4,4,Not Placed
+6.59,2,54,5,3,Placed
+7.02,1,73,7,1,Not Placed
+6.46,1,66,5,0,Placed
+7.91,2,63,3,1,Placed
+8.03,1,78,5,1,Not Placed
+5.72,3,61,5,4,Placed
+6.46,1,79,3,1,Placed
+6.0,0,52,8,5,Placed
+6.68,2,50,8,1,Placed
+7.13,2,63,6,0,Placed
+6.04,0,65,7,1,Not Placed
+6.46,3,54,4,0,Not Placed
+6.4,0,61,6,6,Not Placed
+7.37,0,81,5,1,Placed
+7.26,2,60,7,6,Not Placed
+6.62,4,41,3,1,Not Placed
+7.34,1,44,6,0,Placed
+6.76,3,90,7,2,Placed
+6.98,3,82,6,3,Placed
+8.54,2,59,7,3,Placed
+8.27,1,74,5,2,Placed
+6.16,3,68,3,2,Not Placed
+7.86,3,80,8,0,Not Placed
+7.85,3,52,7,0,Placed
+6.28,2,52,8,1,Placed
+7.86,3,80,6,2,Not Placed
+8.43,0,47,7,3,Placed
+6.3,1,65,9,3,Not Placed
+6.47,1,64,3,2,Not Placed
+8.01,1,74,7,0,Placed
+7.42,0,66,8,3,Placed
+7.64,1,63,6,1,Placed
+7.47,4,60,6,2,Placed
+7.51,0,53,4,0,Not Placed
+6.14,3,63,8,1,Placed
+8.04,1,78,8,0,Placed
+8.14,2,61,8,3,Placed
+7.02,2,81,6,2,Placed
+7.17,3,73,6,5,Not Placed
+5.98,0,70,6,1,Not Placed
+7.61,1,63,9,0,Not Placed
+7.66,3,57,6,4,Placed
+7.15,1,85,8,1,Placed
+8.1,0,74,6,4,Placed
+6.93,0,63,5,4,Not Placed
+7.65,2,85,3,3,Placed
+6.38,0,72,7,1,Placed
+7.18,1,47,7,0,Placed
+7.06,1,59,4,0,Placed
+7.38,0,73,8,1,Placed
+6.9,1,83,4,2,Placed
+7.09,1,93,7,4,Not Placed
+7.86,0,65,7,1,Placed
+6.85,0,72,8,3,Placed
+5.91,0,57,3,4,Not Placed
+8.6,0,54,8,2,Placed
+8.31,2,44,6,1,Not Placed
+6.17,3,69,5,2,Placed
+7.75,1,80,7,1,Placed
+6.8,1,74,7,1,Placed
+7.41,1,66,3,1,Not Placed
+7.44,3,79,4,0,Not Placed
+7.01,1,95,8,2,Not Placed
+6.57,0,55,7,1,Placed
+6.65,1,35,6,0,Not Placed
+6.47,0,69,5,2,Not Placed
+6.53,1,77,7,4,Placed
+7.15,1,46,8,4,Not Placed
+6.63,0,74,9,1,Not Placed
+7.75,4,60,5,1,Placed
+8.39,0,69,7,1,Placed
+6.74,5,53,9,3,Not Placed
+7.39,3,53,4,4,Placed
+7.6,1,51,9,2,Not Placed
+7.58,0,73,6,3,Placed
+7.26,1,57,6,4,Placed
+7.79,0,68,5,3,Placed
+7.59,1,65,5,5,Not Placed
+6.21,1,50,5,4,Placed
+7.9,0,65,5,2,Placed
+7.91,0,67,7,2,Placed
+6.59,1,77,8,1,Placed
+7.23,2,82,4,2,Not Placed
+7.75,1,52,5,1,Not Placed
+7.03,1,69,6,0,Not Placed
+8.06,3,38,4,0,Placed
+9.09,1,75,6,3,Placed
+6.57,2,78,6,1,Placed
+6.1,0,32,4,4,Not Placed
+7.44,1,60,7,6,Not Placed
+7.78,1,54,5,1,Not Placed
+7.02,3,60,8,1,Not Placed
+8.36,2,58,6,3,Not Placed
+6.13,1,64,5,3,Placed
+7.75,0,76,6,3,Placed
+6.72,1,61,8,2,Not Placed
+8.58,1,53,9,3,Not Placed
+8.79,1,62,7,2,Placed
+6.59,2,61,5,1,Not Placed
+6.76,1,63,6,1,Placed
+7.89,0,57,6,4,Placed
+6.89,1,69,6,3,Not Placed
+7.16,0,80,6,3,Not Placed
+7.22,1,49,5,2,Not Placed
+5.66,1,70,7,0,Placed
+7.19,2,76,7,2,Not Placed
+6.65,2,59,6,0,Placed
+6.81,1,80,8,3,Placed
+8.35,2,64,7,5,Placed
+6.19,0,51,4,5,Placed
+7.85,0,49,5,1,Not Placed
+6.98,0,74,8,2,Placed
+6.98,0,73,5,1,Placed
+7.83,0,83,5,1,Not Placed
+7.47,3,73,7,2,Not Placed
+7.66,1,63,6,5,Placed
+7.97,4,70,7,2,Placed
+6.93,0,65,6,1,Not Placed
+6.71,1,61,5,0,Placed
+6.33,1,58,5,1,Placed
+6.54,0,44,3,3,Not Placed
+9.56,0,56,4,2,Not Placed
+8.2,0,64,7,2,Not Placed
+6.12,0,32,8,2,Not Placed
+6.14,0,58,5,2,Not Placed
+7.59,0,76,4,2,Not Placed
+7.64,0,81,8,1,Placed
+7.64,0,58,8,0,Placed
+7.0,2,58,7,4,Placed
+7.1,3,56,4,4,Not Placed
+7.46,2,58,7,2,Placed
+7.27,3,78,7,2,Placed
+5.42,1,84,7,2,Not Placed
+7.02,1,44,6,0,Placed
+6.52,1,55,5,2,Placed
+7.34,2,42,5,0,Not Placed
+9.59,1,64,8,2,Placed
+7.49,1,59,7,1,Placed
+6.95,1,69,4,2,Placed
+7.94,2,72,9,3,Placed
+7.59,1,71,8,1,Placed
+7.54,0,45,8,3,Not Placed
+7.69,0,64,8,2,Placed
+8.85,2,44,5,6,Placed
+6.3,0,85,6,4,Not Placed
+7.58,0,60,7,2,Not Placed
+6.46,1,48,4,1,Not Placed
+7.64,0,58,4,2,Placed
+6.47,1,67,7,6,Placed
+6.87,2,73,7,3,Not Placed
+6.96,2,80,10,4,Placed
+7.98,2,65,6,1,Not Placed
+7.93,0,60,3,5,Not Placed
+6.2,2,73,6,2,Not Placed
+7.24,2,72,7,3,Placed
+6.63,2,66,5,2,Placed
+6.19,0,74,6,2,Placed
+7.03,0,57,5,0,Not Placed
+6.95,4,64,8,4,Not Placed
+9.14,2,40,7,1,Placed
+7.55,1,81,5,0,Placed
+6.1,4,59,5,3,Placed
+6.75,1,81,5,1,Placed
+8.02,3,57,3,2,Placed
+8.87,3,68,5,0,Not Placed
+5.93,0,65,3,1,Not Placed
+5.7,0,57,7,1,Not Placed
+8.7,3,70,8,1,Placed
+7.51,1,80,6,2,Placed
+6.51,3,86,6,2,Placed
+7.63,2,73,8,3,Not Placed
+5.09,0,50,7,1,Not Placed
+7.2,0,48,9,2,Placed
+7.46,0,78,6,6,Not Placed
+7.94,1,53,8,1,Placed
+6.39,0,72,6,0,Placed
+7.27,0,66,6,2,Placed
+6.46,1,80,7,2,Not Placed
+7.4,1,71,7,6,Placed
+6.48,0,64,5,4,Placed
+6.87,1,89,5,1,Placed
+6.4,0,74,6,4,Not Placed
+7.72,0,71,3,4,Not Placed
+7.89,2,56,6,2,Placed
+7.01,0,51,5,3,Not Placed
+7.23,2,61,5,1,Placed
+6.04,3,47,5,1,Not Placed
+6.96,1,61,7,3,Not Placed
+7.16,2,74,7,2,Placed
+9.3,5,76,6,3,Not Placed
+6.31,2,60,5,1,Not Placed
+8.37,0,95,8,3,Placed
+8.0,1,80,7,4,Placed
+7.42,1,64,6,3,Placed
+8.61,0,78,8,1,Placed
+7.5,1,58,6,1,Not Placed
+7.51,2,68,6,3,Not Placed
+7.16,0,60,5,3,Placed
+8.18,1,50,5,1,Not Placed
+8.08,2,71,5,3,Not Placed
+6.7,1,64,7,1,Placed
+6.14,0,65,7,2,Not Placed
+7.04,0,64,4,1,Placed
+6.56,3,54,7,0,Placed
+7.15,0,84,9,3,Not Placed
+8.19,3,67,5,2,Placed
+6.83,0,61,5,6,Not Placed
+7.17,5,49,6,0,Placed
+7.25,3,81,8,3,Placed
+7.88,0,76,5,3,Placed
+5.4,1,65,9,5,Placed
+6.71,1,49,4,2,Placed
+7.37,0,84,6,1,Not Placed
+8.16,1,60,3,2,Not Placed
+6.81,1,56,5,5,Placed
+5.7,1,64,6,2,Placed
+7.7,3,69,6,1,Placed
+6.69,0,62,8,4,Not Placed
+6.25,0,30,5,3,Placed
+6.7,0,67,7,3,Placed
+7.05,1,76,4,1,Not Placed
+6.72,1,54,8,1,Placed
+5.44,0,83,8,0,Placed
+7.92,0,75,8,2,Placed
+8.22,2,70,8,2,Not Placed
+7.72,0,52,6,2,Placed
+6.29,1,68,6,3,Placed
+7.04,1,69,6,4,Not Placed
+7.19,1,64,6,1,Not Placed
+7.68,1,75,5,5,Placed
+7.73,1,60,6,3,Placed
+6.61,0,61,7,2,Placed
+7.27,3,57,7,2,Placed
+7.57,4,59,7,1,Placed
+8.36,2,63,7,2,Placed
+7.76,1,62,5,1,Not Placed
+7.83,1,62,8,2,Placed
+7.27,0,76,6,2,Placed
+8.33,1,83,3,2,Placed
+7.53,3,49,5,1,Not Placed
+6.51,2,82,7,1,Placed
+8.32,1,73,6,3,Placed
+7.76,1,54,3,1,Placed
+6.85,2,61,6,2,Not Placed
+6.82,0,68,6,1,Placed
+7.44,2,45,5,1,Placed
+7.57,1,63,7,3,Placed
+7.36,2,71,6,4,Placed
+7.45,0,56,3,1,Not Placed
+8.56,3,47,7,1,Placed
+8.06,0,67,6,2,Placed
+7.35,1,91,8,1,Placed
+7.95,2,56,5,2,Placed
+6.37,2,56,6,6,Placed
+7.52,3,62,8,1,Placed
+8.65,2,83,5,0,Placed
+7.03,2,45,8,1,Placed
+6.52,1,74,8,3,Placed
+6.68,1,59,6,1,Placed
+6.33,3,60,6,1,Not Placed
+6.57,1,52,5,2,Placed
+6.9,2,62,5,1,Not Placed
+6.08,0,53,6,2,Not Placed
+7.21,0,58,3,3,Placed
+7.92,0,35,5,3,Placed
+6.47,0,44,5,0,Placed
+8.42,2,69,5,2,Placed
+7.61,1,80,6,3,Placed
+8.02,0,95,4,3,Placed
+6.67,0,76,8,3,Placed
+7.88,2,58,7,0,Placed
+6.33,0,41,8,2,Not Placed
+7.91,3,71,5,5,Placed
+7.34,0,47,6,3,Not Placed
+7.64,2,55,7,0,Placed
+6.26,2,75,6,0,Placed
+6.48,1,68,5,3,Not Placed
+7.68,0,53,6,1,Not Placed
+6.44,1,44,6,1,Not Placed
+7.57,2,67,4,0,Placed
+6.11,2,69,3,1,Not Placed
+7.88,1,83,5,2,Not Placed
+6.21,1,35,3,0,Not Placed
+7.64,2,66,5,2,Placed
+7.7,0,76,8,0,Placed
+6.64,3,59,3,2,Not Placed
+7.67,0,45,7,2,Not Placed
+7.41,0,53,8,1,Not Placed
+6.77,0,65,4,0,Placed
+6.39,0,59,9,2,Not Placed
+5.63,1,68,6,2,Placed
+7.48,1,80,8,0,Placed
+5.95,4,60,6,3,Placed
+7.28,2,79,5,2,Placed
+6.99,0,63,3,1,Placed
+7.74,0,69,4,2,Not Placed
+6.96,0,63,7,3,Not Placed
+6.94,1,69,8,2,Not Placed
+7.79,0,71,4,5,Placed
+7.47,2,72,6,1,Placed
+7.45,0,65,5,1,Placed
+7.58,0,30,7,2,Not Placed
+5.97,1,72,6,2,Placed
+7.81,1,41,5,3,Not Placed
+7.69,1,57,7,0,Placed
+6.39,1,36,5,1,Not Placed
+7.0,3,85,6,2,Placed
+7.17,2,70,7,0,Not Placed
+7.09,3,61,5,3,Placed
+7.47,1,82,5,4,Placed
+8.35,0,71,5,3,Not Placed
+8.07,0,66,7,4,Placed
+6.15,2,69,7,3,Not Placed
+7.7,0,60,5,2,Placed
+8.26,3,50,7,1,Placed
+7.51,1,76,3,1,Placed
+8.07,0,64,7,0,Not Placed
+8.81,2,43,7,1,Not Placed
+8.02,2,71,5,1,Placed
+7.4,0,65,5,0,Placed
+8.04,1,85,6,2,Placed
+7.32,1,68,5,4,Not Placed
+7.22,1,50,5,2,Not Placed
+6.92,0,43,6,3,Not Placed
+8.45,2,80,7,3,Placed
+6.55,0,64,6,1,Not Placed
+8.43,4,54,10,3,Placed
+7.6,1,56,8,0,Placed
+6.08,1,80,7,2,Not Placed
+7.49,1,70,7,1,Not Placed
+5.52,0,78,6,3,Not Placed
+7.7,0,67,7,2,Placed
+7.91,2,54,6,1,Placed
+6.73,1,86,8,1,Placed
+7.3,1,60,6,3,Placed
+8.76,2,74,6,2,Not Placed
+6.8,0,78,8,2,Placed
+6.35,4,65,5,5,Not Placed
+8.39,1,51,5,2,Placed
+8.77,0,56,5,2,Placed
+7.2,2,73,7,0,Placed
+8.01,0,71,10,2,Placed
+8.27,0,80,5,2,Placed
+6.61,0,78,7,1,Not Placed
+6.81,0,53,6,0,Not Placed
+8.18,4,82,8,3,Placed
+8.55,2,52,7,1,Placed
+7.65,1,72,8,0,Not Placed
+6.5,3,94,6,2,Not Placed
+8.79,0,68,5,1,Placed
+6.78,1,43,5,3,Placed
+6.93,0,61,6,4,Placed
+7.47,1,91,7,5,Placed
+8.44,0,62,5,1,Placed
+7.88,1,80,9,5,Placed
+7.53,2,53,7,1,Not Placed
+7.57,1,60,3,0,Placed
+7.23,2,62,6,3,Not Placed
+7.65,2,88,4,1,Placed
+5.18,1,61,9,1,Not Placed
+6.96,2,42,3,2,Not Placed
+7.39,0,93,7,4,Not Placed
+6.28,0,67,6,0,Not Placed
+7.51,1,72,7,0,Not Placed
+7.04,2,45,6,3,Placed
+8.6,2,68,9,1,Placed
+8.46,0,65,7,3,Not Placed
+6.83,2,53,3,2,Not Placed
+7.08,1,73,8,2,Placed
+7.14,1,44,6,2,Not Placed
+6.84,2,53,8,1,Placed
+7.36,2,79,6,6,Placed
+6.59,1,56,4,0,Not Placed
+6.3,1,59,4,1,Not Placed
+7.7,1,66,8,2,Placed
+7.7,0,60,7,3,Placed
+6.56,3,73,5,4,Not Placed
+7.92,1,67,3,2,Not Placed
+6.69,2,46,8,0,Placed
+7.4,1,56,3,1,Placed
+7.86,4,54,9,0,Placed
+7.17,0,59,4,5,Not Placed
+7.56,0,66,6,1,Not Placed
+6.79,2,68,6,3,Placed
+7.04,1,36,7,1,Not Placed
+7.04,1,77,6,3,Not Placed
+6.6,2,63,6,2,Placed
+7.06,1,51,5,2,Placed
+5.96,0,76,6,3,Placed
+6.81,2,39,5,3,Placed
+6.97,1,46,6,3,Not Placed
+7.0,0,90,3,4,Placed
+7.01,2,66,6,0,Placed
+7.15,2,56,6,3,Placed
+7.58,1,66,7,3,Placed
+7.9,1,62,6,1,Not Placed
+6.68,1,65,7,3,Not Placed
+6.24,0,70,7,0,Not Placed
+6.37,1,62,6,3,Not Placed
+6.81,1,69,7,0,Placed
+6.92,0,63,4,0,Placed
+6.58,2,55,8,1,Placed
+6.16,3,51,5,2,Placed
+6.84,1,80,6,1,Not Placed
+7.35,1,72,4,6,Placed
+7.68,0,77,5,3,Not Placed
+6.75,3,65,8,5,Placed
+6.87,5,67,6,2,Placed
+6.46,1,62,6,3,Not Placed
+7.17,1,78,6,4,Placed
+6.52,2,60,6,1,Placed
+7.66,0,53,7,4,Placed
+5.77,1,71,6,0,Placed
+6.91,0,63,6,1,Not Placed
+7.44,0,67,5,0,Not Placed
+7.35,4,73,6,3,Placed
+9.35,1,58,6,2,Not Placed
+7.48,0,62,6,2,Not Placed
+6.4,0,61,5,2,Placed
+7.12,2,80,5,4,Placed
+5.78,2,65,7,1,Not Placed
+7.14,2,66,7,3,Not Placed
+6.53,1,51,7,2,Placed
+7.93,0,73,6,0,Placed
+6.76,2,70,3,1,Placed
+7.11,2,54,10,0,Placed
+6.69,2,88,6,0,Placed
+8.59,0,69,5,2,Not Placed
+6.94,0,57,6,3,Not Placed
+8.67,3,64,5,2,Not Placed
+7.85,0,60,5,2,Placed
+7.59,0,83,7,6,Placed
+7.49,3,76,6,1,Placed
+7.52,2,70,6,0,Placed
+5.66,1,85,3,2,Placed
+6.98,0,52,6,3,Placed
+7.88,0,74,4,1,Placed
+7.16,1,71,5,0,Not Placed
+6.08,0,62,6,2,Not Placed
+7.16,0,62,5,1,Placed
+8.56,3,76,5,2,Placed
+8.2,0,75,6,1,Not Placed
+7.15,0,47,5,1,Placed
+7.96,0,86,4,2,Placed
+6.91,2,78,3,3,Not Placed
+5.84,1,61,7,1,Placed
+6.46,1,55,5,2,Not Placed
+8.45,1,78,4,2,Placed
+6.98,1,70,8,4,Placed
+7.01,0,73,7,1,Placed
+6.96,2,71,4,1,Not Placed
+8.72,0,79,5,2,Not Placed
+8.5,1,75,8,0,Placed
+8.98,1,58,6,1,Placed
+7.07,0,57,5,1,Placed
+7.44,2,69,7,0,Not Placed
+5.99,1,92,6,4,Not Placed
+8.38,0,63,8,1,Placed
+6.27,3,69,5,5,Not Placed
+7.37,2,75,5,2,Placed
+6.32,0,59,6,2,Placed
+6.73,1,74,7,2,Placed
+6.53,3,65,6,4,Placed
+6.71,1,79,6,0,Not Placed
+6.77,1,53,5,0,Placed
+6.76,2,92,5,4,Not Placed
+7.87,2,61,7,1,Not Placed
+6.32,1,71,8,4,Placed
+7.38,2,65,8,2,Placed
+8.17,0,52,7,2,Not Placed
+6.79,1,74,7,0,Placed
+6.63,0,61,7,2,Not Placed
+7.02,1,71,6,2,Placed
+8.14,0,55,7,2,Not Placed
+7.36,1,61,6,3,Not Placed
+6.78,1,61,7,3,Not Placed
+7.59,2,71,7,3,Placed
+6.32,0,68,4,4,Placed
+7.75,0,62,8,2,Placed
+7.53,0,60,6,3,Placed
+6.95,2,68,8,2,Placed
+6.53,0,67,8,1,Not Placed
+6.49,0,66,4,4,Not Placed
+7.63,2,88,6,4,Placed
+8.18,2,71,3,5,Not Placed
+6.69,0,88,5,3,Not Placed
+7.57,2,64,7,4,Not Placed
+5.53,3,64,7,1,Not Placed
+6.73,1,58,6,2,Not Placed
+7.18,2,68,7,3,Placed
+6.47,2,61,5,1,Not Placed
+6.45,1,59,6,1,Placed
+6.67,2,42,5,2,Not Placed
+7.43,0,82,6,2,Not Placed
+7.05,1,60,8,3,Placed
+5.41,0,82,6,2,Not Placed
+5.5,1,63,4,3,Placed
+6.71,0,72,6,1,Placed
+7.57,4,65,7,1,Placed
+5.0,0,69,5,0,Not Placed
+6.8,0,52,8,2,Placed
+6.78,4,79,5,5,Not Placed
+8.31,1,60,5,0,Not Placed
+6.89,0,76,3,1,Not Placed
+7.51,0,47,6,1,Not Placed
+7.31,2,55,9,1,Placed
+5.5,1,69,7,2,Placed
+7.81,1,63,5,3,Placed
+7.37,2,70,7,2,Placed
+7.61,4,67,7,0,Placed
+9.8,0,86,8,2,Placed
+5.53,0,71,4,1,Not Placed
+8.58,0,59,8,2,Placed
+6.97,2,60,6,3,Not Placed
+7.43,0,79,9,2,Placed
+7.16,0,46,6,2,Not Placed
+6.86,4,71,7,1,Placed
+6.74,1,51,5,0,Not Placed
+7.46,2,78,7,1,Placed
+5.99,2,59,4,1,Not Placed
+7.8,0,71,6,0,Placed
+6.87,2,65,5,5,Placed
+6.3,2,48,6,3,Not Placed
+6.84,2,72,8,3,Placed
+8.21,2,56,5,0,Placed
+6.77,1,74,8,1,Not Placed
+7.49,0,52,5,4,Not Placed
+6.62,2,67,6,0,Placed
+7.81,0,65,9,3,Placed
+7.75,0,57,6,2,Placed
+8.68,1,81,6,2,Placed
+7.06,0,65,6,2,Not Placed
+7.73,1,59,6,4,Placed
+7.28,2,68,4,1,Not Placed
+8.24,2,47,9,2,Not Placed
+6.62,1,94,5,0,Not Placed
+7.8,2,51,4,4,Placed
+7.04,0,71,6,2,Placed
+7.15,0,65,7,4,Placed
+7.27,0,79,6,3,Not Placed
+7.4,1,67,6,4,Not Placed
+7.11,1,57,6,0,Not Placed
+7.37,0,42,7,4,Not Placed
+8.46,2,43,7,3,Placed
+7.99,2,62,6,1,Not Placed
+7.9,0,81,10,1,Not Placed
+6.84,3,44,8,5,Not Placed
+6.49,1,87,6,1,Not Placed
+7.96,2,78,4,0,Placed
+7.9,3,48,6,2,Placed
+8.38,2,51,7,3,Placed
+6.72,1,53,7,2,Not Placed
+7.02,2,68,3,3,Not Placed
+5.89,1,64,6,2,Placed
+6.89,2,63,5,2,Placed
+8.0,0,58,8,3,Placed
+6.83,0,67,6,2,Placed
+7.71,2,75,3,3,Placed
+7.05,0,63,7,3,Not Placed
+7.46,0,57,3,0,Placed
+6.28,2,76,7,3,Placed
+7.27,1,62,10,0,Placed
+4.81,5,71,8,2,Not Placed
+7.05,1,63,6,4,Not Placed
+5.9,1,78,5,1,Placed
+8.16,0,79,8,3,Placed
+7.82,0,79,7,0,Placed
+7.57,1,58,6,2,Not Placed
+8.42,3,58,5,3,Not Placed
+6.44,1,75,5,3,Not Placed
+8.6,0,64,7,4,Placed
+7.95,1,64,5,2,Placed
+7.01,0,56,6,1,Not Placed
+8.11,1,81,7,6,Placed
+6.31,1,77,5,2,Not Placed
+6.54,0,63,7,2,Placed
+6.71,0,57,8,2,Placed
+6.78,0,56,7,2,Placed
+6.35,2,66,7,1,Not Placed
+8.18,1,69,7,4,Not Placed
+6.99,1,54,6,1,Placed
+7.48,1,50,7,4,Placed
+6.74,2,65,8,6,Placed
+5.74,2,75,7,3,Placed
+7.42,1,65,6,3,Not Placed
+5.67,1,62,6,1,Not Placed
+7.15,1,51,6,3,Not Placed
+6.11,1,57,7,4,Not Placed
+8.79,3,75,5,3,Placed
+7.93,1,49,4,1,Not Placed
+7.28,0,86,7,2,Not Placed
+8.21,2,66,6,3,Placed
+6.52,2,45,8,2,Placed
+7.63,0,71,3,2,Not Placed
+7.36,0,70,6,1,Placed
+7.41,3,59,5,1,Not Placed
+8.22,2,76,7,0,Placed
+7.79,1,57,6,1,Placed
+7.43,0,72,5,1,Placed
+5.88,1,64,7,4,Not Placed
+6.43,2,61,8,0,Not Placed
+7.1,1,81,6,0,Not Placed
+7.27,1,76,6,0,Placed
+6.3,1,51,8,0,Placed
+9.13,0,69,8,2,Placed
+8.41,0,87,8,3,Not Placed
+7.68,0,81,5,5,Not Placed
+7.26,3,54,5,0,Not Placed
+7.03,0,84,8,0,Placed
+6.44,1,76,7,1,Not Placed
+7.26,2,52,5,0,Placed
+7.41,1,67,6,1,Placed
+6.21,1,70,6,2,Not Placed
+7.47,1,52,6,0,Placed
+7.08,1,73,6,4,Not Placed
+5.67,0,94,8,2,Placed
+6.51,2,81,7,1,Placed
+6.87,0,66,9,1,Placed
+8.71,0,61,8,4,Placed
+7.65,2,68,6,5,Not Placed
+6.13,0,53,8,1,Placed
+7.59,1,59,7,2,Placed
+5.96,2,41,10,1,Not Placed
+8.07,1,70,6,2,Placed
+6.82,2,60,7,1,Placed
+7.13,1,72,5,1,Placed
+8.26,2,66,5,2,Placed
+6.17,0,52,5,2,Not Placed
+6.08,2,67,8,1,Not Placed
+6.73,1,56,6,2,Placed
+8.03,1,84,3,4,Not Placed
+5.98,0,54,6,3,Not Placed
+4.93,2,59,5,0,Not Placed
+6.84,2,52,5,2,Not Placed
+7.64,2,51,8,0,Placed
+8.16,2,65,4,2,Placed
+6.83,3,50,4,0,Placed
+6.87,0,62,4,2,Not Placed
+8.12,0,70,5,4,Placed
+5.7,1,59,3,3,Not Placed
+6.89,3,38,4,3,Placed
+7.35,0,81,6,1,Placed
+7.56,2,68,6,2,Not Placed
+6.79,3,68,5,3,Not Placed
+7.23,1,62,7,5,Placed
+5.21,0,74,6,0,Placed
+6.67,3,76,7,1,Placed
+7.56,5,77,4,1,Placed
+6.41,2,68,9,2,Not Placed
+7.25,1,48,4,2,Not Placed
+7.56,2,69,5,2,Not Placed
+6.93,2,68,7,4,Placed
+7.34,1,58,6,0,Not Placed
+6.43,2,55,7,1,Not Placed
+7.03,2,71,6,0,Not Placed
+7.69,1,64,4,1,Placed
+7.33,2,60,4,4,Placed
+6.73,0,85,9,1,Not Placed
+7.38,0,73,6,0,Not Placed
+7.77,0,70,6,5,Placed
+5.56,1,79,9,3,Placed
+8.13,1,68,5,2,Not Placed
+6.93,1,56,6,2,Not Placed
+7.54,0,60,4,3,Placed
+8.16,1,73,4,2,Placed
+6.1,2,72,9,5,Not Placed
+6.63,0,70,9,3,Not Placed
+6.97,1,51,8,3,Placed
+6.57,2,74,7,2,Placed
+8.59,1,64,7,3,Placed
+6.51,0,72,5,1,Placed
+6.76,1,55,6,1,Placed
+7.36,0,88,5,3,Placed
+6.24,0,67,3,2,Placed
+6.88,2,59,8,1,Placed
+7.45,0,72,7,1,Placed
+6.93,3,75,4,1,Not Placed
+7.13,2,72,5,2,Placed
+6.78,0,53,8,2,Placed
+5.99,0,78,6,1,Placed
+7.46,1,60,3,3,Placed
+8.6,1,64,4,3,Not Placed
+7.21,2,38,9,2,Not Placed
+7.38,1,59,6,2,Not Placed
+7.75,1,59,8,2,Placed
+6.18,2,70,9,2,Placed
+8.56,0,58,5,3,Placed
+7.36,2,45,7,5,Placed
+8.51,2,67,3,2,Placed
+6.61,1,61,5,2,Placed
+8.65,2,56,7,1,Not Placed
+7.82,3,66,6,0,Not Placed
+7.64,0,43,7,2,Not Placed
+7.39,2,72,7,0,Placed
+7.0,0,62,7,3,Not Placed
+8.16,3,61,6,3,Placed
+7.31,2,76,6,2,Placed
+5.63,4,58,5,0,Placed
+6.31,0,68,5,3,Placed
+7.05,0,63,8,3,Placed
+7.45,0,95,7,3,Placed
+7.15,0,70,5,2,Placed
+8.18,1,51,6,2,Not Placed
+5.64,1,86,4,2,Placed
+7.31,0,77,5,0,Placed
+5.75,2,65,7,2,Placed
+7.81,2,59,6,0,Placed
+7.12,3,49,6,2,Not Placed
+7.54,1,70,5,2,Placed
+6.51,2,56,4,4,Not Placed
+8.22,3,54,7,2,Placed
+8.03,0,74,9,2,Not Placed
+7.67,1,83,7,2,Placed
+7.1,0,59,6,0,Placed
+7.66,1,74,8,3,Not Placed
+6.63,1,67,5,3,Not Placed
+7.88,0,69,8,2,Not Placed
+8.52,2,55,5,1,Not Placed
+8.06,3,62,5,4,Placed
+6.62,2,51,6,2,Placed
+7.49,3,50,6,1,Not Placed
+6.17,3,71,7,3,Not Placed
+7.66,0,58,4,1,Not Placed
+7.56,2,54,5,2,Not Placed
+5.7,0,50,6,1,Not Placed
+6.27,2,46,7,1,Not Placed
+6.97,1,41,3,3,Not Placed
+6.96,1,66,5,0,Placed
+6.23,0,33,3,1,Not Placed
+7.51,2,70,5,1,Not Placed
+7.4,0,70,5,2,Not Placed
+7.04,1,63,7,3,Placed
+6.6,0,65,3,2,Placed
+8.04,1,61,7,3,Placed
+8.52,3,67,5,2,Placed
+6.81,2,67,5,3,Placed
+6.71,0,80,7,1,Placed
+7.59,1,83,8,1,Placed
+6.91,1,83,5,1,Not Placed
+7.09,1,55,5,3,Not Placed
+7.79,2,74,5,3,Placed
+5.67,1,71,5,2,Not Placed
+8.25,0,57,4,0,Not Placed
+7.26,1,54,6,1,Not Placed
+6.87,0,60,5,2,Placed
+7.13,0,52,6,2,Placed
+7.17,2,48,9,2,Placed
+5.82,1,70,6,0,Placed
+8.4,1,65,5,3,Placed
+7.23,3,65,6,3,Placed
+7.55,1,76,6,2,Not Placed
+7.96,1,62,6,1,Placed
+6.38,1,74,5,4,Not Placed
+7.58,0,56,4,2,Placed
+6.99,3,56,7,4,Placed
+7.88,1,65,5,1,Not Placed
+5.5,0,90,8,2,Not Placed
+7.12,0,80,5,2,Placed
+6.72,1,78,5,0,Placed
+7.55,0,48,5,1,Placed
+7.58,0,66,6,2,Placed
+6.63,0,74,5,5,Placed
+6.63,1,90,5,4,Placed
+7.11,2,44,7,4,Placed
+6.48,0,73,4,2,Placed
+7.87,1,77,7,3,Placed
+6.9,1,70,7,1,Placed
+4.87,2,48,7,4,Placed
+6.9,1,68,6,3,Not Placed
+6.37,1,70,3,2,Not Placed
+5.89,2,67,4,1,Placed
+6.21,0,56,4,2,Placed
+7.29,1,55,5,4,Not Placed
+8.26,0,70,6,3,Not Placed
+7.45,0,56,4,2,Placed
+6.71,0,57,6,2,Not Placed
+7.56,2,63,7,1,Not Placed
+6.83,4,66,5,5,Placed
+6.64,0,77,5,3,Placed
+6.28,2,50,8,2,Not Placed
+5.8,2,49,5,2,Placed
+6.89,0,60,7,4,Placed
+7.33,0,43,8,3,Placed
+7.12,1,72,4,1,Placed
+6.87,3,41,4,2,Placed
+6.44,1,73,6,3,Not Placed
+7.69,2,78,6,1,Not Placed
+6.15,0,68,5,0,Placed
+7.82,1,42,9,0,Placed
+6.4,1,66,7,1,Not Placed
+6.6,2,55,5,0,Not Placed
+6.03,3,50,4,2,Not Placed
+6.8,1,71,6,1,Not Placed
+7.98,1,74,7,1,Not Placed
+7.61,0,80,9,0,Placed
+7.98,0,61,6,1,Placed
+7.62,0,67,6,1,Placed
+6.32,2,84,5,1,Placed
+6.94,2,90,7,5,Not Placed
+6.58,3,77,8,2,Not Placed
+8.26,0,60,3,2,Not Placed
+6.24,0,65,6,2,Placed
+7.91,3,62,4,3,Not Placed
+7.91,0,73,4,1,Placed
+8.66,1,55,9,1,Not Placed
+6.87,2,68,7,2,Placed
+7.77,0,68,5,0,Placed
+9.03,0,69,6,5,Not Placed
+6.71,0,52,6,2,Not Placed
+5.97,0,67,4,2,Not Placed
+5.7,1,86,5,1,Placed
+7.77,0,59,7,0,Not Placed
+5.69,1,68,5,4,Not Placed
+6.9,2,42,7,0,Not Placed
+7.55,1,68,5,2,Placed
+7.35,3,67,4,4,Not Placed
+7.54,1,66,8,3,Placed
+7.38,2,73,3,2,Placed
+8.22,2,61,9,1,Placed
+6.44,2,79,7,3,Not Placed
+6.66,1,54,6,3,Placed
+6.58,3,82,5,0,Placed
+7.86,0,67,5,0,Not Placed
+7.92,0,64,6,1,Placed
+7.56,1,47,6,2,Placed
+8.15,1,51,5,6,Not Placed
+6.26,1,69,6,1,Placed
+8.53,2,56,6,2,Placed
+8.42,0,76,6,2,Placed
+7.79,1,68,9,1,Placed
+8.63,2,47,6,2,Placed
+5.87,3,74,3,2,Not Placed
+6.78,1,63,4,0,Not Placed
+6.61,1,64,7,0,Placed
+7.78,2,77,5,2,Placed
+6.36,0,48,5,2,Not Placed
+7.81,2,51,8,0,Placed
+8.3,1,68,6,3,Not Placed
+7.76,1,44,5,3,Placed
+7.43,1,57,3,4,Not Placed
+6.41,1,76,7,2,Not Placed
+6.52,2,63,6,2,Not Placed
+8.2,1,48,8,3,Placed
+7.82,2,67,4,4,Placed
+7.17,1,60,5,1,Placed
+6.87,1,56,6,2,Not Placed
+5.58,1,95,8,1,Placed
+6.34,1,71,6,6,Placed
+8.73,1,61,5,1,Not Placed
+6.18,1,75,8,6,Placed
+7.35,1,61,6,2,Placed
+8.01,1,58,6,2,Placed
+6.2,2,68,7,5,Placed
+7.35,1,71,8,2,Not Placed
+7.95,2,76,7,2,Placed
+7.21,0,82,10,2,Placed
+9.49,1,79,6,3,Not Placed
+5.87,1,75,6,2,Placed
+8.05,1,76,5,0,Placed
+7.06,3,79,6,1,Placed
+7.82,0,73,6,2,Not Placed
+7.55,0,45,8,3,Not Placed
+6.61,1,70,7,2,Placed
+7.38,4,81,5,1,Placed
+5.71,0,55,6,3,Not Placed
+7.68,0,60,5,4,Placed
+7.44,2,64,7,0,Placed
+7.71,1,67,5,1,Not Placed
+8.05,0,58,4,1,Not Placed
+7.49,1,65,4,1,Not Placed
+7.32,0,71,4,2,Not Placed
+6.5,1,40,5,3,Not Placed
+6.63,1,65,5,4,Not Placed
+8.15,0,60,6,1,Placed
+8.35,1,44,5,1,Placed
+7.01,0,71,7,2,Not Placed
+7.24,0,68,7,1,Placed
+6.48,2,66,6,0,Not Placed
+8.14,1,72,8,4,Not Placed
+7.73,1,68,5,0,Placed
+8.75,1,56,8,2,Placed
+6.5,1,73,6,3,Placed
+6.9,0,75,5,1,Placed
+7.39,0,51,8,0,Not Placed
+7.72,0,75,7,3,Placed
+7.03,2,61,4,1,Not Placed
+6.5,4,72,7,2,Placed
+7.91,4,66,7,1,Not Placed
+7.78,1,62,8,3,Placed
+6.47,1,71,7,4,Placed
+8.28,1,61,7,2,Placed
+8.14,1,77,5,2,Placed
+7.31,2,79,6,3,Placed
+7.26,2,58,6,0,Not Placed
+7.64,3,62,4,5,Placed
+6.51,2,60,8,1,Placed
+7.22,1,69,4,3,Not Placed
+5.48,3,80,6,0,Not Placed
+7.9,2,44,6,3,Placed
+5.95,0,47,6,3,Placed
+8.4,1,63,7,3,Placed
+6.94,1,67,5,1,Placed
+7.03,1,53,7,3,Placed
+6.7,2,67,7,0,Placed
+6.97,1,56,5,1,Placed
+8.33,1,59,7,2,Placed
+5.21,1,80,8,2,Placed
+8.22,1,60,9,1,Placed
+7.47,0,60,6,1,Placed
+6.23,0,66,6,2,Placed
+6.34,1,78,6,1,Placed
+8.54,2,64,7,2,Placed
+6.44,1,58,9,2,Not Placed
+6.28,3,71,7,2,Placed
+8.11,0,74,7,1,Not Placed
+7.47,2,78,4,2,Placed
+6.45,0,64,9,0,Placed
+7.37,2,70,5,1,Not Placed
+6.38,1,74,3,1,Placed
+8.08,1,67,3,6,Placed
+8.05,0,80,6,1,Placed
+7.63,1,72,4,1,Placed
+7.49,0,87,6,1,Placed
+8.61,0,76,4,6,Placed
+7.2,3,41,6,1,Placed
+6.25,1,60,7,1,Not Placed
+7.56,3,45,6,2,Placed
+8.87,1,57,5,2,Placed
+6.39,1,60,7,3,Not Placed
+6.91,0,75,5,2,Placed
+7.53,1,59,6,2,Not Placed
+7.16,0,81,5,2,Placed
+6.41,4,56,6,2,Placed
+8.1,1,61,9,0,Placed
+9.06,2,50,6,2,Placed
+7.36,1,82,4,2,Placed
+6.48,0,83,5,2,Placed
+5.96,1,63,6,2,Placed
+7.41,1,47,5,3,Placed
+8.08,2,62,7,2,Placed
+7.58,1,67,4,2,Not Placed
+7.2,2,57,6,1,Placed
+6.73,1,93,8,1,Not Placed
+6.33,1,86,5,1,Placed
+7.87,1,44,7,1,Placed
+7.93,2,51,6,1,Placed
+5.96,1,70,6,3,Not Placed
+8.47,1,52,7,1,Not Placed
+7.66,1,67,3,2,Not Placed
+8.32,1,65,8,1,Placed
+6.13,1,64,3,0,Placed
+6.11,3,77,8,0,Placed
+7.08,0,86,7,1,Placed
+7.6,2,69,7,5,Not Placed
+8.64,1,50,8,4,Placed
+7.76,3,66,8,3,Not Placed
+7.01,0,57,7,2,Not Placed
+6.38,0,88,6,2,Not Placed
+8.18,1,73,5,0,Placed
+6.43,0,69,7,0,Placed
+8.5,1,72,7,0,Placed
+6.97,0,64,6,4,Not Placed
+8.47,0,80,6,2,Placed
+7.74,0,58,5,1,Not Placed
+7.09,3,76,4,2,Not Placed
+6.78,1,84,7,1,Placed
+6.93,0,55,6,2,Placed
+7.54,0,69,6,3,Not Placed
+7.26,1,69,3,0,Placed
+6.72,0,52,6,5,Not Placed
+7.07,1,48,4,1,Not Placed
+7.26,0,54,5,5,Not Placed
+5.5,0,64,7,2,Not Placed
+7.57,1,70,6,2,Placed
+6.42,0,60,6,1,Placed
+6.28,1,88,5,1,Not Placed
+5.85,1,77,5,2,Placed
+5.76,0,70,8,2,Not Placed
+6.12,2,59,7,2,Placed
+6.63,1,65,5,2,Not Placed
+8.76,0,78,6,0,Placed
+6.78,1,76,6,3,Placed
+7.34,2,75,7,1,Not Placed
+7.52,1,61,6,1,Not Placed
+7.3,0,58,3,0,Not Placed
+7.14,2,47,6,1,Not Placed
+6.24,0,71,6,3,Placed
+8.36,0,46,9,3,Placed
+8.65,3,64,10,3,Placed
+5.85,1,59,7,2,Placed
+6.38,2,67,5,0,Placed
+6.98,2,78,7,1,Placed
+6.43,2,81,3,1,Placed
+7.6,2,73,5,2,Placed
+6.62,0,55,4,4,Not Placed
+8.93,0,64,7,2,Placed
+8.15,3,54,4,0,Placed
+7.37,1,57,6,1,Placed
+8.02,0,70,6,3,Not Placed
+8.08,1,53,6,1,Placed
+6.75,2,59,5,2,Not Placed
+6.55,2,52,7,2,Placed
+7.26,2,72,4,3,Placed
+7.89,0,60,9,3,Placed
+7.31,0,38,4,2,Not Placed
+5.94,0,84,6,0,Not Placed
+6.56,2,77,7,3,Placed
+7.14,2,40,7,2,Placed
+7.14,4,73,7,1,Placed
+8.78,0,83,4,3,Placed
+6.09,2,62,5,1,Not Placed
+7.6,2,66,6,2,Placed
+8.39,1,61,7,4,Placed
+9.02,1,71,8,5,Not Placed
+6.88,1,77,5,4,Placed
+7.59,0,50,5,3,Not Placed
+7.66,0,56,5,3,Not Placed
+7.36,3,66,9,0,Placed
+7.12,1,68,8,2,Placed
+7.55,1,69,6,1,Placed
+5.17,3,62,8,1,Not Placed
+7.75,1,54,5,2,Not Placed
+7.3,0,76,7,4,Placed
+7.02,0,50,4,3,Not Placed
+8.84,2,59,7,3,Placed
+6.66,0,65,8,0,Placed
+6.88,2,70,6,2,Placed
+8.79,0,61,7,3,Placed
+6.53,4,74,5,2,Placed
+6.76,0,80,6,3,Not Placed
+7.08,1,57,5,0,Not Placed
+7.87,3,69,7,3,Placed
+7.37,2,67,4,5,Not Placed
+6.17,1,60,4,1,Placed
+6.77,0,42,8,4,Not Placed
+6.71,2,69,3,1,Placed
+7.14,2,70,5,4,Not Placed
+7.54,1,78,6,0,Not Placed
+7.53,0,60,7,3,Placed
+5.78,0,56,5,2,Not Placed
+8.05,0,54,4,3,Placed
+7.4,0,30,8,4,Not Placed
+8.31,0,60,8,1,Placed
+7.56,1,95,5,0,Not Placed
+8.08,1,80,3,1,Not Placed
+7.57,1,53,6,3,Placed
+8.28,1,58,6,1,Not Placed
+7.62,3,58,5,1,Placed
+7.12,2,81,3,1,Not Placed
+9.02,3,91,6,1,Placed
+7.91,3,66,7,3,Placed
+7.66,3,68,7,2,Placed
+6.18,1,71,6,4,Not Placed
+6.17,0,64,5,2,Placed
+7.43,0,68,7,4,Placed
+7.32,1,65,4,0,Not Placed
+6.71,2,70,4,1,Placed
+7.31,0,40,6,5,Placed
+8.47,5,59,8,2,Placed
+7.76,3,50,8,1,Placed
+6.29,3,73,4,1,Placed
+7.11,1,55,5,4,Placed
+6.56,0,46,10,1,Not Placed
+6.89,0,43,5,1,Placed
+6.87,1,70,8,1,Placed
+6.82,1,53,7,0,Placed
+6.2,1,63,8,3,Placed
+7.1,0,83,5,4,Placed
+6.75,2,69,5,0,Placed
+4.86,0,58,5,3,Not Placed
+8.84,0,50,7,4,Placed
+8.07,2,70,4,3,Placed
+6.9,0,63,6,1,Placed
+7.22,1,71,8,2,Placed
+6.26,0,36,7,3,Not Placed
+8.56,1,78,8,0,Not Placed
+8.72,0,44,4,3,Placed
+7.33,2,59,5,0,Placed
+8.02,3,81,8,1,Placed
+7.34,1,38,6,4,Placed
+6.13,1,63,4,1,Placed
+6.87,0,61,7,0,Not Placed
+7.31,1,64,5,2,Placed
+6.84,2,69,10,3,Placed
+7.03,0,65,7,4,Not Placed
+7.13,0,48,5,1,Placed
+7.14,2,66,7,0,Placed
+7.24,0,64,8,2,Placed
+6.35,1,64,6,0,Placed
+6.63,2,90,5,2,Not Placed
+6.17,1,81,6,3,Placed
+7.98,1,86,5,6,Placed
+5.52,3,69,6,2,Not Placed
+8.12,1,86,4,3,Placed
+8.31,1,54,7,0,Placed
+6.96,2,60,4,6,Placed
+5.12,0,58,7,1,Not Placed
+6.91,1,59,6,5,Placed
+7.15,3,65,6,2,Placed
+6.39,1,67,5,4,Not Placed
+6.79,0,70,6,3,Placed
+8.42,2,85,7,0,Placed
+7.73,0,46,5,2,Not Placed
+6.46,3,50,3,6,Placed
+5.92,3,35,7,1,Not Placed
+6.94,0,54,7,4,Not Placed
+7.03,1,59,4,2,Not Placed
+7.6,0,56,5,2,Not Placed
+6.77,3,51,5,1,Placed
+7.61,2,66,3,1,Not Placed
+8.75,1,60,7,2,Not Placed
+7.85,1,54,5,4,Placed
+7.16,2,66,6,2,Placed
+7.05,4,58,4,2,Not Placed
+6.91,0,78,9,0,Placed
+8.14,0,63,4,3,Placed
+6.7,0,60,5,2,Placed
+7.24,0,68,8,2,Placed
+7.24,1,40,4,6,Placed
+6.8,0,79,6,4,Not Placed
+6.1,0,74,7,3,Placed
+7.46,2,55,4,3,Placed
+7.15,1,51,5,1,Placed
+7.6,2,52,6,0,Placed
+6.77,2,48,7,0,Placed
+8.18,1,44,5,0,Placed
+6.5,0,47,9,2,Placed
+8.57,0,33,7,2,Placed
+5.8,0,60,7,2,Placed
+7.55,0,63,7,2,Not Placed
+7.58,1,80,4,4,Placed
+6.56,1,76,6,2,Not Placed
+7.54,5,56,6,4,Placed
+8.22,1,62,6,0,Placed
+5.43,1,78,6,3,Not Placed
+7.6,2,59,3,1,Placed
+5.21,5,67,6,2,Placed
+6.43,0,57,6,4,Placed
+8.5,3,65,3,5,Placed
+6.73,0,66,7,6,Placed
+6.26,1,60,4,5,Not Placed
+7.04,0,77,5,2,Placed
+8.85,0,54,6,2,Placed
+5.73,0,66,3,0,Not Placed
+6.36,1,86,3,6,Placed
+8.4,0,68,7,2,Placed
+8.69,2,55,5,4,Not Placed
+7.12,0,69,5,2,Placed
+6.21,0,94,6,3,Placed
+8.88,0,65,3,3,Not Placed
+8.48,0,74,5,2,Placed
+7.74,1,65,6,3,Placed
+6.55,2,68,9,1,Placed
+7.16,2,64,5,1,Placed
+7.07,1,52,7,0,Not Placed
+7.46,0,69,6,2,Placed
+8.36,2,50,4,0,Placed
+7.9,2,61,5,0,Placed
+6.34,4,87,7,1,Placed
+8.3,1,64,7,2,Placed
+7.45,0,53,5,2,Not Placed
+7.75,1,67,7,3,Not Placed
+8.37,1,58,4,1,Placed
+6.31,1,66,6,2,Not Placed
+7.17,1,50,5,1,Placed
+6.77,1,74,7,2,Placed
+5.95,1,66,7,2,Placed
+7.48,0,52,5,3,Not Placed
+9.21,0,69,5,0,Placed
+5.73,3,88,6,2,Not Placed
+7.17,2,55,6,1,Placed
+7.71,1,74,6,2,Not Placed
+7.3,0,70,5,2,Placed
+7.11,0,69,8,2,Not Placed
+6.16,0,75,5,2,Not Placed
+7.39,1,61,6,0,Not Placed
+6.59,0,66,10,3,Not Placed
+5.45,1,66,5,0,Not Placed
+8.16,0,54,6,1,Placed
+7.97,1,70,6,2,Placed
+7.24,1,60,6,1,Placed
+7.38,2,86,6,1,Placed
+8.06,3,58,5,2,Not Placed
+7.38,4,49,7,1,Placed
+7.92,3,78,3,2,Placed
+6.96,1,56,9,1,Placed
+8.25,1,50,9,1,Placed
+7.46,2,69,6,1,Placed
+7.36,2,80,8,2,Placed
+6.18,1,73,6,2,Placed
+7.43,0,58,6,0,Not Placed
+6.53,2,66,5,1,Placed
+6.69,0,61,7,0,Not Placed
+6.55,2,84,5,2,Not Placed
+6.35,0,59,7,4,Placed
+8.9,2,66,6,1,Placed
+8.27,2,67,6,0,Placed
+8.74,3,51,4,2,Not Placed
+6.22,3,62,6,2,Not Placed
+7.26,1,62,4,1,Not Placed
+6.17,0,81,6,3,Not Placed
+6.64,1,67,9,4,Not Placed
+6.47,1,60,4,1,Not Placed
+8.19,2,63,6,2,Not Placed
+6.88,1,64,5,4,Not Placed
+8.05,1,64,4,1,Not Placed
+7.68,0,76,5,2,Placed
+9.04,1,76,8,1,Not Placed
+6.02,1,53,9,5,Not Placed
+8.21,1,77,4,4,Placed
+8.12,3,74,7,2,Placed
+6.42,1,64,5,1,Not Placed
+8.01,0,47,5,3,Placed
+7.47,1,67,3,1,Not Placed
+7.02,2,60,9,0,Placed
+6.54,1,71,8,2,Not Placed
+6.62,2,72,5,1,Placed
+8.84,2,80,6,2,Placed
+7.2,2,52,5,5,Not Placed
+7.83,0,90,7,2,Placed
+6.57,0,75,5,2,Not Placed
+6.58,0,73,6,0,Placed
+8.07,2,87,5,2,Not Placed
+6.12,0,68,7,1,Placed
+6.87,4,77,9,2,Placed
+7.23,0,67,6,4,Not Placed
+7.29,0,75,6,3,Placed
+7.06,0,78,6,1,Not Placed
+7.52,1,77,6,1,Not Placed
+7.75,1,46,6,3,Placed
+7.79,1,60,5,1,Placed
+6.41,0,79,6,0,Placed
+6.97,1,70,3,1,Placed
+8.16,0,64,5,1,Placed
+7.92,4,71,3,3,Placed
+6.1,1,51,5,1,Not Placed
+7.48,0,74,5,2,Placed
+5.62,0,69,7,4,Placed
+7.24,1,66,5,5,Placed
+8.72,1,62,5,4,Placed
+6.44,1,67,3,1,Not Placed
+6.53,1,61,8,1,Placed
+7.81,1,61,4,5,Not Placed
+5.97,0,86,5,2,Not Placed
+6.69,2,45,7,2,Placed
+7.68,0,46,7,1,Not Placed
+6.69,0,74,4,1,Not Placed
+7.01,3,50,7,1,Not Placed
+7.8,4,40,4,3,Placed
+7.54,3,77,6,1,Placed
+7.41,0,80,5,2,Placed
+6.93,1,49,4,1,Not Placed
+7.5,2,43,6,0,Placed
+7.1,0,50,5,3,Not Placed
+7.57,0,56,9,2,Placed
+6.8,0,87,5,2,Placed
+7.05,3,59,4,1,Placed
+6.41,1,74,5,0,Placed
+7.17,1,73,6,3,Placed
+6.55,0,80,6,3,Not Placed
+6.31,0,57,6,0,Not Placed
+7.41,0,64,7,2,Placed
+7.37,0,62,3,1,Placed
+7.83,1,71,7,2,Not Placed
+6.86,4,79,5,2,Placed
+7.53,1,91,7,3,Placed
+7.64,3,60,9,0,Placed
+7.56,1,66,5,2,Placed
+6.54,0,75,5,1,Not Placed
+7.32,3,72,4,3,Not Placed
+7.49,3,85,5,2,Placed
+7.21,1,63,8,2,Placed
+5.53,1,60,4,3,Placed
+7.33,0,81,5,1,Placed
+8.97,2,68,7,1,Not Placed
+6.91,2,71,7,3,Placed
+6.62,1,64,5,2,Placed
+7.5,1,76,6,1,Placed
+7.45,1,54,7,2,Placed
+8.15,0,59,8,2,Placed
+6.19,1,33,9,3,Placed
+7.79,0,57,8,1,Not Placed
+7.67,0,76,5,3,Placed
+7.09,2,65,9,0,Placed
+7.47,3,53,5,2,Not Placed
+8.02,2,82,4,6,Not Placed
+7.9,2,66,6,1,Placed
+6.29,1,85,8,1,Placed
+7.86,0,75,7,1,Not Placed
+7.15,0,67,6,2,Placed
+7.26,3,87,6,3,Not Placed
+7.26,2,60,7,0,Placed
+7.08,1,51,6,2,Not Placed
+8.15,0,84,6,2,Placed
+7.13,2,72,5,2,Not Placed
+6.3,0,81,6,3,Placed
+6.89,0,75,6,2,Placed
+7.34,0,84,6,3,Placed
+8.18,0,58,8,2,Placed
+7.68,1,62,6,3,Not Placed
+6.52,2,62,6,2,Placed
+9.19,0,62,6,2,Placed
+7.41,0,46,10,4,Not Placed
+8.22,1,66,4,2,Placed
+7.08,0,74,8,0,Placed
+7.63,0,56,6,2,Placed
+7.87,4,54,6,3,Placed
+8.17,1,63,4,2,Not Placed
+8.05,0,74,9,2,Not Placed
+7.9,0,52,6,1,Not Placed
+6.95,0,93,7,4,Placed
+6.74,0,49,4,1,Not Placed
+7.47,0,58,5,1,Placed
+7.95,1,78,7,0,Placed
+7.02,2,76,6,1,Placed
+8.05,1,75,7,0,Placed
+8.36,0,56,9,3,Not Placed
+6.47,0,59,7,6,Placed
+6.53,2,54,5,0,Not Placed
+7.09,0,61,5,2,Placed
+7.45,1,69,5,2,Placed
+6.78,1,54,5,6,Placed
+8.28,1,44,5,4,Placed
+7.54,1,79,6,0,Not Placed
+7.23,2,62,7,2,Not Placed
+6.05,5,73,7,0,Placed
+6.15,4,61,6,3,Placed
+7.42,3,71,6,2,Placed
+5.49,4,92,10,2,Placed
+8.01,0,51,5,2,Not Placed
+7.07,2,55,6,3,Placed
+9.79,0,54,3,5,Placed
+9.05,4,90,5,3,Placed
+7.05,1,64,5,4,Placed
+7.11,1,75,5,2,Not Placed
+8.0,2,33,4,2,Not Placed
+8.56,1,69,4,2,Placed
+5.89,1,60,6,2,Not Placed
+5.77,0,81,7,1,Not Placed
+6.7,1,72,5,2,Placed
+7.67,2,59,3,4,Placed
+7.6,0,83,6,2,Placed
+8.06,2,85,7,0,Not Placed
+6.24,2,83,7,0,Placed
+5.35,0,74,4,2,Placed
+7.89,2,61,5,1,Placed
+6.54,2,67,4,0,Placed
+5.59,3,59,5,2,Placed
+7.32,1,67,5,2,Placed
+7.83,1,57,5,2,Placed
+7.1,1,62,6,5,Not Placed
+6.83,2,90,6,3,Not Placed
+7.07,2,68,5,1,Placed
+6.9,2,59,6,2,Not Placed
+6.12,1,51,5,1,Not Placed
+6.63,1,63,3,1,Not Placed
+7.62,1,73,7,2,Placed
+7.46,2,66,5,1,Placed
+7.33,3,64,3,3,Placed
+6.4,2,70,7,1,Placed
+7.05,1,69,6,1,Not Placed
+5.46,0,73,7,2,Placed
+7.34,4,73,7,4,Placed
+8.34,0,63,4,1,Not Placed
+6.02,2,63,7,3,Not Placed
+6.73,2,65,3,2,Placed
+7.46,2,71,5,2,Placed
+8.2,2,78,5,4,Not Placed
+6.84,2,60,5,4,Placed
+6.65,0,63,8,2,Not Placed
+5.62,0,55,6,0,Not Placed
+7.28,1,47,4,2,Placed
+8.83,1,50,4,2,Not Placed
+7.42,1,52,9,2,Placed
+7.18,1,57,5,1,Not Placed
+7.46,1,70,5,0,Placed
+7.19,1,52,8,1,Not Placed
+6.55,0,65,3,2,Not Placed
+7.86,1,75,8,3,Placed
+7.38,2,55,5,2,Not Placed
+7.21,3,59,7,0,Placed
+6.42,1,49,5,1,Not Placed
+8.24,2,53,4,3,Not Placed
+7.73,4,81,6,1,Not Placed
+6.76,0,71,7,3,Not Placed
+8.0,1,90,3,0,Placed
+6.8,1,56,4,3,Not Placed
+6.57,4,83,8,1,Not Placed
+6.59,0,56,7,3,Not Placed
+5.78,1,58,7,3,Placed
+7.58,1,95,7,2,Placed
+5.74,2,54,7,1,Placed
+6.22,1,84,6,1,Not Placed
+5.54,2,64,8,2,Not Placed
+7.13,1,52,5,2,Placed
+7.08,1,47,6,4,Placed
+6.94,1,66,7,1,Not Placed
+6.37,0,51,5,0,Not Placed
+6.26,0,61,8,3,Placed
+7.57,1,42,6,1,Not Placed
+6.76,2,69,4,6,Placed
+7.45,1,46,6,1,Not Placed
+6.49,0,64,4,2,Not Placed
+7.34,2,48,6,6,Not Placed
+8.24,1,79,5,4,Not Placed
+7.67,2,39,5,1,Placed
+6.87,1,61,3,1,Not Placed
+7.41,2,71,5,1,Not Placed
+7.01,0,69,6,0,Placed
+7.21,3,50,5,1,Placed
+6.94,0,44,4,1,Not Placed
+7.07,3,74,6,6,Not Placed
+7.37,2,63,5,0,Not Placed
+6.41,0,52,7,2,Not Placed
+6.39,0,74,8,4,Placed
+6.09,1,58,6,2,Placed
+5.92,1,57,8,3,Placed
+6.23,1,54,6,0,Not Placed
+7.33,1,55,4,0,Not Placed
+6.49,1,55,8,4,Not Placed
+7.61,4,68,8,2,Placed
+7.23,5,83,7,2,Placed
+5.63,0,48,5,0,Not Placed
+7.72,0,60,4,2,Placed
+7.85,0,63,5,4,Not Placed
+6.4,4,70,10,1,Placed
+7.54,1,76,4,5,Placed
+6.51,3,63,7,3,Placed
+7.28,1,57,6,3,Placed
+6.19,1,71,7,1,Placed
+5.77,2,45,4,4,Placed
+6.89,2,39,6,1,Placed
+7.1,1,95,5,6,Placed
+6.88,0,55,5,3,Not Placed
+6.25,1,60,7,1,Not Placed
+6.88,2,71,4,1,Not Placed
+7.42,2,69,6,2,Not Placed
+7.16,0,75,6,0,Not Placed
+7.35,1,76,5,1,Placed
+6.66,2,47,5,1,Not Placed
+8.14,3,80,7,0,Placed
+6.26,3,71,6,2,Placed
+7.59,0,69,6,1,Not Placed
+8.15,1,70,6,2,Placed
+7.58,2,38,6,1,Placed
+7.04,2,62,6,1,Placed
+6.78,3,53,8,1,Placed
+8.03,1,51,7,2,Not Placed
+6.06,1,59,6,2,Not Placed
+6.42,2,74,4,0,Not Placed
+6.88,2,68,5,1,Not Placed
+8.19,1,70,5,1,Placed
+7.5,0,59,5,2,Placed
+6.43,0,69,3,0,Not Placed
+6.95,2,62,6,2,Placed
+6.71,1,76,9,2,Placed
+6.63,1,73,6,5,Not Placed
+7.98,1,66,7,2,Not Placed
+6.1,1,55,7,2,Not Placed
+8.49,2,68,6,0,Not Placed
+7.86,0,67,6,0,Placed
+8.07,2,66,4,0,Placed
+6.83,1,59,6,2,Placed
+7.08,1,57,6,1,Not Placed
+6.05,2,68,5,2,Not Placed
+6.78,2,54,8,1,Not Placed
+7.59,1,61,5,4,Placed
+8.24,1,72,10,2,Placed
+6.31,0,70,7,0,Placed
+6.91,1,51,6,2,Placed
+7.08,1,68,9,1,Placed
+6.08,1,89,3,0,Placed
+7.67,2,73,6,5,Not Placed
+6.62,1,61,5,5,Not Placed
+7.04,0,80,6,4,Placed
+6.84,1,91,6,4,Placed
+6.57,3,75,6,3,Placed
+7.19,3,44,8,2,Placed
+7.03,0,72,7,3,Placed
+6.9,2,81,7,1,Placed
+6.62,0,40,7,2,Not Placed
+7.46,2,76,4,3,Not Placed
+8.52,3,62,6,1,Placed
+7.31,0,80,6,1,Not Placed
+8.0,1,64,4,4,Placed
+6.09,1,69,7,1,Placed
+7.33,1,69,3,1,Not Placed
+6.32,0,73,10,1,Not Placed
+6.02,1,70,6,2,Placed
+6.61,2,54,5,2,Not Placed
+8.15,2,61,7,2,Not Placed
+7.96,2,64,7,0,Not Placed
+7.39,2,79,9,2,Placed
+5.97,2,70,9,2,Not Placed
+7.04,0,57,4,4,Not Placed
+7.44,3,53,6,0,Not Placed
+7.34,2,72,5,2,Placed
+5.72,0,59,7,0,Placed
+6.49,5,74,8,2,Placed
+7.15,2,64,4,2,Placed
+7.63,1,82,6,3,Not Placed
+5.44,2,56,5,2,Not Placed
+7.07,2,82,7,3,Placed
+7.31,1,76,7,2,Not Placed
+7.88,0,59,8,2,Not Placed
+7.75,1,54,5,3,Not Placed
+7.67,3,88,6,4,Placed
+6.56,0,54,7,0,Placed
+5.67,1,68,6,5,Placed
+6.89,3,69,6,5,Placed
+8.0,1,65,8,2,Placed
+8.31,0,74,9,1,Placed
+7.77,1,53,5,0,Placed
+7.54,1,88,9,1,Placed
+7.5,0,55,5,3,Not Placed
+6.76,1,63,7,1,Not Placed
+7.1,0,47,5,2,Not Placed
+8.54,1,77,4,0,Placed
+6.45,1,87,8,1,Placed
+8.49,2,89,6,6,Placed
+6.94,2,78,8,2,Placed
+8.26,2,60,7,4,Placed
+6.07,1,65,7,2,Placed
+7.67,1,61,7,0,Not Placed
+6.61,1,50,8,1,Placed
+6.07,1,61,7,1,Placed
+7.37,3,75,5,5,Placed
+8.01,2,54,7,1,Placed
+6.52,3,37,8,1,Placed
+6.0,2,49,6,1,Not Placed
+7.13,3,74,5,2,Placed
+7.13,1,44,5,1,Not Placed
+7.64,2,59,7,2,Placed
+7.96,1,60,6,1,Not Placed
+7.15,0,68,7,2,Not Placed
+8.68,1,67,6,4,Placed
+7.38,1,69,8,0,Placed
+6.92,3,63,6,1,Placed
+5.91,2,53,8,1,Not Placed
+6.99,1,75,8,3,Placed
+6.93,1,43,6,3,Not Placed
+7.97,2,74,8,4,Not Placed
+7.57,0,78,5,2,Placed
+6.26,3,93,6,3,Placed
+7.34,0,55,5,3,Placed
+7.74,1,58,7,0,Placed
+8.42,0,65,6,2,Not Placed
+7.91,1,64,7,1,Placed
+7.81,0,75,4,2,Placed
+7.25,1,71,3,1,Placed
+7.51,0,60,4,2,Placed
+8.2,0,63,7,1,Placed
+6.13,0,76,7,0,Not Placed
+6.92,2,49,8,4,Placed
+6.58,1,62,5,2,Not Placed
+7.5,0,71,6,3,Not Placed
+8.18,0,52,5,0,Not Placed
+6.72,2,30,8,3,Not Placed
+5.29,1,82,5,3,Not Placed
+6.87,1,64,8,1,Not Placed
+7.93,2,49,6,1,Placed
+7.63,3,76,8,2,Placed
+7.54,0,62,6,3,Placed
+6.98,2,52,6,0,Placed
+6.18,1,69,5,2,Not Placed
+7.61,1,65,9,1,Placed
+6.53,1,57,7,1,Placed
+8.95,3,55,7,0,Placed
+7.66,2,52,6,2,Not Placed
+6.74,0,73,5,2,Placed
+6.71,1,50,7,4,Placed
+7.13,1,55,6,1,Not Placed
+7.01,1,66,6,2,Placed
+8.09,0,82,7,1,Not Placed
+7.35,1,66,6,1,Not Placed
+6.61,1,72,6,1,Placed
+8.71,4,66,8,0,Placed
+7.24,1,75,5,3,Not Placed
+7.82,2,88,4,1,Placed
+6.71,1,59,5,2,Placed
+7.49,1,65,6,2,Not Placed
+7.45,1,67,7,1,Placed
+5.69,2,71,5,2,Placed
+8.81,0,66,10,4,Not Placed
+8.23,0,58,6,1,Placed
+6.88,2,64,6,0,Not Placed
+6.32,2,94,4,2,Placed
+7.48,2,68,4,2,Not Placed
+7.27,2,42,3,2,Placed
+7.48,4,60,8,1,Placed
+7.35,0,65,8,0,Placed
+7.6,2,63,6,5,Placed
+8.36,0,64,4,0,Placed
+7.65,0,68,6,2,Placed
+6.36,1,71,8,1,Not Placed
+8.29,2,68,5,3,Placed
+8.51,0,76,5,2,Placed
+9.72,0,47,5,2,Placed
+6.3,0,61,6,3,Not Placed
+7.39,0,70,7,2,Not Placed
+5.53,1,68,3,0,Not Placed
+7.64,0,57,6,5,Placed
+6.76,0,58,5,6,Placed
+8.74,0,54,5,2,Placed
+6.58,4,76,7,4,Placed
+5.85,1,42,4,6,Placed
+6.82,1,49,6,0,Not Placed
+5.62,1,70,7,3,Placed
+7.8,1,71,7,1,Placed
+5.55,1,45,7,1,Not Placed
+7.22,2,72,7,2,Placed
+5.54,2,67,7,3,Placed
+6.94,3,71,5,1,Placed
+8.51,2,65,8,2,Placed
+7.49,1,70,4,1,Not Placed
+6.51,0,70,7,2,Placed
+7.18,2,70,5,0,Placed
+7.21,0,67,3,2,Not Placed
+7.58,1,63,5,0,Placed
+6.11,3,64,6,5,Placed
+7.67,3,67,8,3,Placed
+5.04,1,74,9,3,Placed
+6.7,1,88,6,1,Placed
+6.81,0,71,4,2,Not Placed
+7.71,0,69,4,3,Placed
+7.22,0,79,7,1,Placed
+6.08,0,69,7,1,Placed
+6.41,1,52,5,1,Placed
+7.36,1,56,4,0,Placed
+7.14,2,86,7,3,Placed
+6.74,1,56,4,1,Placed
+6.82,2,71,5,1,Not Placed
+7.76,1,53,7,3,Placed
+6.79,1,80,3,1,Not Placed
+7.13,1,59,7,1,Not Placed
+8.94,0,65,10,0,Placed
+6.06,0,62,6,3,Not Placed
+5.72,0,71,6,0,Placed
+7.83,1,67,6,2,Placed
+6.66,1,75,6,2,Not Placed
+6.95,0,72,5,4,Placed
+6.58,1,68,4,3,Not Placed
+6.99,1,72,5,2,Placed
+8.48,1,73,6,5,Placed
+7.84,2,60,5,1,Placed
+7.89,1,59,4,4,Placed
+6.07,0,83,5,3,Placed
+6.28,3,73,4,1,Not Placed
+4.93,1,69,7,2,Placed
+6.55,0,55,3,1,Not Placed
+7.97,3,43,4,3,Placed
+7.61,0,61,8,3,Placed
+7.02,3,59,6,1,Placed
+7.18,2,61,6,3,Placed
+6.65,2,75,6,3,Placed
+7.36,0,83,5,4,Not Placed
+7.81,1,78,8,3,Placed
+5.91,1,57,5,4,Not Placed
+7.44,0,71,5,2,Placed
+7.95,2,59,7,1,Placed
+6.87,1,42,3,1,Not Placed
+7.76,0,64,6,2,Not Placed
+9.45,0,80,5,0,Placed
+7.12,0,60,6,1,Placed
+7.51,4,74,5,3,Placed
+6.61,5,57,7,1,Placed
+7.35,3,73,8,1,Placed
+7.57,2,62,7,2,Placed
+7.36,1,83,5,3,Placed
+6.38,1,61,7,0,Not Placed
+7.37,1,58,7,1,Placed
+8.37,1,82,7,3,Placed
+7.56,0,58,8,0,Not Placed
+7.97,0,67,3,6,Placed
+7.01,0,58,6,2,Not Placed
+7.8,2,76,6,1,Placed
+7.42,0,80,4,0,Placed
+6.44,1,56,6,1,Not Placed
+7.45,2,71,7,3,Placed
+6.41,0,72,6,1,Not Placed
+6.69,1,66,7,3,Not Placed
+7.35,0,83,8,0,Placed
+7.44,0,83,8,3,Placed
+6.25,2,54,8,2,Not Placed
+8.04,1,79,8,1,Placed
+7.66,1,71,5,1,Not Placed
+6.64,2,67,5,6,Placed
+5.97,0,62,3,6,Not Placed
+7.08,0,47,4,5,Not Placed
+6.84,0,68,8,0,Placed
+7.29,2,68,5,1,Placed
+6.91,0,88,7,1,Placed
+5.59,2,56,6,1,Placed
+6.89,1,45,8,2,Placed
+6.96,1,50,3,2,Placed
+7.71,2,84,7,0,Placed
+6.64,0,59,7,1,Placed
+8.54,3,81,5,2,Placed
+5.67,1,65,7,0,Placed
+8.25,1,53,4,2,Not Placed
+7.02,0,89,8,2,Not Placed
+7.89,5,80,3,0,Placed
+7.26,0,62,5,2,Placed
+8.11,0,76,6,2,Not Placed
+6.89,1,66,6,0,Placed
+6.32,1,70,3,4,Not Placed
+8.34,2,86,8,2,Placed
+7.11,0,46,7,0,Placed
+7.38,1,60,9,1,Placed
+8.19,1,65,7,2,Not Placed
+6.37,0,69,5,0,Not Placed
+7.68,2,50,4,4,Not Placed
+6.73,1,76,5,3,Placed
+7.09,0,51,9,1,Placed
+7.26,1,50,6,0,Placed
+6.0,1,61,6,4,Placed
+6.58,0,87,8,0,Not Placed
+8.28,1,95,4,2,Placed
+7.91,4,70,7,1,Placed
+7.15,3,62,7,0,Placed
+7.39,1,66,7,3,Placed
+6.96,1,69,7,2,Placed
+8.29,0,82,6,0,Placed
+7.04,1,50,4,2,Not Placed
+7.39,0,79,5,1,Not Placed
+8.12,0,47,7,6,Placed
+6.58,1,59,9,0,Placed
+8.45,1,64,4,5,Placed
+5.98,1,69,4,1,Not Placed
+8.5,1,64,4,1,Placed
+6.9,5,67,5,2,Placed
+7.01,5,65,7,4,Not Placed
+5.69,3,46,8,4,Placed
+6.84,2,71,3,1,Placed
+6.37,1,74,4,2,Placed
+6.71,2,81,4,3,Not Placed
+7.09,1,87,5,1,Placed
+7.97,0,69,6,2,Not Placed
+7.37,3,81,5,2,Placed
+7.45,2,65,7,3,Placed
+6.32,0,47,3,2,Not Placed
+6.5,0,76,5,2,Placed
+8.64,1,73,8,5,Placed
+6.61,0,65,8,3,Placed
+8.52,3,64,8,2,Placed
+7.01,0,70,7,3,Not Placed
+7.2,1,60,5,1,Not Placed
+8.06,2,70,6,2,Placed
+8.22,2,53,10,5,Placed
+7.11,3,55,5,3,Not Placed
+6.89,1,49,9,2,Not Placed
+7.16,0,91,3,0,Not Placed
+7.47,1,65,7,4,Placed
+7.91,1,79,7,1,Not Placed
+7.2,0,51,7,0,Placed
+7.7,0,62,7,4,Placed
+8.51,2,71,7,0,Placed
+7.51,1,82,7,3,Placed
+7.45,1,57,6,2,Not Placed
+5.98,2,60,6,2,Not Placed
+5.1,1,55,4,2,Not Placed
+7.51,2,63,7,0,Not Placed
+7.12,1,52,8,4,Placed
+6.79,0,47,9,1,Placed
+7.39,0,68,5,2,Not Placed
+7.15,0,73,3,2,Not Placed
+8.1,1,51,7,1,Not Placed
+7.27,2,56,4,2,Placed
+6.6,1,63,7,3,Not Placed
+7.99,2,85,3,1,Not Placed
+7.03,0,31,8,1,Placed
+7.62,4,70,6,5,Placed
+6.82,1,73,3,1,Placed
+6.68,0,56,6,3,Placed
+7.27,3,60,6,1,Not Placed
+7.21,0,68,7,1,Not Placed
+7.58,2,64,7,1,Placed
+6.99,1,85,3,0,Not Placed
+5.73,3,66,5,4,Placed
+6.85,2,75,6,2,Placed
+7.84,1,70,6,0,Placed
+6.96,1,73,5,3,Not Placed
+7.0,1,55,8,2,Not Placed
+7.99,1,67,3,1,Not Placed
+6.63,1,64,6,0,Not Placed
+5.97,3,56,6,2,Not Placed
+7.07,2,76,6,0,Placed
+6.81,1,40,5,2,Not Placed
+6.43,1,81,9,1,Not Placed
+7.06,1,38,7,3,Placed
+7.59,3,63,9,0,Placed
+7.19,0,76,7,5,Placed
+7.45,1,50,7,1,Not Placed
+8.65,3,70,6,1,Not Placed
+6.93,1,68,8,3,Placed
+7.42,1,68,7,4,Not Placed
+6.79,1,60,6,3,Placed
+6.52,1,59,9,3,Placed
+6.73,2,46,4,2,Not Placed
+6.82,1,63,5,2,Not Placed
+7.49,1,76,10,2,Placed
+9.08,1,59,7,5,Placed
+6.63,0,60,3,1,Placed
+6.87,2,84,8,1,Placed
+7.15,2,63,4,1,Placed
+7.52,2,69,5,0,Not Placed
+7.41,2,71,10,0,Placed
+8.23,3,63,8,0,Placed
+5.26,2,73,9,3,Not Placed
+5.29,2,76,5,1,Not Placed
+6.8,1,75,6,2,Placed
+8.08,3,77,6,0,Placed
+5.95,1,40,7,1,Not Placed
+4.79,3,50,5,1,Placed
+7.66,1,58,9,5,Placed
+7.39,1,55,7,1,Placed
+6.33,1,56,8,4,Placed
+6.41,1,75,5,1,Placed
+6.42,2,66,5,1,Placed
+7.29,0,63,6,2,Placed
+6.7,0,62,5,1,Placed
+7.6,3,60,8,1,Placed
+4.92,4,62,8,4,Not Placed
+6.51,1,81,6,3,Placed
+6.3,0,43,7,2,Not Placed
+6.99,3,80,9,3,Placed
+6.77,0,92,8,2,Placed
+7.84,0,80,7,2,Not Placed
+5.71,1,53,8,2,Not Placed
+7.24,1,59,9,0,Placed
+7.65,3,77,8,2,Placed
+8.69,0,62,6,1,Not Placed
+6.81,2,58,7,1,Placed
+7.46,1,63,6,5,Not Placed
+5.76,2,51,6,4,Placed
+5.29,0,63,7,1,Placed
+7.88,1,50,4,3,Placed
+7.2,2,73,7,1,Placed
+8.14,1,54,5,5,Placed
+6.1,0,65,4,2,Placed
+7.62,3,59,7,2,Placed
+8.7,0,69,6,5,Placed
+7.54,0,74,6,1,Not Placed
+7.42,2,68,6,2,Not Placed
+7.21,0,56,5,5,Placed
+5.94,0,58,6,0,Not Placed
+8.28,1,93,4,0,Placed
+6.71,5,76,6,0,Placed
+7.6,1,62,9,1,Placed
+5.95,0,58,4,5,Placed
+6.26,0,47,8,3,Not Placed
+8.35,1,78,9,6,Placed
+6.92,0,56,5,2,Placed
+8.36,2,77,6,2,Placed
+7.14,1,74,4,5,Placed
+5.73,0,81,4,3,Placed
+7.91,1,74,6,2,Not Placed
+6.73,4,62,7,1,Placed
+7.76,0,65,5,2,Not Placed
+7.22,1,65,4,6,Placed
+5.97,0,61,5,1,Not Placed
+7.33,0,45,7,3,Placed
+8.96,1,39,7,3,Not Placed
+7.59,0,74,7,4,Placed
+7.15,2,62,5,4,Placed
+8.06,1,76,4,3,Not Placed
+7.37,0,60,8,2,Not Placed
+7.37,0,64,8,4,Not Placed
+6.33,2,76,5,3,Placed
+7.39,2,83,6,1,Placed
+8.03,1,61,4,2,Placed
+6.53,0,52,7,0,Placed
+8.34,3,79,9,1,Placed
+7.13,2,61,7,2,Not Placed
+6.49,2,59,9,2,Not Placed
+8.0,3,60,5,3,Placed
+6.97,2,56,4,1,Placed
+7.81,2,74,8,3,Not Placed
+6.97,3,48,6,2,Not Placed
+7.15,1,66,5,1,Not Placed
+7.59,2,67,9,3,Placed
+7.43,0,57,5,1,Not Placed
+5.6,1,84,4,1,Placed
+6.3,2,75,7,1,Not Placed
+7.94,2,59,4,1,Placed
+7.09,0,63,8,0,Not Placed
+6.78,3,75,4,2,Not Placed
+6.11,0,65,6,1,Placed
+6.34,0,81,6,2,Not Placed
+5.58,0,71,6,5,Placed
+7.12,1,68,4,4,Placed
+6.72,1,67,6,2,Placed
+6.43,2,95,8,2,Placed
+7.15,1,52,6,5,Placed
+7.49,0,51,4,0,Placed
+8.87,1,62,5,0,Placed
+5.99,3,81,4,2,Placed
+8.13,1,35,3,1,Placed
+7.98,2,42,6,0,Not Placed
+6.58,3,60,6,3,Placed
+7.36,2,90,7,3,Not Placed
+6.83,1,65,7,2,Placed
+7.35,0,51,7,1,Not Placed
+8.41,4,74,6,2,Placed
+7.68,0,84,9,4,Placed
+7.61,1,57,5,3,Placed
+6.86,2,70,6,2,Placed
+6.01,0,66,8,2,Placed
+7.03,3,71,5,3,Not Placed
+8.17,1,59,6,3,Not Placed
+5.98,0,72,7,2,Not Placed
+6.36,1,75,8,3,Not Placed
+7.3,0,73,6,1,Not Placed
+6.41,1,45,5,2,Not Placed
+6.57,0,47,5,5,Not Placed
+6.86,2,56,7,2,Not Placed
+6.11,1,68,6,0,Placed
+6.42,1,71,5,5,Not Placed
+7.76,1,52,5,2,Placed
+6.15,1,68,8,3,Placed
+5.92,1,76,6,2,Not Placed
+6.7,0,73,6,1,Not Placed
+7.79,1,59,7,2,Not Placed
+7.04,1,60,4,2,Not Placed
+6.83,2,49,6,5,Placed
+7.24,0,85,8,0,Placed
+5.8,3,70,6,2,Placed
+7.6,1,45,6,3,Not Placed
+7.51,0,79,6,1,Placed
+6.87,1,72,8,2,Not Placed
+8.0,1,79,6,2,Placed
+6.3,3,58,10,5,Placed
+8.1,2,59,6,2,Placed
+7.32,0,55,5,1,Placed
+6.93,0,90,8,2,Placed
+7.18,2,58,6,3,Placed
+7.11,2,53,5,2,Placed
+8.18,1,57,4,5,Not Placed
+6.34,0,61,7,4,Placed
+6.59,0,83,5,2,Not Placed
+8.03,0,68,5,0,Not Placed
+6.72,0,79,5,1,Not Placed
+7.92,1,68,5,0,Placed
+8.56,0,62,7,3,Not Placed
+6.88,0,52,7,0,Placed
+7.75,2,84,6,3,Placed
+6.28,0,76,7,1,Placed
+7.8,1,77,6,4,Placed
+7.36,0,76,6,2,Placed
+7.58,5,56,5,2,Placed
+6.68,1,68,5,2,Placed
+5.87,1,78,6,0,Placed
+7.6,1,76,6,1,Placed
+5.55,1,66,8,2,Placed
+6.95,1,88,7,3,Placed
+7.95,3,71,5,2,Placed
+7.35,1,80,4,1,Placed
+8.76,0,67,7,1,Placed
+8.02,2,60,6,1,Placed
+6.68,0,76,7,0,Not Placed
+7.22,1,73,7,2,Placed
+7.16,1,69,9,3,Placed
+5.93,1,54,6,0,Placed
+6.45,0,77,6,1,Not Placed
+6.75,2,55,7,1,Placed
+5.57,0,74,7,2,Not Placed
+7.24,0,51,6,6,Placed
+7.0,2,54,4,3,Placed
+5.86,3,68,3,2,Not Placed
+7.52,0,71,5,3,Not Placed
+7.77,0,67,6,1,Placed
+7.38,3,58,3,3,Placed
+6.94,0,78,6,1,Placed
+7.67,0,66,7,1,Placed
+7.74,1,67,6,2,Placed
+7.45,0,63,6,0,Placed
+6.54,1,56,7,0,Not Placed
+7.42,1,78,4,2,Placed
+8.16,3,57,7,1,Not Placed
+6.72,4,85,5,3,Placed
+8.88,1,55,6,1,Placed
+6.78,3,68,5,1,Placed
+7.23,1,65,8,2,Not Placed
+6.66,1,63,4,3,Not Placed
+7.38,1,73,8,2,Placed
+5.81,0,74,10,2,Not Placed
+6.76,2,71,4,0,Placed
+6.33,1,52,5,0,Not Placed
+7.31,2,50,7,1,Placed
+8.0,1,50,5,4,Not Placed
+7.72,3,62,6,3,Not Placed
+5.3,1,90,6,5,Placed
+8.83,2,64,5,0,Placed
+7.44,1,90,6,0,Not Placed
+6.58,0,64,7,0,Placed
+7.33,0,66,6,0,Not Placed
+7.34,0,72,4,1,Placed
+6.67,0,61,8,1,Not Placed
+7.36,1,67,8,1,Placed
+6.71,0,44,7,4,Placed
+6.88,1,54,5,3,Placed
+6.65,1,44,5,2,Placed
+6.05,2,73,3,1,Not Placed
+7.32,2,48,5,0,Placed
+7.67,0,81,8,0,Placed
+7.61,1,69,5,4,Placed
+7.86,1,76,5,1,Placed
+7.46,0,57,8,2,Placed
+6.77,1,51,8,4,Placed
+7.87,0,60,5,1,Not Placed
+6.11,0,77,7,1,Not Placed
+6.48,0,90,5,0,Not Placed
+6.43,0,71,5,1,Not Placed
+8.06,1,49,3,1,Placed
+7.95,0,53,7,2,Not Placed
+7.59,0,47,6,3,Placed
+8.06,3,63,5,2,Placed
+6.5,2,61,6,1,Placed
+7.48,5,63,6,2,Placed
+7.1,1,52,5,4,Placed
+7.88,1,50,7,1,Not Placed
+7.11,1,66,6,2,Not Placed
+6.89,1,70,6,2,Not Placed
+7.63,1,50,4,1,Placed
+7.9,0,70,6,3,Placed
+6.67,1,76,6,3,Not Placed
+7.15,1,37,5,1,Placed
+6.35,0,83,7,6,Placed
+5.2,2,73,3,0,Placed
+7.36,1,76,5,4,Placed
+7.69,0,52,6,1,Not Placed
+7.41,1,74,9,1,Placed
+5.64,2,75,4,2,Placed
+6.92,1,57,6,3,Not Placed
+5.43,1,74,7,2,Not Placed
+8.3,0,63,6,3,Placed
+6.33,2,57,4,2,Placed
+8.2,1,62,5,1,Placed
+7.96,2,67,3,1,Placed
+6.48,0,61,6,1,Not Placed
+6.29,1,55,4,3,Not Placed
+7.48,1,69,7,6,Placed
+6.52,1,71,5,2,Placed
+7.28,1,66,5,1,Not Placed
+6.81,3,45,6,3,Placed
+5.78,2,57,6,1,Placed
+5.42,0,54,7,5,Placed
+7.38,4,85,6,1,Placed
+6.75,2,66,6,2,Placed
+6.76,2,61,4,3,Placed
+7.76,2,58,8,0,Not Placed
+8.14,1,63,5,4,Not Placed
+6.98,3,74,7,2,Placed
+6.93,0,43,7,3,Placed
+7.6,0,67,7,4,Placed
+6.11,1,58,6,2,Not Placed
+7.38,1,70,5,1,Not Placed
+7.64,1,74,6,3,Placed
+7.74,1,56,3,0,Placed
+5.65,0,48,6,3,Not Placed
+6.59,1,61,8,0,Not Placed
+6.5,1,80,6,3,Placed
+7.28,5,75,6,1,Placed
+7.58,1,60,4,2,Not Placed
+8.4,2,57,6,2,Placed
+6.8,2,58,5,2,Placed
+6.8,2,49,7,5,Not Placed
+8.12,2,74,8,1,Placed
+7.44,1,76,8,2,Not Placed
+8.21,2,60,4,0,Not Placed
+7.43,0,58,7,2,Placed
+6.27,1,56,7,1,Not Placed
+6.13,2,59,5,4,Not Placed
+5.96,1,56,8,3,Placed
+7.73,3,63,7,2,Placed
+8.15,4,74,8,1,Placed
+8.68,2,73,4,0,Not Placed
+7.87,1,54,5,3,Placed
+8.13,0,66,6,2,Placed
+6.74,0,72,8,4,Not Placed
+6.27,0,53,7,2,Not Placed
+7.88,1,66,5,4,Placed
+7.53,0,79,9,4,Placed
+7.29,0,62,6,2,Placed
+7.51,0,40,5,1,Not Placed
+7.46,0,34,5,2,Placed
+8.23,4,68,4,0,Not Placed
+8.24,0,66,3,1,Placed
+7.64,0,67,6,4,Not Placed
+7.88,1,70,4,0,Not Placed
+7.61,1,47,6,0,Not Placed
+6.83,0,55,7,2,Not Placed
+7.81,5,70,7,0,Not Placed
+6.08,1,73,6,0,Placed
+8.04,2,61,4,3,Placed
+6.24,3,47,7,0,Not Placed
+7.43,2,69,9,3,Not Placed
+6.52,0,65,8,1,Placed
+7.64,1,52,4,1,Placed
+7.17,1,41,6,6,Not Placed
+5.92,2,71,6,3,Placed
+7.54,0,57,5,1,Not Placed
+6.74,1,67,6,1,Placed
+7.9,2,66,9,0,Placed
+7.2,2,51,6,2,Not Placed
+7.52,0,70,5,2,Placed
+6.43,0,54,6,2,Placed
+6.73,2,47,4,2,Not Placed
+6.83,1,45,5,2,Placed
+7.89,2,64,7,0,Not Placed
+8.54,2,84,6,3,Placed
+6.56,2,65,9,3,Not Placed
+8.06,0,86,6,5,Not Placed
+5.46,1,82,4,3,Placed
+6.24,2,71,4,1,Not Placed
+6.43,1,83,8,1,Placed
+6.12,3,82,4,0,Not Placed
+5.93,2,79,4,2,Placed
+7.53,3,42,5,2,Placed
+7.03,0,62,7,2,Not Placed
+7.5,1,56,5,1,Placed
+7.75,1,79,5,3,Placed
+7.41,0,61,8,3,Placed
+7.73,0,86,8,1,Placed
+7.14,2,66,9,4,Placed
+6.25,1,64,8,3,Placed
+8.05,3,60,8,4,Placed
+6.73,1,62,5,3,Placed
+6.45,4,68,7,2,Placed
+7.06,1,64,8,1,Placed
+6.47,1,59,9,4,Placed
+6.87,3,60,6,5,Placed
+7.48,0,86,5,5,Placed
+7.48,1,88,5,2,Placed
+6.48,3,59,7,1,Not Placed
+6.81,0,75,5,2,Placed
+8.06,4,55,6,2,Placed
+7.6,0,61,5,3,Placed
+8.86,3,51,6,2,Not Placed
+8.14,0,77,7,1,Placed
+8.12,2,70,6,3,Not Placed
+6.09,1,73,7,1,Not Placed
+7.81,1,75,4,1,Not Placed
+7.16,1,54,6,0,Placed
+6.76,1,61,5,1,Not Placed
+7.33,1,70,5,2,Placed
+7.96,0,60,5,2,Placed
+7.6,4,65,5,2,Placed
+6.5,1,55,7,4,Placed
+7.79,0,80,7,3,Placed
+6.69,1,76,7,2,Not Placed
+7.37,1,79,6,1,Placed
+6.96,1,72,6,0,Placed
+7.02,0,51,6,2,Not Placed
+7.81,1,59,7,1,Placed
+6.37,2,56,3,2,Not Placed
+8.76,3,61,6,1,Not Placed
+5.74,1,77,6,2,Placed
+6.72,0,47,9,1,Not Placed
+7.5,1,57,4,2,Not Placed
+7.67,1,60,4,3,Not Placed
+7.12,1,49,3,1,Placed
+7.15,1,67,4,3,Not Placed
+7.53,0,60,6,4,Placed
+7.02,0,78,5,2,Not Placed
+8.31,0,61,5,0,Not Placed
+7.87,2,70,6,3,Placed
+7.9,0,66,7,0,Not Placed
+6.43,2,35,6,4,Placed
+7.14,2,47,6,1,Placed
+6.96,3,69,7,0,Placed
+6.4,1,69,3,1,Placed
+7.49,4,64,6,1,Placed
+6.77,0,80,6,1,Placed
+7.72,1,71,6,1,Placed
+6.34,1,83,5,4,Placed
+8.58,2,35,6,1,Placed
+6.48,0,85,7,2,Placed
+7.38,3,57,8,2,Placed
+7.83,0,65,3,4,Placed
+6.74,1,79,7,2,Not Placed
+7.88,2,39,8,2,Placed
+6.22,1,61,4,2,Not Placed
+8.36,2,77,6,1,Not Placed
+7.21,1,57,6,1,Placed
+6.72,1,75,9,0,Placed
+6.96,2,73,9,0,Placed
+7.85,0,67,4,2,Placed
+6.73,1,72,6,2,Placed
+6.6,2,80,6,2,Not Placed
+7.02,0,72,7,3,Placed
+6.26,0,76,6,1,Placed
+8.66,1,54,5,0,Not Placed
+6.75,1,71,5,0,Not Placed
+7.87,5,70,4,2,Placed
+7.37,0,78,3,1,Placed
+6.41,0,51,4,1,Not Placed
+7.2,2,77,8,1,Placed
+7.83,3,54,7,1,Placed
+7.05,2,93,7,2,Placed
+8.15,1,54,6,2,Placed
+8.02,0,50,6,3,Placed
+7.94,3,61,6,2,Not Placed
+6.83,1,77,4,3,Not Placed
+6.34,0,69,7,4,Placed
+6.71,1,85,7,2,Placed
+7.36,0,61,4,1,Placed
+7.64,1,59,4,1,Not Placed
+5.46,3,56,7,3,Placed
+7.19,1,58,7,1,Not Placed
+7.33,2,48,7,1,Not Placed
+6.98,2,57,8,2,Placed
+8.23,1,50,4,1,Not Placed
+7.54,0,73,6,1,Placed
+8.25,1,82,4,1,Placed
+7.03,2,67,5,3,Not Placed
+7.95,1,56,5,0,Not Placed
+8.51,0,73,8,0,Not Placed
+8.25,0,64,8,3,Placed
+6.33,1,77,6,2,Placed
+7.0,1,53,3,4,Not Placed
+6.92,2,54,7,2,Not Placed
+7.59,1,73,7,4,Placed
+7.75,0,64,5,1,Placed
+6.53,1,76,7,3,Placed
+7.25,0,54,5,2,Not Placed
+5.58,0,70,7,4,Placed
+8.35,1,71,6,2,Not Placed
+6.79,0,46,4,1,Placed
+7.24,1,64,5,5,Placed
+6.95,2,40,6,3,Placed
+8.12,3,82,6,2,Placed
+4.93,3,49,8,1,Not Placed
+7.19,0,62,8,2,Not Placed
+7.12,2,64,6,2,Placed
+6.84,3,53,7,4,Placed
+8.58,2,87,8,3,Placed
+6.49,1,56,4,0,Not Placed
+7.82,1,61,5,0,Placed
+7.49,0,56,4,0,Placed
+8.21,2,56,5,1,Placed
+6.67,0,63,6,0,Not Placed
+6.61,1,73,3,4,Placed
+8.08,1,66,7,5,Placed
+7.54,2,55,5,1,Placed
+5.96,0,64,6,4,Not Placed
+6.77,3,48,4,0,Placed
+7.51,1,79,6,2,Placed
+7.87,0,58,9,1,Placed
+6.66,0,59,5,1,Not Placed
+4.87,1,41,3,2,Not Placed
+7.62,4,58,8,2,Not Placed
+6.22,1,85,7,2,Not Placed
+5.59,0,72,6,2,Placed
+4.93,1,78,7,5,Not Placed
+7.85,3,66,6,3,Placed
+7.3,1,33,8,3,Not Placed
+7.02,1,65,7,1,Not Placed
+8.31,1,67,5,0,Not Placed
+7.71,0,75,8,2,Placed
+8.49,1,64,9,0,Not Placed
+6.09,1,55,7,1,Not Placed
+7.17,1,63,7,1,Placed
+5.91,0,60,5,1,Placed
+7.02,2,71,7,1,Not Placed
+7.0,0,63,7,1,Placed
+7.7,1,53,6,4,Not Placed
+7.24,1,71,7,3,Placed
+7.7,1,56,6,2,Not Placed
+7.76,1,61,7,2,Placed
+8.92,4,59,8,2,Placed
+6.95,0,67,4,1,Placed
+6.45,0,48,4,1,Not Placed
+7.4,1,65,5,4,Placed
+6.56,0,77,9,4,Placed
+8.39,1,66,7,3,Placed
+6.97,0,56,7,2,Placed
+6.75,0,60,8,0,Placed
+6.82,1,68,4,2,Not Placed
+7.77,2,71,3,3,Not Placed
+7.07,0,83,6,0,Placed
+6.69,1,45,7,1,Not Placed
+8.53,1,68,6,2,Not Placed
+6.52,0,67,4,1,Placed
+7.23,2,64,5,2,Not Placed
+7.72,2,69,4,3,Placed
+5.89,3,62,5,1,Placed
+7.58,0,53,4,0,Not Placed
+6.36,3,67,6,0,Placed
+7.86,1,72,5,2,Placed
+6.43,1,64,7,2,Not Placed
+7.75,3,77,5,2,Not Placed
+8.08,0,62,6,3,Placed
+7.89,1,70,6,1,Placed
+7.4,1,46,7,2,Not Placed
+7.01,2,91,7,3,Placed
+6.74,2,62,7,1,Not Placed
+8.38,3,59,7,1,Placed
+6.64,1,61,7,1,Not Placed
+6.37,0,53,6,3,Placed
+7.73,1,50,5,2,Not Placed
+6.56,3,65,7,1,Placed
+6.44,2,66,5,3,Not Placed
+6.05,0,67,6,1,Placed
+6.81,2,64,5,1,Not Placed
+7.13,3,64,5,5,Placed
+7.39,1,50,6,3,Not Placed
+7.96,1,59,6,1,Not Placed
+7.62,2,66,5,1,Placed
+7.05,3,58,6,2,Placed
+7.04,2,68,6,2,Placed
+7.61,2,63,5,1,Placed
+8.22,1,63,9,6,Placed
+7.3,0,67,6,2,Placed
+6.82,0,70,6,5,Not Placed
+6.41,1,73,5,5,Not Placed
+6.04,2,88,6,3,Placed
+7.73,1,75,6,1,Placed
+7.66,0,47,6,2,Not Placed
+7.66,3,51,8,1,Placed
+7.1,3,61,3,4,Placed
+8.33,3,55,5,0,Placed
+6.81,1,69,7,2,Placed
+7.96,1,70,5,1,Placed
+7.17,0,59,4,1,Not Placed
+6.71,1,79,5,2,Placed
+7.67,0,82,8,3,Not Placed
+7.53,1,43,5,5,Not Placed
+7.49,3,47,5,0,Not Placed
+7.27,2,78,7,1,Placed
+7.17,2,75,5,3,Placed
+9.11,0,71,5,1,Placed
+8.15,0,65,5,1,Placed
+7.78,1,63,5,1,Not Placed
+7.29,0,71,4,2,Placed
+8.01,1,67,6,4,Not Placed
+7.61,1,80,8,2,Placed
+7.22,1,56,8,4,Not Placed
+6.96,1,65,8,1,Placed
+7.14,2,75,6,1,Placed
+4.66,3,66,8,2,Not Placed
+7.37,1,73,9,1,Placed
+6.81,0,72,6,1,Placed
+8.47,3,59,5,2,Placed
+7.22,1,52,8,0,Placed
+6.25,0,56,4,1,Placed
+7.16,0,51,5,1,Placed
+6.36,1,42,3,0,Placed
+7.58,2,78,7,4,Placed
+7.43,0,42,3,1,Not Placed
+7.97,3,87,7,1,Not Placed
+6.57,1,58,9,3,Placed
+7.23,3,61,9,0,Not Placed
+6.11,1,46,4,0,Not Placed
+7.76,0,69,3,5,Not Placed
+7.62,2,61,5,3,Placed
+7.6,0,65,7,1,Placed
+7.2,1,55,8,3,Not Placed
+7.53,0,70,7,4,Not Placed
+8.48,0,55,7,4,Placed
+6.97,2,65,10,0,Not Placed
+7.31,1,70,5,3,Placed
+6.33,1,82,5,4,Placed
+6.51,3,74,4,3,Not Placed
+7.28,1,66,7,3,Placed
+8.08,1,64,6,2,Placed
+6.99,0,68,7,2,Placed
+7.01,2,74,5,2,Placed
+6.87,3,56,7,2,Placed
+6.77,1,75,5,5,Placed
+7.44,4,53,6,2,Not Placed
+6.0,0,70,6,1,Placed
+8.22,0,71,3,2,Placed
+6.67,1,56,6,3,Not Placed
+7.78,1,46,7,0,Placed
+6.18,3,61,5,0,Placed
+7.74,0,33,9,1,Not Placed
+7.74,2,62,6,5,Not Placed
+7.51,0,50,5,3,Placed
+6.4,0,95,5,3,Not Placed
+7.4,3,77,8,2,Not Placed
+6.25,2,65,5,1,Not Placed
+7.0,4,80,6,1,Placed
+8.02,2,73,7,0,Placed
+7.84,1,51,7,3,Placed
+7.21,2,57,5,1,Not Placed
+6.42,2,77,7,3,Not Placed
+7.72,2,53,6,1,Not Placed
+7.22,1,69,3,1,Placed
+5.34,1,73,8,1,Placed
+7.83,2,61,5,0,Placed
+7.18,1,66,6,0,Not Placed
+8.16,4,74,6,2,Placed
+6.32,2,74,5,2,Not Placed
+4.66,2,70,7,2,Not Placed
+7.42,1,64,4,1,Placed
+7.43,1,72,5,2,Placed
+5.85,1,40,8,2,Placed
+6.42,1,82,6,3,Not Placed
+9.4,3,63,4,3,Placed
+6.96,0,56,6,1,Not Placed
+7.78,2,72,7,3,Placed
+6.68,0,71,4,2,Placed
+5.53,0,53,8,3,Placed
+7.06,0,65,9,4,Placed
+6.99,0,65,6,2,Not Placed
+6.88,3,64,6,5,Placed
+7.11,3,84,6,1,Placed
+7.41,2,64,7,1,Not Placed
+7.08,3,63,7,3,Not Placed
+6.19,1,56,6,1,Placed
+7.59,1,55,8,0,Not Placed
+5.64,2,69,8,1,Not Placed
+5.56,1,59,5,1,Placed
+7.79,0,62,7,5,Placed
+7.61,1,67,8,2,Placed
+7.15,1,65,6,2,Placed
+6.08,0,66,7,3,Not Placed
+6.63,2,66,6,4,Not Placed
+6.99,3,72,4,1,Not Placed
+5.92,2,95,9,2,Placed
+6.61,5,79,4,2,Not Placed
+7.72,3,60,9,0,Placed
+8.34,2,79,6,2,Placed
+6.86,5,52,8,3,Placed
+7.81,1,58,6,2,Not Placed
+5.67,1,73,7,2,Placed
+7.73,0,73,7,3,Not Placed
+6.56,1,72,5,1,Placed
+7.45,2,57,6,0,Not Placed
+7.0,0,57,6,2,Placed
+8.26,3,66,7,1,Placed
+6.5,2,61,6,3,Not Placed
+7.7,0,75,6,2,Placed
+6.98,1,61,4,0,Not Placed
+7.07,0,61,4,2,Not Placed
+7.05,3,45,6,4,Not Placed
+6.52,1,75,6,2,Placed
+7.19,2,68,4,1,Not Placed
+7.15,0,37,7,1,Not Placed
+7.39,2,70,7,2,Placed
+7.27,3,60,6,1,Placed
+7.84,2,74,6,1,Placed
+7.94,0,63,4,3,Placed
+6.36,0,55,4,2,Placed
+7.9,1,85,7,2,Placed
+6.25,2,83,5,0,Placed
+7.67,0,62,5,2,Placed
+7.7,1,69,6,3,Placed
+5.67,3,59,9,5,Placed
+7.27,0,44,5,1,Not Placed
+6.83,1,80,9,5,Not Placed
+6.59,2,55,6,2,Placed
+8.28,1,80,7,1,Placed
+6.68,2,73,7,1,Not Placed
+6.55,1,68,8,0,Not Placed
+7.26,0,64,7,2,Placed
+7.75,0,73,6,3,Placed
+7.09,2,53,7,1,Placed
+8.13,0,81,7,2,Placed
+7.62,0,66,5,1,Not Placed
+5.46,0,82,8,1,Not Placed
+6.78,1,63,7,3,Placed
+6.75,0,66,5,2,Not Placed
+7.58,3,68,5,1,Placed
+5.1,1,71,9,4,Not Placed
+9.24,0,86,5,0,Placed
+7.62,0,59,7,2,Placed
+7.32,2,63,7,3,Placed
+8.15,2,64,7,4,Placed
+9.07,3,37,9,3,Placed
+7.9,0,58,7,0,Not Placed
+7.96,0,59,7,2,Placed
+7.3,4,95,6,1,Placed
+7.09,3,68,5,0,Placed
+6.82,0,70,10,1,Placed
+6.54,2,47,6,0,Placed
+6.65,3,64,6,3,Placed
+6.12,1,76,6,2,Not Placed
+7.14,1,95,6,1,Placed
+5.85,2,56,8,2,Placed
+7.35,2,43,7,3,Placed
+7.17,0,55,4,4,Placed
+7.32,0,55,5,1,Placed
+6.78,0,55,6,2,Not Placed
+9.66,2,75,8,1,Placed
+8.29,1,69,4,1,Placed
+6.2,0,51,7,4,Not Placed
+7.39,1,81,7,3,Placed
+6.71,2,87,7,2,Placed
+6.39,0,44,6,2,Not Placed
+6.13,3,79,8,0,Placed
+7.55,3,62,5,1,Placed
+6.65,4,53,7,1,Not Placed
+7.97,0,47,6,1,Not Placed
+8.0,0,59,6,2,Placed
+8.3,2,58,6,1,Placed
+6.52,2,66,7,1,Not Placed
+7.58,0,90,4,0,Placed
+7.71,1,58,7,1,Not Placed
+6.82,1,48,7,2,Placed
+6.58,3,61,6,6,Placed
+8.49,1,77,6,0,Placed
+7.38,1,62,5,3,Not Placed
+7.71,2,72,4,1,Placed
+6.54,0,67,6,1,Placed
+6.22,2,65,6,0,Placed
+6.74,1,84,5,2,Placed
+7.1,1,53,4,4,Not Placed
+6.35,2,52,7,3,Placed
+7.19,1,54,5,2,Placed
+5.85,1,69,5,2,Placed
+6.3,0,65,8,3,Not Placed
+7.74,0,73,5,1,Placed
+7.68,1,64,7,2,Placed
+6.89,3,62,4,2,Placed
+6.39,0,68,4,0,Placed
+6.38,2,85,7,1,Not Placed
+6.9,2,51,5,3,Not Placed
+7.72,3,53,4,0,Placed
+7.94,2,65,7,3,Placed
+6.8,1,89,7,4,Placed
+6.28,0,52,3,0,Not Placed
+7.41,1,64,7,1,Not Placed
+6.54,2,54,4,4,Placed
+6.79,0,69,3,2,Not Placed
+8.26,4,40,5,1,Not Placed
+7.86,2,52,6,4,Placed
+7.33,2,80,6,1,Placed
+6.18,3,65,4,1,Not Placed
+7.37,1,56,4,2,Placed
+8.05,3,64,5,1,Placed
+6.9,0,64,5,2,Not Placed
+8.28,5,71,7,2,Placed
+8.23,1,40,5,1,Not Placed
+8.53,2,52,7,3,Not Placed
+7.44,0,53,8,0,Placed
+7.67,0,72,7,2,Not Placed
+8.33,1,64,3,5,Placed
+7.56,0,82,6,1,Placed
+6.8,1,74,6,1,Placed
+6.84,2,60,6,2,Placed
+7.39,0,64,3,3,Not Placed
+6.17,1,80,5,1,Not Placed
+7.09,2,82,4,0,Not Placed
+8.08,1,63,5,2,Placed
+5.45,4,53,6,4,Not Placed
+8.43,3,39,5,6,Not Placed
+8.1,3,39,5,3,Placed
+6.83,0,70,6,2,Placed
+7.63,1,70,5,4,Not Placed
+7.2,1,56,6,0,Not Placed
+8.18,3,80,5,2,Not Placed
+7.99,3,62,4,0,Placed
+6.08,2,57,4,1,Not Placed
+7.67,5,79,6,4,Placed
+7.04,1,77,5,1,Not Placed
+7.27,0,64,4,3,Not Placed
+6.62,0,71,7,4,Placed
+8.6,0,72,6,3,Placed
+8.03,2,91,5,2,Placed
+6.61,4,63,6,2,Placed
+6.13,1,50,4,2,Not Placed
+6.89,0,72,7,6,Placed
+7.55,2,65,9,6,Placed
+7.39,0,66,5,2,Not Placed
+8.2,0,64,8,2,Placed
+7.83,1,45,5,1,Placed
+7.98,1,68,5,0,Placed
+7.46,1,60,8,4,Not Placed
+6.09,1,61,6,2,Not Placed
+7.04,3,60,7,3,Placed
+8.05,1,64,6,2,Not Placed
+7.16,1,68,3,1,Placed
+7.6,2,64,10,1,Not Placed
+6.95,1,78,6,2,Not Placed
+6.38,1,74,6,1,Not Placed
+7.1,1,64,5,2,Placed
+7.45,0,52,7,1,Placed
+6.68,2,71,7,3,Placed
+7.01,0,61,4,0,Not Placed
+6.45,2,62,6,3,Placed
+8.1,1,49,7,2,Placed
+6.96,2,69,8,1,Placed
+8.36,0,95,7,2,Placed
+8.42,2,58,7,3,Placed
+7.14,3,72,5,1,Placed
+6.39,2,79,4,0,Not Placed
+5.53,0,58,6,2,Placed
+6.02,1,35,4,0,Not Placed
+6.1,0,73,5,2,Not Placed
+8.3,2,65,5,2,Placed
+7.29,3,68,5,2,Placed
+7.51,1,65,7,1,Placed
+5.42,1,78,4,0,Not Placed
+6.24,1,63,9,5,Placed
+7.91,4,91,7,0,Placed
+7.43,1,73,8,4,Placed
+7.08,1,77,5,1,Not Placed
+7.65,0,65,6,3,Not Placed
+8.51,1,68,4,5,Placed
+7.02,1,44,6,3,Placed
+7.26,2,58,3,1,Not Placed
+7.35,0,77,8,3,Placed
+9.11,1,64,5,1,Placed
+5.52,1,51,6,2,Not Placed
+7.75,0,56,7,2,Not Placed
+7.11,1,56,5,4,Not Placed
+7.65,2,64,5,1,Placed
+6.67,2,54,6,3,Not Placed
+7.16,2,82,7,0,Placed
+7.77,1,67,6,1,Placed
+9.69,3,48,7,3,Placed
+7.85,3,83,7,1,Not Placed
+6.52,1,64,6,4,Placed
